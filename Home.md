@@ -3,3 +3,4 @@
 Shr5rcp stand for shadowrun 5.0 rich client platform, it is client based software to created and manage shadowrun characters and all the resources describe in the sorcebooks. Shadowrun is a pen and paper rpg ([http://www.shadowruntabletop.com/](http://www.shadowruntabletop.com/))
 ![client-gui](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/images/simpleOverview.png)
 The [chummer](https://github.com/finsterdexter/chummer2) project seems to be discontinued but some of te resources are already ported the shr5 system, so I write a simple XSL transformation to store the chummer data in the format of the application.
+![client-gui](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/images/fwgui.png)
