@@ -1,4 +1,6 @@
 after [Installation and starting] you need to prepare the workspace by importing the resource set, when finished you can browse the resource set(the model tree), and editing objects by double click on them.
+![client-gui](wiki-images/images/import-project.png)
+
 
 ### browsing objects
 
