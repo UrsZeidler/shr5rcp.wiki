@@ -4,8 +4,10 @@ after [[Installation and starting]] you need to prepare the workspace by importi
 ![create new project](wiki-images/images/createProject-1.png)
 2. import the resource set 
 ![import-resources](wiki-images/images/prepare-workspace.png)
-You select the workspace provider and name the project, after you select the resource set file, it is located in _build/out/_ and press finish.
+You select the workspace provider and name the project, after you select the resource set file, it is named _build/out/shr5.xmi_ and press finish.
 
+If you don't have a copy of the project checked out because you are not a developer or what so ever, you cn get it from here :
+[shr5.xmi](https://raw.github.com/UrsZeidler/shr5rcp/master/build/out/shr5.xmi)
 
 ### browsing objects
 
