@@ -49,6 +49,21 @@ A character need a group to be associated with, as the group is the primary cont
 When you create your character the _2. create_ section will be opened and the editor get some new pages to edit the created character.
 ![generator ready](wiki-images/images/shr5-generator-created.png)
 
+* the page abstract persona
+![generator ready](wiki-images/images/shr5-generator-persona.png)
+
+
+* the page inventar
+![generator ready](wiki-images/images/shr5-generator-inventar.png)
+
+All changes will reflect in the generator ui.
+![generator ready](wiki-images/images/shr5-generator-ui.png)
+Your character is stored in the group you choose.
+![generator ready](wiki-images/images/character-groups.png)
+
+
+With the reset command, you will destroy the managed character.
+
 
 #### freestyle
 
