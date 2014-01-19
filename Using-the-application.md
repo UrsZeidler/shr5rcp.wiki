@@ -41,9 +41,13 @@ A generator has set of simple states, describing the generation phase it is in.
 The shr5 core rule system is described in the [shadowrun fifth edition core rulebook](http://www.shadowruntabletop.com/) and is a kind of priority system. Thanks to the chummer2 project the complete data can be imported. To create a character with the shr5 core rule system, you need a shr5 generator object, linked with the rule system you like. Just double click it and the editor of the generator will open, this is a kind of wizard besides it doesn’t block and you could save the state of the generator whenever you want.
 
 When you double click a new shr5 generator it's editor open and look  like this.
-![create new project](wiki-images/images/shr5-generator-new.png)
+![generator new](wiki-images/images/shr5-generator-new.png)
 A character need a group to be associated with, as the group is the primary container for a managed character.
 
+![generator ready](wiki-images/images/shr5-generator-ready.png)
+
+When you create your character the _2. create_ section will be opened and the editor get some new pages to edit the created character.
+![generator ready](wiki-images/images/shr5-generator-created.png)
 
 
 #### freestyle
