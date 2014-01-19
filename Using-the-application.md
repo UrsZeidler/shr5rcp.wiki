@@ -6,12 +6,15 @@ after [[Installation and starting]] you need to prepare the workspace by importi
 ![import-resources](wiki-images/images/prepare-workspace.png)
 You select the workspace provider and name the project, after you select the resource set file, it is named _build/out/shr5.xmi_ and press finish.
 
-If you don't have a copy of the project checked out because you are not a developer or what so ever, you cn get it from here :
+If you don't have a copy of the project checked out because you are not a developer or what so ever, you can get it from here :
 [shr5.xmi](https://raw.github.com/UrsZeidler/shr5rcp/master/build/out/shr5.xmi)
 
 ### browsing objects
 
 The objects are mostly stored in a container called shrList, which is a _Beschreibbar_ and can have a name and an image, also a description for clarification or what ever. This list is used to group the objects together, in the explorer view you can show the child of the element by expanding it.
+
+For a brief overview over the gui elements you can refer to the (emf client platform docu)[http://eclipsesource.com/blogs/tutorials/getting-started-with-the-emf-client-platform/#components].
+
 
 
 ### editing objects
@@ -23,11 +26,24 @@ To edit an object you need simply double click it, and the corresponding editor 
 
 As it would be possible to create a character "by hand" with the editors, it would be hard to keep track with all theses constrains described in the core rule book. So to create a character you use a generator object which keeps track of all the constrains and the choices you made to define it.
 
-A generator is a builder it creates one character, and is connected to a generator system, which describes the rules and options the user can choose. The generator system is a set of objects describing the rules and constrains for building a character. 
+A generator is a builder to create one character, and is connected to a generator system, which describes the rules and options the user can choose. The generator system is a set of objects describing the rules and constrains for building a character. 
+
+A generator has set of simple states, describing the generation phase it is in. 
+
+* **new** this is the first state 
+* **ready for creation** when all necessary choices are made the generator will change to this state and you are able to apply your choices
+* **persona Created** when you have applied your generation choices the character is created and you will need to match the creation constrains defined by the rule system
+* **committed** when all constrains are satisfied your character is able to be committed, a committed character is ready for gameplay and the generator will be disabled 
+
 
 #### shr5 core rule
 
 The shr5 core rule system is described in the [shadowrun fifth edition core rulebook](http://www.shadowruntabletop.com/) and is a kind of priority system. Thanks to the chummer2 project the complete data can be imported. To create a character with the shr5 core rule system, you need a shr5 generator object, linked with the rule system you like. Just double click it and the editor of the generator will open, this is a kind of wizard besides it doesn’t block and you could save the state of the generator whenever you want.
+
+When you double click a new shr5 generator it's editor open and look  like this.
+![create new project](wiki-images/images/shr5-generator-new.png)
+A character need a group to be associated with, as the group is the primary container for a managed character.
+
 
 
 #### freestyle
