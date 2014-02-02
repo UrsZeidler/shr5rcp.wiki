@@ -1,8 +1,11 @@
-As the software is an eclipse product you need to download unpack the software for your system and start the application, you will need to have java installed.
+As the software is an eclipse product you need to download unpack the software for your system and start the application, you will need to have *java* installed.
 
 After unpacking the application look like this,
 ![import-resources](wiki-images/images/starting-the-app.png)
 
 depending on your operating system you need to start the run_shr or run_shr.exe application.
+
+From here you can refer the [[Using the application]] document.
+
 
 
