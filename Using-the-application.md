@@ -1,4 +1,6 @@
-after [[Installation and starting]] you need to prepare the workspace by importing the resource set, when finished you can browse the resource set(the model tree), and editing objects by double click on them.
+after [[Installation and starting]] you no longer need to prepare the workspace by importing the resource set, when finished you can browse the resource set(the model tree), and editing objects by double click on them as the application will create a default project with a basic resource set.
+
+You could created your own projects and resources set as described here :
 
 1. create a new project 
 ![create new project](wiki-images/images/createProject-1.png)
@@ -13,8 +15,7 @@ If you don't have a copy of the project checked out because you are not a develo
 
 The objects are mostly stored in a container called shrList, which is a _Beschreibbar_ and can have a name and an image, also a description for clarification or what ever. This list is used to group the objects together, in the explorer view you can show the child of the element by expanding it.
 
-For a brief overview over the gui elements you can refer to the (emf client platform docu)[http://eclipsesource.com/blogs/tutorials/getting-started-with-the-emf-client-platform/#components].
-
+For a brief overview over the gui elements you can refer to the [emf client platform docu](http://eclipsesource.com/blogs/tutorials/getting-started-with-the-emf-client-platform/#components).
 
 
 ### editing objects
@@ -38,7 +39,8 @@ A generator has set of simple states, describing the generation phase it is in.
 
 #### shr5 core rule
 
-The shr5 core rule system is described in the [shadowrun fifth edition core rulebook](http://www.shadowruntabletop.com/) and is a kind of priority system. Thanks to the chummer2 project the complete data can be imported. To create a character with the shr5 core rule system, you need a shr5 generator object, linked with the rule system you like. Just double click it and the editor of the generator will open, this is a kind of wizard besides it doesn’t block and you could save the state of the generator whenever you want.
+The shr5 core rule system is described in the [shadowrun fifth edition core rulebook](http://www.shadowruntabletop.com/) and is a kind of priority system. Thanks to the chummer2 project the complete data can be imported. To create a character with the shr5 core rule system, you need a shr5 generator object, linked with the rule system you like. Just double click it and the editor of the generator will open, this is a kind of wizard besides it doesn’t block and you could save the state of the generator whenever you want. In the validation section all violated rules are listed to give you hint what is missing before your character is ready to commit.
+![validation](wiki-images/images/validation.png)
 
 When you double click a new shr5 generator it's editor open and look  like this.
 ![generator new](wiki-images/images/shr5-generator-new.png)
@@ -63,6 +65,10 @@ Your character is stored in the group you choose.
 
 
 With the reset command, you will destroy the managed character.
+
+#### character sheet
+
+You can find the Character sheet as last page in the character and generator editor. For now you cloud print a basic character sheet containing  most information needed to play.
 
 
 #### freestyle
