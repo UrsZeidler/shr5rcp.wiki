@@ -50,13 +50,20 @@ A character need a group to be associated with, as the group is the primary cont
 
 When you create your character the _2. create_ section will be opened and the editor get some new pages to edit the created character.
 ![generator ready](wiki-images/images/shr5-generator-created.png)
+Here you can exchange karma for resources and check which points you need to spend.
+
 
 * the page abstract persona
-![generator ready](wiki-images/images/shr5-generator-persona.png)
+![generator ready](wiki-images/images/shr5-generator-addSkills.png)
+On this page of the editor you define the attributes, skills and other persona related stuff of your character. All skill defined in the resource set are displayed, you could simple add new skills by creating them. The column value hold the skill or group value and the column dice pool displays the corresponding attribute and the effective dice pool.
+Note that on this page you also manage the cyber and bioware also as the spells or ki powers, depending on your persona type.
+Please refer to [The model] to get an overview over the types and properties a persona has.
 
 
-* the page inventar
+* the page inventory
 ![generator ready](wiki-images/images/shr5-generator-inventar.png)
+All the gear and the contracts are managed on this page, you also define the native language and the main life style, also the sex of your character.
+
 
 All changes will reflect in the generator ui.
 ![generator ready](wiki-images/images/shr5-generator-ui.png)
