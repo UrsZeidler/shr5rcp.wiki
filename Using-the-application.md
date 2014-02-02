@@ -54,7 +54,7 @@ Please refer to [[The model]] to get an overview over the types and properties a
 
 * the page inventory
 ![generator ready](wiki-images/images/shr5-generator-inventar.png)
-All the gear and the contracts are managed on this page, you also define the native language and the main life style, also the sex of your character.
+All the gear and the contracts are managed on this page, you also define the native language and the main life style, also the sex of your character. This is mostly the managed character part of the object, look to [[The model]].
 
 
 All changes will reflect in the generator ui.
