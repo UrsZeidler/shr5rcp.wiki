@@ -1,20 +1,11 @@
-after [[Installation and starting]] you no longer need to prepare the workspace by importing the resource set, when finished you can browse the resource set(the model tree), and editing objects by double click on them as the application will create a default project with a basic resource set.
-
-You could created your own projects and resources set as described here :
-
-1. create a new project 
-![create new project](wiki-images/images/createProject-1.png)
-2. import the resource set 
-![import-resources](wiki-images/images/prepare-workspace.png)
-You select the workspace provider and name the project, after you select the resource set file, it is named _build/out/shr5.xmi_ and press finish.
-
-If you don't have a copy of the project checked out because you are not a developer or what so ever, you can get it from here :
-[shr5.xmi](https://raw.github.com/UrsZeidler/shr5rcp/master/build/out/shr5.xmi)
+after [[Installation and starting]] you can browse the resource set(the model tree), and editing objects by double click on them.
 
 ### browsing objects
 
 The objects are mostly stored in a container called shrList, which is a _Beschreibbar_ and can have a name and an image, also a description for clarification or what ever. This list is used to group the objects together, in the explorer view you can show the child of the element by expanding it.
 
+![generator new](wiki-images/images/model-explorer.png)
+You save the resource set back to the disk by using the save button on the to of the exploerer tree.
 For a brief overview over the gui elements you can refer to the [emf client platform docu](http://eclipsesource.com/blogs/tutorials/getting-started-with-the-emf-client-platform/#components).
 
 
@@ -57,7 +48,7 @@ Here you can exchange karma for resources and check which points you need to spe
 ![generator ready](wiki-images/images/shr5-generator-addSkills.png)
 On this page of the editor you define the attributes, skills and other persona related stuff of your character. All skill defined in the resource set are displayed, you could simple add new skills by creating them. The column value hold the skill or group value and the column dice pool displays the corresponding attribute and the effective dice pool.
 Note that on this page you also manage the cyber and bioware also as the spells or ki powers, depending on your persona type.
-Please refer to [The model] to get an overview over the types and properties a persona has.
+Please refer to [[The model]] to get an overview over the types and properties a persona has.
 
 
 * the page inventory
@@ -88,6 +79,17 @@ The freestyle generator has no rules.
 
 You can easily create you own set of rules for the shr5 generator, a good start would be by copy the system and then change the points to gain or disable some options by simply delete them from the system. If you do not use the technomacer, as you don't play with matrix you could simply remove the option, and it is no longer an option.  
 
+## create own projects
 
+You could created your own projects and resources set as described here :
+
+1. create a new project 
+![create new project](wiki-images/images/createProject-1.png)
+2. import the resource set 
+![import-resources](wiki-images/images/prepare-workspace.png)
+You select the workspace provider and name the project, after you select the resource set file, it is named _build/out/shr5.xmi_ and press finish.
+
+If you don't have a copy of the project checked out because you are not a developer or what so ever, you can get it from here :
+[shr5.xmi](https://raw.github.com/UrsZeidler/shr5rcp/master/build/out/shr5.xmi)
 
 
