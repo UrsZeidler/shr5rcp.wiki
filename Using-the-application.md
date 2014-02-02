@@ -69,7 +69,7 @@ With the reset command, you will destroy the managed character.
 #### character sheet
 
 You can find the Character sheet as last page in the character and generator editor. For now you cloud print a basic character sheet containing  most information needed to play.
-
+![character sheet](wiki-images/images/character_sheet.png)
 
 #### freestyle
 
