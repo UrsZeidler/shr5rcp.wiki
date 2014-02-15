@@ -22,6 +22,8 @@ development :
 		* [modifications](The model#modifications)
 		* [character](The model#character)
 		* [character generator](The model#character-generator)
+			* [freestyle generator](The model#freestyle-generator)
+			* [shr5 core rule generator](The model#shr5-core-rule-generator)
 		* [gear](The model#gear)
 	
 * [[Building and development]]

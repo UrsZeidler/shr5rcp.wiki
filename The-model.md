@@ -7,12 +7,13 @@ As the development is model centric the model are the vital part of the developm
 		* [modifications](The model#modifications)
 		* [character](The model#character)
 		* [character generator](The model#character-generator)
+			* [freestyle generator](The model#freestyle-generator)
+			* [shr5 core rule generator](The model#shr5-core-rule-generator)
 		* [gear](The model#gear)
-
 
 # the shr5 model
 
-This model describes the basic elements, the building blocks, in the model and the basic concepts.
+This model describes the basic elements, the building blocks, in the model and the basic concepts. It contains the types of all objects described by the core rule book. The element of the model defines the structure and behavior of a specific type of objects. The notation of the diagrams are a simple [uml](http://en.wikipedia.org/wiki/Class_diagram) style ([Ecore](http://wiki.eclipse.org/Ecore_Tools) which is a [EMOF](http://en.wikipedia.org/wiki/Meta-Object_Facility)).
 
 
 ## createable Persona Types
@@ -41,9 +42,13 @@ The Character generators start with the abstract generator, which defines the ba
 A generator always need to be connected to a generator system. You could define several of generator systems and work with them parallel as each generator is linked to one system.
 
 Currently we have two generator systems implemented. The [freestyle](Using the application#freestyle) and the [[shr5 generator]]
+
+### freestyle generator
 ![freestyleGenerator](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/model-images/shr5Management-freestyle.png)
 The freestyle generator creates a character by a meta type and a persona type, or clone a given persona.
 
+
+### shr5 core rule generator
 ![magic-persona](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/model-images/shr5Management-shr5Generator.png)
 The shr5 generator contains all the building constrains and the slots to choose the categories.
 
