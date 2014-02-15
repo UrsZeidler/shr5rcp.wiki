@@ -1,12 +1,10 @@
 # using the application
 
-### toc
-
-	* [browsing objects](Using the application#browsing-objects)
-	* [editing objects](Using the application#editing-objects)
-	* [editing objects](Using the application#editing-objects)
-	* [create characters by using the generators](Using the application#create characters by using the generators)
-	* [freestyle](Using the application#freestyle)
+* [browsing objects](Using the application#browsing-objects)
+* [editing objects](Using the application#editing-objects)
+* [editing objects](Using the application#editing-objects)
+* [create characters by using the generators](Using the application#create characters by using the generators)
+* [freestyle](Using the application#freestyle)
 
 
 after [[Installation and starting]] you can browse the resource set(the model tree), and editing objects by double click on them.
@@ -76,7 +74,7 @@ Your character is stored in the group you choose.
 
 With the reset command, you will destroy the managed character.
 
-#### character sheet
+##### character sheet
 
 You can find the Character sheet as last page in the character and generator editor. For now you cloud print a basic character sheet containing  most information needed to play.
 ![character sheet](wiki-images/images/character_sheet.png)
@@ -85,7 +83,10 @@ When you change  your character you need to refresh the printing.
 
 #### freestyle
 
-The freestyle generator has no rules.
+The freestyle generator has no rules. You need to choose between an already created persona or define the metype and the persona type to create. After that you could change the properties of the character and commit all time.
+![create new project](wiki-images/images/freestyle-generator-1.png)
+![create new project](wiki-images/images/freestyle-generator-2.png)
+ 
 
 ### define your own generator system
 
