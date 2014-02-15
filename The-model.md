@@ -4,6 +4,9 @@ As the development is model centric the model are the vital part of the developm
 
 This model describes the basic elements, the building blocks, in the model and the basic concepts.
 
+
+
+
 #### **createable Persona Types**
 ![persona types](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/model-images/shr5-createable-personas.png)
 As the persona contains the basic features of a shadowrun character, the persona also comes in types analog to the game system types of course.
@@ -29,7 +32,7 @@ The Character generators start with the abstract generator, which defines the ba
 ![abstract generator](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/model-images/shr5Management-abstract-generator.png)
 A generator always need to be connected to a generator system. You could define several of generator systems and work with them parallel as each generator is linked to one system.
 
-Currently we have two generator systems implemented. The [[freestyle]] and the [[shr5 generator]]
+Currently we have two generator systems implemented. The [freestyle](Using the application#freestyle) and the [[shr5 generator]]
 ![freestyleGenerator](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/model-images/shr5Management-freestyle.png)
 The freestyle generator creates a character by a meta type and a persona type, or clone a given persona.
 
