@@ -1,15 +1,20 @@
 # using the application
 
-* [browsing objects](Using the application#browsing-objects)
-* [editing objects](Using the application#editing-objects)
-* [editing objects](Using the application#editing-objects)
-* [create characters by using the generators](Using the application#create characters by using the generators)
-* [freestyle](Using the application#freestyle)
+* table of content
+	* [browsing objects](Using the application#browsing-objects)
+	* [editing objects](Using the application#editing-objects)
+	* [create characters by using the generators](Using the application#create-characters-by-using-the-generators)
+	* [shr5 core rule](Using the application#shr5-core-rule)
+		* [the page abstract persona](Using the application#the-page-abstract-persona)
+		* [the page inventory](Using the application#the-page-inventory)
+		* [character sheet](Using the application#character-sheet)
+	* [freestyle](Using the application#freestyle)
+	* [create own projects](Using the application#create-own-projects)
 
 
 after [[Installation and starting]] you can browse the resource set(the model tree), and editing objects by double click on them.
 
-### browsing objects
+## browsing objects
 
 The objects are mostly stored in a container called shrList, which is a _Beschreibbar_ and can have a name and an image, also a description for clarification or what ever. This list is used to group the objects together, in the explorer view you can show the child of the element by expanding it.
 
@@ -19,12 +24,12 @@ You save the resource set back to the disk by using the save button on the to of
 For a brief overview over the gui elements you can refer to the [emf client platform docu](http://eclipsesource.com/blogs/tutorials/getting-started-with-the-emf-client-platform/#components).
 
 
-### editing objects
+## editing objects
 
 To edit an object you need simply double click it, and the corresponding editor will show up. All the properties ob the object are available for editing. In the context menu of the explorer you can also create new objects of any kind.
 
 
-### create characters by using the generators
+## create characters by using the generators
 
 As it would be possible to create a character "by hand" with the editors, it would be hard to keep track with all theses constrains described in the core rule book. So to create a character you use a generator object which keeps track of all the constrains and the choices you made to define it.
 
@@ -38,7 +43,7 @@ A generator has set of simple states, describing the generation phase it is in.
 * **committed** when all constrains are satisfied your character is able to be committed, a committed character is ready for gameplay and the generator will be disabled 
 
 
-#### shr5 core rule
+### shr5 core rule
 
 The shr5 core rule system is described in the [shadowrun fifth edition core rulebook](http://www.shadowruntabletop.com/) and is a kind of priority system. Thanks to the chummer2 project the complete data can be imported. To create a character with the shr5 core rule system, you need a shr5 generator object, linked with the rule system you like. Just double click it and the editor of the generator will open, this is a kind of wizard besides it doesn’t block and you could save the state of the generator whenever you want. In the validation section all violated rules are listed to give you hint what is missing before your character is ready to commit.
 ![validation](wiki-images/images/validation.png)
@@ -54,14 +59,14 @@ When you create your character the _2. create_ section will be opened and the ed
 Here you can exchange karma for resources and check which points you need to spend.
 
 
-* the page abstract persona
+#### the page abstract persona
 ![generator ready](wiki-images/images/shr5-generator-addSkills.png)
 On this page of the editor you define the attributes, skills and other persona related stuff of your character. All skill defined in the resource set are displayed, you could simple add new skills by creating them. The column value hold the skill or group value and the column dice pool displays the corresponding attribute and the effective dice pool.
 Note that on this page you also manage the cyber and bioware also as the spells or ki powers, depending on your persona type.
 Please refer to [[The model]] to get an overview over the types and properties a persona has.
 
 
-* the page inventory
+#### the page inventory
 ![generator ready](wiki-images/images/shr5-generator-inventar.png)
 All the gear and the contracts are managed on this page, you also define the native language and the main life style, also the sex of your character. This is mostly the managed character part of the object, look to [[The model]].
 
@@ -74,14 +79,14 @@ Your character is stored in the group you choose.
 
 With the reset command, you will destroy the managed character.
 
-##### character sheet
+#### character sheet
 
 You can find the Character sheet as last page in the character and generator editor. For now you cloud print a basic character sheet containing  most information needed to play.
 ![character sheet](wiki-images/images/character_sheet.png)
 
 When you change  your character you need to refresh the printing.
 
-#### freestyle
+### freestyle
 
 The freestyle generator has no rules. You need to choose between an already created persona or define the metype and the persona type to create. After that you could change the properties of the character and commit all time.
 ![create new project](wiki-images/images/freestyle-generator-1.png)
