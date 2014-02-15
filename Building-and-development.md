@@ -16,3 +16,19 @@ The shr5 application is a eclipse product export, I use buckmister in combinatio
 The jenkins jobs can be found at  build/jenkins , there are the job, one to create the target platform(_emf-client-platform-git.xml_), one to execute the tests(_shr5-4.3-tests-git.xml_) and one building the product(_shr5-4.3-git.xml_).
 
 You import the job via jenkins console.
+
+
+## localisation 
+
+The localization of the software falls in three different parts
+
+1. The resources, as the resources manage their names them self, they need to be in the specific language.
+2. The application, there are some files where all the strings are stored.
+
+
+3. The workbench and the eclipse stuff. These are managed by the [babel project](https://www.eclipse.org/babel/) 
+ 
+So if you want to have the application in your preferred language you need to address these three points, if you lucky the bable resources already exist in a good quallity.  
+ 
+
+Currently german and english are supported.
