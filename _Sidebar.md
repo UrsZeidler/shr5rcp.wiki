@@ -8,6 +8,7 @@ using :
 	* [editing objects](Using the application#editing-objects)
 	* [create characters by using the generators](Using the application#create-characters-by-using-the-generators)
 	* [shr5 core rule](Using the application#shr5-core-rule)
+		* [the page generator](Using the application#the-page-generator)
 		* [the page abstract persona](Using the application#the-page-abstract-persona)
 		* [the page inventory](Using the application#the-page-inventory)
 		* [character sheet](Using the application#character-sheet)

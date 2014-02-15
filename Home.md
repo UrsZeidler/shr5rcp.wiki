@@ -2,10 +2,35 @@
 
 Shr5rcp stand for shadowrun 5.0 rich client platform, it is client based software to created and manage shadowrun characters and all the resources describe in the sorcebooks. Shadowrun is a pen and paper rpg ([http://www.shadowruntabletop.com/](http://www.shadowruntabletop.com/))
 
+using :
+* [[Installation and starting]]
+	* [starting](Installation and starting#starting)
 * [[Using the application]]
+	* [browsing objects](Using the application#browsing-objects)
+	* [editing objects](Using the application#editing-objects)
+	* [create characters by using the generators](Using the application#create-characters-by-using-the-generators)
+	* [shr5 core rule](Using the application#shr5-core-rule)
+		* [the page generator](Using the application#the-page-generator)
+		* [the page abstract persona](Using the application#the-page-abstract-persona)
+		* [the page inventory](Using the application#the-page-inventory)
+		* [character sheet](Using the application#character-sheet)
+	* [freestyle](Using the application#freestyle)
+	* [create own projects](Using the application#create-own-projects)
 
-* [[Building and development]]
+development :
 * [[The model]]
+	* [the shr5 model](The model#the-shr5-model)
+		* [createable Persona Types](The model#createable-Persona-Types)
+		* [persona](The model#persona)
+		* [modifications](The model#modifications)
+		* [character](The model#character)
+		* [character generator](The model#character-generator)
+			* [freestyle generator](The model#freestyle-generator)
+			* [shr5 core rule generator](The model#shr5-core-rule-generator)
+		* [gear](The model#gear)
+	
+* [[Building and development]]
+
 
 ![client-gui](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/images/simpleOverview.png)
 The [chummer](https://github.com/finsterdexter/chummer2) project seems to be discontinued but some of the resources are already ported the shr5 system, so I write a simple XSL transformation to store the chummer data in the format of the application.

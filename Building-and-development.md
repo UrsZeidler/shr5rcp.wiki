@@ -1,3 +1,5 @@
+# dependencies
+
 The application is developed with eclipse http://eclipse.org/downloads/ currently in version 4.3 kepler, I recommend the [Eclipse Modeling Tools](http://eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr1) as it contains most stuff needed. 
 
 List of dependencies :
@@ -7,7 +9,7 @@ Check out the code with git, simplest to do so is with the eGit plugin in eclips
 
 In build/targetplatform/ you will find the targetplatform for development.
 
-### building
+## building
 
 The shr5 application is a eclipse product export, I use buckmister in combination with jenkins to create these platform dependent product exports.
 

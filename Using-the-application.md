@@ -20,13 +20,13 @@ The objects are mostly stored in a container called shrList, which is a _Beschre
 
 ![generator new](wiki-images/images/model-explorer.png)
 
-You save the resource set back to the disk by using the save button on the to of the exploerer tree.
+You save the resource set back to the disk by using the save button on the to of the explorer tree.
 For a brief overview over the gui elements you can refer to the [emf client platform docu](http://eclipsesource.com/blogs/tutorials/getting-started-with-the-emf-client-platform/#components).
 
 
 ## editing objects
 
-To edit an object you need simply double click it, and the corresponding editor will show up. All the properties ob the object are available for editing. In the context menu of the explorer you can also create new objects of any kind.
+To edit an object you need simply double click it, and the corresponding editor will show up. All the properties of the object are available for editing. In the context menu of the explorer you can also create new objects of any kind.
 
 
 ## create characters by using the generators
@@ -47,6 +47,8 @@ A generator has set of simple states, describing the generation phase it is in.
 
 The shr5 core rule system is described in the [shadowrun fifth edition core rulebook](http://www.shadowruntabletop.com/) and is a kind of priority system. Thanks to the chummer2 project the complete data can be imported. To create a character with the shr5 core rule system, you need a shr5 generator object, linked with the rule system you like. Just double click it and the editor of the generator will open, this is a kind of wizard besides it doesn’t block and you could save the state of the generator whenever you want. In the validation section all violated rules are listed to give you hint what is missing before your character is ready to commit.
 ![validation](wiki-images/images/validation.png)
+
+#### the page generator
 
 When you double click a new shr5 generator it's editor open and look  like this.
 ![generator new](wiki-images/images/shr5-generator-new.png)
@@ -74,7 +76,7 @@ All the gear and the contracts are managed on this page, you also define the nat
 All changes will reflect in the generator ui.
 ![generator ready](wiki-images/images/shr5-generator-ui.png)
 Your character is stored in the group you choose.
-![generator ready](wiki-images/images/character-groups.png)
+![generator group](wiki-images/images/character-groups.png)
 
 
 With the reset command, you will destroy the managed character.
