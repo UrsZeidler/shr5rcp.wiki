@@ -1,3 +1,14 @@
+# using the application
+
+### toc
+
+	* [browsing objects](Using the application#browsing-objects)
+	* [editing objects](Using the application#editing-objects)
+	* [editing objects](Using the application#editing-objects)
+	* [create characters by using the generators](Using the application#create characters by using the generators)
+	* [freestyle](Using the application#freestyle)
+
+
 after [[Installation and starting]] you can browse the resource set(the model tree), and editing objects by double click on them.
 
 ### browsing objects
