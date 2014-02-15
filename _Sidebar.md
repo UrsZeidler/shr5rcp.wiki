@@ -15,5 +15,13 @@ using :
 	* [create own projects](Using the application#create-own-projects)
 
 development :
-* [[Building and development]]
 * [[The model]]
+	* [the shr5 model](The model#the-shr5-model)
+		* [createable Persona Types](The model#createable-Persona-Types)
+		* [persona](The model#persona)
+		* [modifications](The model#modifications)
+		* [character](The model#character)
+		* [character generator](The model#character-generator)
+		* [gear](The model#gear)
+	
+* [[Building and development]]

@@ -1,33 +1,41 @@
 As the development is model centric the model are the vital part of the development and the application. 
 
-### the shr5 model
+* table of content
+	* [the shr5 model](The model#the-shr5-model)
+		* [createable Persona Types](The model#createable-Persona-Types)
+		* [persona](The model#persona)
+		* [modifications](The model#modifications)
+		* [character](The model#character)
+		* [character generator](The model#character-generator)
+		* [gear](The model#gear)
+
+
+# the shr5 model
 
 This model describes the basic elements, the building blocks, in the model and the basic concepts.
 
 
-
-
-#### **createable Persona Types**
+## createable Persona Types
 ![persona types](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/model-images/shr5-createable-personas.png)
 As the persona contains the basic features of a shadowrun character, the persona also comes in types analog to the game system types of course.
 
 
-#### **persona**
+## persona
 ![persona](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/model-images/shr5-persona.png)
 The persona is the basic character. It contains the abilities, the attributes and all the other basic properties for a character. 
 
 ![magic-persona](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/model-images/shr5-magpersona.png)
 The magic aspect extends the persona.
 
-#### **modifications**
+## modifications
 ![magic-persona](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/model-images/shr5-mods.png)
 The modifications alters the properties of the persona. They refers a feature of the persona and the value of the alternation.
 
-#### **character**
+## character
 ![character](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/model-images/shr5Management-character.png)
 The character can be a player character or a non player character, the character describes all the missing aspects of a shadowrunner or even an character in the gameplay.
 
-#### **character generator**
+## character generator
 The Character generators start with the abstract generator, which defines the basic relations.
 ![abstract generator](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/model-images/shr5Management-abstract-generator.png)
 A generator always need to be connected to a generator system. You could define several of generator systems and work with them parallel as each generator is linked to one system.
@@ -42,7 +50,7 @@ The shr5 generator contains all the building constrains and the slots to choose 
 The generator system describes the rules for creating a shadowrun character, the priority system of the core rule book is also described by the model and defined by instances of the system, so besides the imported core rules you could define your own character creation system by by just defining it.
 To create a character with an generator you need to create a character generator, linked with a generation system. The generator keeps track of all choices made to create a character and stays connected with the character after committing the character, start playing with it.
 
-#### **gear**
+## gear
 ![gear](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/model-images/shr5-gear.png)
 All the stuff a runner need.
 
