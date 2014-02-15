@@ -1,4 +1,11 @@
+# Dependencies
+
 As the software is an eclipse product you need to download unpack the software for your system and start the application, you will need to have **java** installed.
+* supported are currently linux 32/64, win32 and macOs
+* zip to unpack
+* java at least 1.6
+
+## starting
 
 After unpacking the application look like this,
 ![import-resources](wiki-images/images/starting-the-app.png)
