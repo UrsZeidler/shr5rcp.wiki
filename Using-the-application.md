@@ -107,7 +107,7 @@ To copy an element simply drag and drop it in the **same** container.
 
 It is good to give a new name to the generator system be be able to distinguish them from another. You could change the basic properties like start karma or the karma to resources factor.  
 
-![define generator system](wiki-images/images/define-shr5-generator-1.png)
+![define generator system](wiki-images/images/define-shr5-generator-2.png)
 
 A good start would be by copy the system and then change the points to gain or disable some options by simply delete them from the system. If you do not use the technomacer, as you don't play with matrix you could simply remove the option, and it is no longer an option.  
 
