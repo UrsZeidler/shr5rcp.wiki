@@ -30,3 +30,5 @@ development :
 		* [gear](The model#gear)
 	
 * [[Building and development]]
+	* [building](Building and development#building)
+	

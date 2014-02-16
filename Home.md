@@ -15,8 +15,10 @@ so these could come handy :
 		* [the page generator](Using the application#the-page-generator)
 		* [the page abstract persona](Using the application#the-page-abstract-persona)
 		* [the page inventory](Using the application#the-page-inventory)
+		* [advancements](Using the application#advancements)
 		* [character sheet](Using the application#character-sheet)
 	* [freestyle](Using the application#freestyle)
+	* [define your own generator system](Using the application#define-your-own-generator-system)
 	* [create own projects](Using the application#create-own-projects)
 
 development :
@@ -32,6 +34,7 @@ development :
 		* [gear](The model#gear)
 	
 * [[Building and development]]
+	* [building](Building and development#building)
 
 
 ![client-gui](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/images/simpleOverview.png)
