@@ -31,8 +31,7 @@ The localization of the software falls in three different parts
 
 1. The resources, as the resources manage their names them self, they need to be in the specific language.
 2. The application, there are some files where all the strings are stored.
-[management.model_de](de.urszeidler.shr5.management.model.edit/plugin_de.properties)
-[management.model_en](de.urszeidler.shr5.management.model.edit/plugin.properties)
+
 
 3. The workbench and the eclipse stuff. These are managed by the [babel project](https://www.eclipse.org/babel/) 
  
