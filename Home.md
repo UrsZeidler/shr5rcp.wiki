@@ -5,6 +5,7 @@ Shr5rcp stand for shadowrun 5.0 rich client platform, it is client based softwar
 **funny at is is the links in the sidemap dont work on this page.** (The home of the wiki.)
 so these could come handy :
 
+
 * [[Installation and starting]]
 	* [starting](Installation and starting#starting)
 * [[Using the application]]
@@ -35,6 +36,7 @@ development :
 	
 * [[Building and development]]
 	* [building](Building and development#building)
+	* [localisation](Building and development#localisation)
 
 
 ![client-gui](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/images/simpleOverview.png)

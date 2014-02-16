@@ -31,4 +31,5 @@ development :
 	
 * [[Building and development]]
 	* [building](Building and development#building)
+	* [localisation](Building and development#localisation)
 	
