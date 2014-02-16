@@ -7,6 +7,7 @@
 	* [shr5 core rule](Using the application#shr5-core-rule)
 		* [the page abstract persona](Using the application#the-page-abstract-persona)
 		* [the page inventory](Using the application#the-page-inventory)
+		* [advancements](Using the application#advancements)
 		* [character sheet](Using the application#character-sheet)
 	* [freestyle](Using the application#freestyle)
 	* [create own projects](Using the application#create-own-projects)
@@ -60,18 +61,19 @@ A character need a group to be associated with, as the group is the primary cont
 When you create your character the _2. create_ section will be opened and the editor get some new pages to edit the created character.
 ![generator ready](wiki-images/images/shr5-generator-created.png)
 Here you can exchange karma for resources and check which points you need to spend.
+With the reset command, you will destroy the managed character.
 
 
 #### the page abstract persona
 ![generator ready](wiki-images/images/shr5-generator-addSkills.png)
 On this page of the editor you define the attributes, skills and other persona related stuff of your character. All skill defined in the resource set are displayed, you could simple add new skills by creating them. The column value hold the skill or group value and the column dice pool displays the corresponding attribute and the effective dice pool.
 Note that on this page you also manage the cyber and bioware also as the spells or ki powers, depending on your persona type.
-Please refer to [[The model]] to get an overview over the types and properties a persona has.
+Please refer to [persona](The model#persona) in the model to get an overview over the types and properties a persona has.
 
 
 #### the page inventory
 ![generator ready](wiki-images/images/shr5-generator-inventar.png)
-All the gear and the contracts are managed on this page, you also define the native language and the main life style, also the sex of your character. This is mostly the managed character part of the object, look to [[The model]].
+All the gear and the contracts are managed on this page, you also define the native language and the main life style, also the sex of your character. This is mostly the managed character part of the object, look to [character](The model#character) in the model section.
 
 
 All changes will reflect in the generator ui.
@@ -80,7 +82,16 @@ Your character is stored in the group you choose.
 ![generator group](wiki-images/images/character-groups.png)
 
 
-With the reset command, you will destroy the managed character.
+#### advancements
+
+On the advancement page you can exchange karma. 
+![character advacements](wiki-images/images/character_advacements.png)
+
+You need to select an advancement type, like increase an attributes or learn a new spell, depending on your character. The software will track two dates associated with the change, the change when you did it in the real world, and a setable date in the shadowrun world.
+
+![character advacements](wiki-images/images/character_advacements-1.png)
+
+
 
 #### character sheet
 
