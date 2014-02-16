@@ -26,7 +26,8 @@ For a brief overview over the gui elements you can refer to the [emf client plat
 
 ## editing objects
 
-To edit an object you need simply double click it, and the corresponding editor will show up. All the properties of the object are available for editing. In the context menu of the explorer you can also create new objects of any kind. To see the different kind of objects refer to the [gear](The model#gear) section in the model document.
+To edit an object you need simply double click it, and the corresponding editor will show up. All the properties of the object are available for editing. In the context menu of the explorer you can also create new objects of any kind. To see the different kind of objects refer to the [gear](The model#gear) and the [modifications](The model#modifications) section in the model document.
+![editor examples](wiki-images/images/editor-examples.png)
 
 
 ## create characters by using the generators

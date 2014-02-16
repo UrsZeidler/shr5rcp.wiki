@@ -3,11 +3,18 @@
 The application is developed with eclipse http://eclipse.org/downloads/ currently in version 4.3 kepler, I recommend the [Eclipse Modeling Tools](http://eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr1) as it contains most stuff needed. 
 
 List of dependencies :
-* 
+* [emf](http://www.eclipse.org/modeling/emf/) of course
+* [EMF Client Platform](http://www.eclipse.org/ecp/) 1.1
+* [nebular widgets](https://www.eclipse.org/nebula/) 
+	* CdateTime
+	* Papaperclip
 
 Check out the code with git, simplest to do so is with the eGit plugin in eclipse.
 
-In build/targetplatform/ you will find the targetplatform for development.
+In **build/targetplatform/** you will find the [targetplatform](http://help.eclipse.org/kepler/index.jsp?topic=%2Forg.eclipse.pde.doc.user%2Fconcepts%2Ftarget.htm) for development. 
+There is one flaw in this target platform as it references the bable repository on my computer. There is no offical update site by now. 
+
+
 
 ## building
 

@@ -52,14 +52,14 @@ The freestyle generator creates a character by a meta type and a persona type, o
 ![magic-persona](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/model-images/shr5Management-shr5Generator.png)
 The shr5 generator contains all the building constrains and the slots to choose the categories.
 
-The generator system describes the rules for creating a shadowrun character, the priority system of the core rule book is also described by the model and defined by instances of the system, so besides the imported core rules you could define your own character creation system by by just defining it.
-To create a character with an generator you need to create a character generator, linked with a generation system. The generator keeps track of all choices made to create a character and stays connected with the character after committing the character, start playing with it.
+The generator system describes the rules for creating a shadowrun character, the priority system of the core rule book is also described by the model and defined by instances of the system, so besides the imported core rules you could define your own character creation system by just defining it.
+To create a character with an generator you need to create a character generator, linked with a generation system. The generator keeps track of all choices made to create a character and stays connected with the character, after committing the and start playing with it.
 
 ## gear
 ![gear](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/model-images/shr5-gear.png)
 All the stuff a runner need.
 
-Most elements are _Beschreibbar_ which means _describable_, they have a name a description and an image. This is a basic concept and is modelled  as an interface. Another basic concept is the _Quelle_ which  describe where in the sourcebook the element can be found.
+Most elements are _Beschreibbar_ which means _describable_, they have a name a description and an image. This is a basic concept and is modeled  as an interface. Another basic concept is the _Quelle_ which  describe where in the sourcebook the element can be found.
 
 
 
