@@ -3,13 +3,23 @@
 The application is developed with eclipse http://eclipse.org/downloads/ currently in version 4.3 kepler, I recommend the [Eclipse Modeling Tools](http://eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr1) as it contains most stuff needed. 
 
 List of dependencies :
-* [emf](http://www.eclipse.org/modeling/emf/) of course
-* [EMF Client Platform](http://www.eclipse.org/ecp/) 1.1
-* [nebular widgets](https://www.eclipse.org/nebula/) 
+* [EMF](http://www.eclipse.org/modeling/emf/) of course
+* [EcoreTools](http://eclipse.org/ecoretools/) to work with the ecore diagram files
+* [EMF Client Platform](http://www.eclipse.org/ecp/) 1.1 *
+* [EMFForms](http://eclipse.org/ecp/emfforms/) 1.1 *
+* [nebular widgets](https://www.eclipse.org/nebula/) * 
 	* CdateTime
-	* Papaperclip
+	* Paperclip
+
+The with * marked feature are the only dependencies you need to install in the [Eclipse Modeling Tools](http://eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr1) platform.
 
 Check out the code with git, simplest to do so is with the eGit plugin in eclipse.
+
+* [eGit](http://eclipse.org/egit/) 
+
+If you are not familiar working with git or egit : [EGit-user-guide](http://wiki.eclipse.org/EGit/User_Guide)
+I would recommend [cloning the repository](http://wiki.eclipse.org/EGit/User_Guide#Cloning_Remote_Repositories).
+
 
 In **build/targetplatform/** you will find the [targetplatform](http://help.eclipse.org/kepler/index.jsp?topic=%2Forg.eclipse.pde.doc.user%2Fconcepts%2Ftarget.htm) for development. 
 There is one flaw in this target platform as it references the bable repository on my computer. There is no offical update site by now. 
