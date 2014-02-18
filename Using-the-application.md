@@ -114,13 +114,18 @@ You can easily create you own set of rules for the shr5 generator.
 
 To copy an element simply drag and drop it in the **same** container.
 
-![define generator system](wiki-images/images/define-shr5-generator-1.png)
+![define generator system1](wiki-images/images/define-shr5-generator-1.png)
 
-It is good to give a new name to the generator system be be able to distinguish them from another. You could change the basic properties like start karma or the karma to resources factor.  
+It is good to give a new name to the generator system be be able to distinguish them from another this one is called __My Own Theme Park With Blackjack and Hookers.__. You could change the basic properties like start karma or the karma to resources factor or disable some options by simply delete them from the system. If you do not use the technomacer, as you don't play with matrix you could simply remove the option, and it is no longer an option.  
 
-![define generator system](wiki-images/images/define-shr5-generator-2.png)
+![define generator system2](wiki-images/images/define-shr5-generator-2.png)
 
-A good start would be by copy the system and then change the points to gain or disable some options by simply delete them from the system. If you do not use the technomacer, as you don't play with matrix you could simply remove the option, and it is no longer an option.  
+You can change the  building options by adding or removing skills for example, to dig deeper take a look at the [shr5 core rule generator model](The model#shr5-core-rule-generator).
+
+![define generator system3](wiki-images/images/define-shr5-generator-3.png)
+
+To use the newly created system you just select the system in the generator.
+
 
 ## create own projects
 
