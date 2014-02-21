@@ -60,7 +60,7 @@ While the gui part uses the eclipse Message NL system [Message Bundles](http://h
 
 3. The workbench and the eclipse stuff. These are managed by the [babel project](https://www.eclipse.org/babel/) 
  
-So if you want to have the application in your preferred language you need to address these three points, if you lucky the bable resources already exist in a good quallity.  
+So if you want to have the application in your preferred language you need to address these three points, if you lucky the bable resources already exist in a good quality.  
  
 
 Currently german and english are supported.
