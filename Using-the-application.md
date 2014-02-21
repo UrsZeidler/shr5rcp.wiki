@@ -127,7 +127,9 @@ You can change the  building options by adding or removing skills for example, t
 To use the newly created system you just select the system in the generator.
 
 You can export a selected resources, like your generator system, to a file by selecting **Export** in the context menu.
+
 ![export elements](wiki-images/images/export-shr5-generator-1.png)
+
 And import the element also by the context menu as a child of the selected element. 
  
 
