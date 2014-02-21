@@ -40,7 +40,13 @@ You import the job via jenkins console.
 The localization of the software falls in three different parts
 
 1. The resources, as the resources manage their names them self, they need to be in the specific language.
-2. The application, there are some files where all the strings are stored.
+2. The application, there are some files where all the strings are stored in a simple name=value format.
+
+[de.urszeidler.shr5.model.edit/plugin.properties](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.model.edit/plugin.properties) 
+[de.urszeidler.shr5.model.edit/plugin_de.properties](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.model.edit/plugin_de.properties) 
+
+[de.urszeidler.shr5.management.model.edit/plugin.properties](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.management.model.edit/plugin.properties) 
+[de.urszeidler.shr5.management.model.edit/plugin.propertiess](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.management.model.edit/plugin_de.properties) 
 
 
 3. The workbench and the eclipse stuff. These are managed by the [babel project](https://www.eclipse.org/babel/) 
