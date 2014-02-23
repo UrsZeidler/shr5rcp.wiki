@@ -2,7 +2,10 @@
 
 Shr5rcp stand for shadowrun 5.0 rich client platform, it is client based software to created and manage shadowrun characters and all the resources describe in the sorcebooks. Shadowrun is a pen and paper rpg ([http://www.shadowruntabletop.com/](http://www.shadowruntabletop.com/))
 
-**funny at is is the links in the sidemap dont work on this page.** (The home of the wiki.)
+![editor examples](wiki-images/images/editor-examples.png)
+
+
+**funny is the links in the sidemap dont work on this page.** (The home of the wiki.)
 so these could come handy :
 
 
