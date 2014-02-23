@@ -35,7 +35,7 @@ The jenkins jobs can be found at  build/jenkins , there are three jobs, one to c
 ![build-pipeline](wiki-images/images/jenkins-building.png)
 
 You import the job via jenkins console.
-If have an other job pushing a release to github which uses the ant script to do so,
+If have an other job pushing a release to github which uses the [ant script](https://github.com/UrsZeidler/shr5rcp/blob/master/build/ant/build.xml) to do so by calling the target __create.release__.
 
 
 ## localisation 
