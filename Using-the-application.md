@@ -13,7 +13,7 @@
 	* [create own projects](Using the application#create-own-projects)
 
 
-after [[Installation and starting]] you can browse the resource set(the model tree), and editing objects by double click on them.
+after [[Installation and starting]] you can browse the resource set(the model tree) and editing objects by double click on them. The resource set are used to be the whole world of your shadowrun universe, the characters you generate, the resource like gears or new skills you create for your group, the creation rules used to create the characters and so on. The resources set is a kind of context, when you create a new items they available for selection in their specific context, for example creating a new firearm some where in the resource set makes it available in all selections where can select from all items or firearms, like buying gear when you create you character and spending resources.   
 
 ## browsing objects
 
