@@ -19,10 +19,6 @@ Every object in the resource set is a resource and can be exported.
 [[wiki-images/images/model-explorer.png|float|align=center]]
 
 
-[[wiki-images/images/BasicResourceSet-1.png|float|align=right]]
-[[wiki-images/images/BasicResourceSet-1.png|float|align=left]]
-[[wiki-images/images/BasicResourceSet-1.png|float|align=center]]
-
 ## browsing objects
 
 [[wiki-images/images/BasicResourceSet-1.png|float|align=right]] It's all about resources. The resources and the resource set are the main concept in this application. There are like a directory structure in which the objects are contain. The objects are mostly stored in a container called shrList, which is a _Beschreibbar_ and can have a name and an image, also a description for clarification or what ever. This list is used to group the objects together, in the explorer view you can show the child of the element by expanding it.
