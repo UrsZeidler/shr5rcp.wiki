@@ -13,9 +13,11 @@
 	* [create own projects](Using the application#create-own-projects)
 
 
-after [[Installation and starting]] you can browse the resource set(the model tree) and editing objects by double click on them. The resource set are used to be the whole world of your shadowrun universe, the characters you generate, the resource like gears or new skills you create for your group, the creation rules used to create the characters and so on. The resources set is a kind of context or database where all objects live in, when you create a new items they are available for selection in their specific context, for example creating a new firearm some where in the resource set makes it available in all selections where can select from all items or firearms, like buying gear when you create you character and spending resources.[[wiki-images/images/model-explorer.png|float|align=center]]
+after [[Installation and starting]] you can browse the resource set(the model tree) and editing objects by double click on them. The resource set are used to be the whole world of your shadowrun universe, the characters you generate, the resource like gears or new skills you create for your group, the creation rules used to create the characters and so on. The resources set is a kind of context or database where all objects live in, when you create a new items they are available for selection in their specific context, for example creating a new firearm some where in the resource set makes it available in all selections where can select from all items or firearms, like buying gear when you create you character and spending resources.
 A resource set is bound to a project (see [create own projects](Using the application#create-own-projects) ) and is simply a xmi document in the workspace. The workspace it self is located in the directory __shr_workspace/__ normally in the application directory 
 Every object in the resource set is a resource and can be exported.    
+[[wiki-images/images/model-explorer.png|float|align=center]]
+
 
 [[wiki-images/images/BasicResourceSet-1.png|float|align=right]]
 [[wiki-images/images/BasicResourceSet-1.png|float|align=left]]
