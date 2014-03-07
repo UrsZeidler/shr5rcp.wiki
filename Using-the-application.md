@@ -19,14 +19,14 @@ Every object in the resource set is a resource and can be exported.
 
 ## browsing objects
 
-[[images/BasicResourceSet-1.png|frame|alt=test2]]
+[[wiki-images/images/BasicResourceSet-1.png|frame|alt=test2]]
 All about resources.
-The resources and the resource set are the main concept in this application. There are like a directory structure in which the objects are contain.[[images/BasicResourceSet-2.png|align=center]]
+The resources and the resource set are the main concept in this application. There are like a directory structure in which the objects are contain.[[wiki-images/images/BasicResourceSet-2.png|align=center]]
 The objects are mostly stored in a container called shrList, which is a _Beschreibbar_ and can have a name and an image, also a description for clarification or what ever. This list is used to group the objects together, in the explorer view you can show the child of the element by expanding it.
 
 ![generator new](wiki-images/images/model-explorer.png)
 
-[[images/model-explorer.png|align=float]]
+[[wiki-images/images/model-explorer.png|align=float]]
 You save the resource set back to the disk by using the save button on the to of the explorer tree.
 For a brief overview over the gui elements you can refer to the [emf client platform docu](http://eclipsesource.com/blogs/tutorials/getting-started-with-the-emf-client-platform/#components).
 
