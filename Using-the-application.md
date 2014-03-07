@@ -14,22 +14,21 @@
 
 
 after [[Installation and starting]] you can browse the resource set(the model tree) and editing objects by double click on them. The resource set are used to be the whole world of your shadowrun universe, the characters you generate, the resource like gears or new skills you create for your group, the creation rules used to create the characters and so on. The resources set is a kind of context or database where all objects live in, when you create a new items they are available for selection in their specific context, for example creating a new firearm some where in the resource set makes it available in all selections where can select from all items or firearms, like buying gear when you create you character and spending resources.
-A resource set is bound to a project (see [create own projects](Using the application#create-own-projects) ) and is simply a xmi document in the workspace. The workspace it self is located in the directory shr_workspace/ normally in the application directory 
+A resource set is bound to a project (see [create own projects](Using the application#create-own-projects) ) and is simply a xmi document in the workspace. The workspace it self is located in the directory __shr_workspace/__ normally in the application directory 
 Every object in the resource set is a resource and can be exported.    
 
 ## browsing objects
 
-[[wiki-images/images/BasicResourceSet-1.png|frame|alt=test2]]
 All about resources.
-The resources and the resource set are the main concept in this application. There are like a directory structure in which the objects are contain.[[wiki-images/images/BasicResourceSet-2.png|align=center]]
-The objects are mostly stored in a container called shrList, which is a _Beschreibbar_ and can have a name and an image, also a description for clarification or what ever. This list is used to group the objects together, in the explorer view you can show the child of the element by expanding it.
+The resources and the resource set are the main concept in this application. There are like a directory structure in which the objects are contain.
+The objects are mostly stored in a container called shrList, which is a _Beschreibbar_ and can have a name and an image, also a description for clarification or what ever. This list is used to group the objects together, in the explorer view you can show the child of the element by expanding it.[[wiki-images/images/BasicResourceSet-1.png|align=float]]
 
-![generator new](wiki-images/images/model-explorer.png)
+[[wiki-images/images/model-explorer.png|align=float]]
 
 [[wiki-images/images/model-explorer.png|align=float]]
 You save the resource set back to the disk by using the save button on the to of the explorer tree.
 For a brief overview over the gui elements you can refer to the [emf client platform docu](http://eclipsesource.com/blogs/tutorials/getting-started-with-the-emf-client-platform/#components).
-
+[[wiki-images/images/BasicResourceSet-2.png|align=float]]
 
 ## editing objects
 
