@@ -25,9 +25,7 @@ The objects are mostly stored in a container called shrList, which is a _Beschre
 
 [[wiki-images/images/model-explorer.png|align=float]]
 
-[[wiki-images/images/model-explorer.png|align=float]]
-You save the resource set back to the disk by using the save button on the to of the explorer tree.
-For a brief overview over the gui elements you can refer to the [emf client platform docu](http://eclipsesource.com/blogs/tutorials/getting-started-with-the-emf-client-platform/#components).
+[[wiki-images/images/model-explorer.png|align=float]]You save the resource set back to the disk by using the save button on the to of the explorer tree. For a brief overview over the gui elements you can refer to the [emf client platform docu](http://eclipsesource.com/blogs/tutorials/getting-started-with-the-emf-client-platform/#components).
 [[wiki-images/images/BasicResourceSet-2.png|align=float]]
 
 ## editing objects
