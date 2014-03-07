@@ -34,7 +34,7 @@ You save the resource set back to the disk by using the save button on the to of
 ## editing objects
 
 To edit an object you need simply double click it, and the corresponding editor will show up. All the properties of the object are available for editing. In the context menu of the explorer you can also create new objects of any kind. To see the different kind of objects refer to the [gear](The model#gear) and the [modifications](The model#modifications) section in the model document.
-![editor examples](wiki-images/images/editor-examples.png)
+[[wiki-images/images/editor-examples.png]]
 
 
 ## create characters by using the generators
@@ -54,48 +54,48 @@ A generator has set of simple states, describing the generation phase it is in.
 ### shr5 core rule
 
 The shr5 core rule system is described in the [shadowrun fifth edition core rulebook](http://www.shadowruntabletop.com/) and is a kind of priority system. Thanks to the chummer2 project the complete data can be imported. To create a character with the shr5 core rule system, you need a shr5 generator object, linked with the rule system you like. Just double click it and the editor of the generator will open, this is a kind of wizard besides it doesn’t block and you could save the state of the generator whenever you want. In the validation section all violated rules are listed to give you hint what is missing before your character is ready to commit.
-![validation](wiki-images/images/validation.png)
+[[wiki-images/images/validation.png]]
 
 #### the page generator
 
 When you double click a new shr5 generator it's editor open and look  like this.
-![generator new](wiki-images/images/shr5-generator-new.png)
+[[wiki-images/images/shr5-generator-new.png]]
 A character need a group to be associated with, as the group is the primary container for a managed character.
 
-![generator ready](wiki-images/images/shr5-generator-ready.png)
+[[wiki-images/images/shr5-generator-ready.png]]
 
 When you create your character the _2. create_ section will be opened and the editor get some new pages to edit the created character.
-![generator ready](wiki-images/images/shr5-generator-created.png)
+[[wiki-images/images/shr5-generator-created.png]]
 Here you can exchange karma for resources and check which points you need to spend.
 With the reset command, you will destroy the managed character.
 
 
 #### the page abstract persona
-![generator ready](wiki-images/images/shr5-generator-addSkills.png)
+[[wiki-images/images/shr5-generator-addSkills.png]]
 On this page of the editor you define the attributes, skills and other persona related stuff of your character. All skill defined in the resource set are displayed, you could simple add new skills by creating them. The column value hold the skill or group value and the column dice pool displays the corresponding attribute and the effective dice pool.
 Note that on this page you also manage the cyber and bioware also as the spells or ki powers, depending on your persona type.
 Please refer to [persona](The model#persona) in the model to get an overview over the types and properties a persona has.
 
 
 #### the page inventory
-![generator ready](wiki-images/images/shr5-generator-inventar.png)
+[[wiki-images/images/shr5-generator-inventar.png]]
 All the gear and the contracts are managed on this page, you also define the native language and the main life style, also the sex of your character. This is mostly the managed character part of the object, look to [character](The model#character) in the model section.
 
 
 All changes will reflect in the generator ui.
-![generator ready](wiki-images/images/shr5-generator-ui.png)
+[[wiki-images/images/shr5-generator-ui.png]]
 Your character is stored in the group you choose.
-![generator group](wiki-images/images/character-groups.png)
+[[wiki-images/images/character-groups.png]]
 
 
 #### advancements
 
 On the advancement page you can exchange karma. 
-![character advacements](wiki-images/images/character_advacements.png)
+[[wiki-images/images/character_advacements.png]]
 
 You need to select an advancement type, like increase an attributes or learn a new spell, depending on your character. The software will track two dates associated with the change, the change when you did it in the real world, and a setable date in the shadowrun world.
 
-![character advacements](wiki-images/images/character_advacements-1.png)
+[[wiki-images/images/character_advacements-1.png]]
 
 
 
@@ -109,34 +109,32 @@ When you change  your character you need to refresh the printing.
 ### freestyle
 
 The freestyle generator has no rules. You need to choose between an already created persona or define the metype and the persona type to create. After that you could change the properties of the character and commit all time.
-![create new project](wiki-images/images/freestyle-generator-1.png)
-![create new project](wiki-images/images/freestyle-generator-2.png)
+[[wiki-images/images/freestyle-generator-1.png]]
+[[wiki-images/images/freestyle-generator-2.png]]
  
 
 ### define your own generator system
 
 You can easily create you own set of rules for the shr5 generator.
-![copy generator system](wiki-images/images/copy-shr5-generator.png)
+[[wiki-images/images/copy-shr5-generator.png]]
 
 To copy an element simply drag and drop it in the **same** container.
 
-![define generator system1](wiki-images/images/define-shr5-generator-1.png)
+[[wiki-images/images/define-shr5-generator-1.png]]
 
 It is good to give a new name to the generator system be be able to distinguish them from another this one is called __My Own Theme Park With Blackjack and Hookers.__. You could change the basic properties like start karma or the karma to resources factor or disable some options by simply delete them from the system. If you do not use the technomacer, as you don't play with matrix you could simply remove the option, and it is no longer an option.  
 
-![define generator system2](wiki-images/images/define-shr5-generator-2.png)
+[[wiki-images/images/define-shr5-generator-2.png]]
 
 You can change the  building options by adding or removing skills for example, to dig deeper take a look at the [shr5 core rule generator model](The model#shr5-core-rule-generator).
 
-![define generator system3](wiki-images/images/define-shr5-generator-3.png)
+[[wiki-images/images/define-shr5-generator-3.png]]
 
 To use the newly created system you just select the system in the generator.
 
-You can export a selected resources, like your generator system, to a file by selecting **Export** in the context menu.
+### Export your resources
 
-![export elements](wiki-images/images/export-shr5-generator-1.png)
-
-And import the element also by the context menu as a child of the selected element. 
+You can export a selected resources, like your generator system, to a file by selecting the elemet and use the **Export** action in the context menu. [[wiki-images/images/export-shr5-generator-1.png|float]] And import the element also by the context menu as a child of the selected element. 
  
 
 
@@ -145,9 +143,9 @@ And import the element also by the context menu as a child of the selected eleme
 You could created your own projects and resources set as described here :
 
 1. create a new project 
-![create new project](wiki-images/images/createProject-1.png)
+[[wiki-images/images/createProject-1.png]]
 2. import the resource set 
-![import-resources](wiki-images/images/prepare-workspace.png)
+[[wiki-images/images/prepare-workspace.png]]
 You select the workspace provider and name the project, after you select the resource set file, it is named _build/out/shr5.xmi_ and press finish.
 
 If you don't have a copy of the project checked out because you are not a developer or what so ever, you can get it from here :
