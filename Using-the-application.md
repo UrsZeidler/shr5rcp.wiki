@@ -20,7 +20,7 @@ After [[Installation and starting]] you can browse the resource set(the model tr
 [[wiki-images/images/BasicResourceSet-1.png|float]] The resources set is a kind of context or database or your file system, where all objects live in. The simples analogies would be the filesystem, and the model explorer is your file system Explorer with an integrated editor. You use it to browse thru your object tree, select elements and via context menu you can **add child objects**, **delete** or **import childs** or **export** the objects. For a brief overview over the gui elements you can refer to the [emf client platform docu](http://eclipsesource.com/blogs/tutorials/getting-started-with-the-emf-client-platform/#components).
 
 When you create a new items they are available for selection in their specific context, for example creating a new firearm some where in the resource set makes it available in all selections where can select a firearm, like buying gear. The objects are mostly stored in a container called **shrList**, which is a **Beschreibbar** and can have a name and an image, also a description for clarification. This list is used to group the objects together, in the explorer view you can show the child of the element by expanding it.
-[[wiki-images/images/BasicResourceSet-2.png|float]]
+[[wiki-images/images/BasicResourceSet-2.png|align=right|float]]
 The first shrList called **resources** contains all the definition stuff grouped by their type. Most of the resources came from an import of the cummer2 resources.
 
 [[wiki-images/images/model-explorer.png|align=right]]
