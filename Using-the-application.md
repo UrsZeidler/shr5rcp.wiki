@@ -24,7 +24,7 @@ After [[Installation and starting]] you can browse the resource set(the model tr
 
 When you create a new items they are available for selection in their specific context, for example creating a new firearm some where in the resource set makes it available in all selections where can select a firearm, like buying gear. The objects are mostly stored in a container called **shrList**, which is a **Beschreibbar** and can have a name and an image, also a description for clarification. This list is used to group the objects together, in the explorer view you can show the child of the element by expanding it.
 
-[[wiki-images/images/BasicResourceSet-2.png|align=right]]
+[[wiki-images/images/BasicResourceSet-2.png|align=right|float]]
 The first shrList called **resources** contains all the definition stuff grouped by their type. Most of the resources came from an import of the cummer2 resources. There are all the available items, skills ect. located.
 
 A resource set is bound to a project (see [create own projects](Using the application#create-own-projects) ) and is simply a [xmi](http://de.wikipedia.org/wiki/XMI) document in the workspace. The workspace it self is located in the directory **shr_workspace/** normally in the application directory. 
@@ -35,7 +35,7 @@ Every object in the resource set is a resource and can be exported. See [export 
 
 It's all about resources. The resources and the resource set are the main concept in this application. There are like a directory structure in which the objects are contain. The objects are mostly stored in a container called shrList, which is a **Beschreibbar** and can have a name and an image, also a description for clarification or what ever. This list is used to group the objects together, in the explorer view you can show the child of the element by expanding it.
 
-You save the resource set back to the disk by using the save button on the to of the explorer tree or the **save project** menu. [[wiki-images/images/model-explorer.png|float]].
+You save the resource set back to the disk by using the save button on the to of the explorer tree or the **save project** menu. [[wiki-images/images/model-explorer.png|float|align=left]].
 
 
 ## editing objects
