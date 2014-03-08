@@ -89,6 +89,7 @@ With the reset command, you will destroy the managed character.
 
 
 #### the page abstract persona
+
 [[wiki-images/images/shr5-generator-addSkills.png]]
 On this page of the editor you define the attributes, skills and other persona related stuff of your character. All skill defined in the resource set are displayed, you could simple add new skills by creating them. The column value hold the skill or group value and the column dice pool displays the corresponding attribute and the effective dice pool.
 Note that on this page you also manage the cyber and bioware also as the spells or ki powers, depending on your persona type.
@@ -96,9 +97,9 @@ Please refer to [persona](The model#persona) in the model to get an overview ove
 
 
 #### the page inventory
+
 [[wiki-images/images/shr5-generator-inventar.png]]
 All the gear and the contracts are managed on this page, you also define the native language and the main life style, also the sex of your character. This is mostly the managed character part of the object, look to [character](The model#character) in the model section.
-
 
 All changes will reflect in the generator ui.
 [[wiki-images/images/shr5-generator-ui.png]]
@@ -133,8 +134,9 @@ The freestyle generator has no rules. You need to choose between an already crea
 ### grunts
 
 Grunts are described in the core rule book at page 378 as stated there are groups of npc.
-You can create grunt group as child of the **Gamemaster Management** object, the grunts stats it self are defined as non player character and simply referred.  
+You can create grunt group as child of the **Gamemaster Management** object(see [management](The model#management)), the grunts stats it self are defined as non player character and simply referred.  
 [[wiki-images/images/create-grunt-group.png]]
+
 
 
 ### define your own generator system
