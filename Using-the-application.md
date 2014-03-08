@@ -1,4 +1,3 @@
-# using the application
 
 * table of content
 	* [browsing objects](Using the application#browsing-objects)
@@ -13,19 +12,21 @@
 	* [create own projects](Using the application#create-own-projects)
 
 
-[[wiki-images/images/BasicResourceSet-1.png|float]]
+# using the application
 
-After [[Installation and starting]] you can browse the resource set(the model tree) and editing objects by double click on them. The resource set are used to be the whole world of your shadowrun universe, the characters you generate, the resource like gears or new skills you create for your group, the creation rules used to create the characters and so on. The resources set is a kind of context or database where all objects live in, when you create a new items they are available for selection in their specific context, for example creating a new firearm some where in the resource set makes it available in all selections where can select from all items or firearms, like buying gear when you create you character and spending resources.
+After [[Installation and starting]] you can browse the resource set(the model tree) and view/edit objects by double click them. The resource set are used to be the whole world of your shadowrun universe, the characters you generate, the resource like gears or new skills you create for your group, the creation rules used to create the characters and so on. The resources set is a kind of context or database or your file system where all objects live in, when you create a new items they are available for selection in their specific context, for example creating a new firearm some where in the resource set makes it available in all selections where can select from all items or firearms, like buying gear when you create you character and spending resources. The objects are mostly stored in a container called **shrList**, which is a **Beschreibbar** and can have a name and an image, also a description for clarification. This list is used to group the objects together, in the explorer view you can show the child of the element by expanding it.
+[[wiki-images/images/BasicResourceSet-1.png|float]]
+There is one shrList called **resources** it 
 
 [[wiki-images/images/model-explorer.png|align=center]]
-A resource set is bound to a project (see [create own projects](Using the application#create-own-projects) ) and is simply a xmi document in the workspace. The workspace it self is located in the directory __shr_workspace/__ normally in the application directory 
+A resource set is bound to a project (see [create own projects](Using the application#create-own-projects) ) and is simply a xmi document in the workspace. The workspace it self is located in the directory __shr_workspace/__ normally in the application directory. 
 Every object in the resource set is a resource and can be exported.    
 
 
 
 ## browsing objects
 
-It's all about resources. The resources and the resource set are the main concept in this application. There are like a directory structure in which the objects are contain. The objects are mostly stored in a container called shrList, which is a _Beschreibbar_ and can have a name and an image, also a description for clarification or what ever. This list is used to group the objects together, in the explorer view you can show the child of the element by expanding it.
+It's all about resources. The resources and the resource set are the main concept in this application. There are like a directory structure in which the objects are contain. The objects are mostly stored in a container called shrList, which is a **Beschreibbar** and can have a name and an image, also a description for clarification or what ever. This list is used to group the objects together, in the explorer view you can show the child of the element by expanding it.
 
 You save the resource set back to the disk by using the save button on the to of the explorer tree. [[wiki-images/images/model-explorer.png|float]] For a brief overview over the gui elements you can refer to the [emf client platform docu](http://eclipsesource.com/blogs/tutorials/getting-started-with-the-emf-client-platform/#components).
 
