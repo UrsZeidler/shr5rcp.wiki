@@ -119,7 +119,7 @@ You need to select an advancement type, like increase an attributes or learn a n
 #### character sheet
 
 You can find the Character sheet as last page in the character and generator editor. For now you cloud print a basic character sheet containing  most information needed to play.
-![character sheet](wiki-images/images/character_sheet.png)
+[[wiki-images/images/character_sheet.png]]
 
 When you change  your character you need to refresh the printing.
 
@@ -136,7 +136,8 @@ The freestyle generator has no rules. You need to choose between an already crea
 Grunts are described in the core rule book at page 378 as stated there are groups of npc.
 You can create grunt group as child of the **Gamemaster Management** object(see [management](The model#management)), the grunts stats it self are defined as non player character and simply referred.  
 [[wiki-images/images/create-grunt-group.png]]
-
+The sheet of the grout group contains the data needed for using it in the game play.
+[[wiki-images/images/grunt-group-sheet.png]]
 
 
 ### define your own generator system

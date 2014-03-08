@@ -15,7 +15,7 @@ using :
 		* [freestyle](Using the application#freestyle)
 		* [grunts](Using the application#grunts)
 		* [define your own generator system](Using the application#define-your-own-generator-system)
-		* [Export your resources](Using the application#export-your-resources)		
+		* [export your resources](Using the application#export-your-resources)		
 	* [create own projects](Using the application#create-own-projects)		
 
 development :
