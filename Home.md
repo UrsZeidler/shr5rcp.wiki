@@ -16,21 +16,25 @@ For now it contains :
 so these could come handy :
 
 
+using :
 * [[Installation and starting]]
 	* [starting](Installation and starting#starting)
 * [[Using the application]]
 	* [browsing objects](Using the application#browsing-objects)
 	* [editing objects](Using the application#editing-objects)
+		* [using your own images](Using the application#using-your-own-images)
+			* [importing images](Using the application#importing-images)
 	* [create characters by using the generators](Using the application#create-characters-by-using-the-generators)
-	* [shr5 core rule](Using the application#shr5-core-rule)
-		* [the page generator](Using the application#the-page-generator)
-		* [the page abstract persona](Using the application#the-page-abstract-persona)
-		* [the page inventory](Using the application#the-page-inventory)
-		* [advancements](Using the application#advancements)
-		* [character sheet](Using the application#character-sheet)
-	* [freestyle](Using the application#freestyle)
-	* [define your own generator system](Using the application#define-your-own-generator-system)
-	* [create own projects](Using the application#create-own-projects)
+		* [shr5 core rule](Using the application#shr5-core-rule)
+			* [the page abstract persona](Using the application#the-page-abstract-persona)
+			* [the page inventory](Using the application#the-page-inventory)
+			* [advancements](Using the application#advancements)
+			* [character sheet](Using the application#character-sheet)
+		* [freestyle](Using the application#freestyle)
+		* [grunts](Using the application#grunts)
+		* [define your own generator system](Using the application#define-your-own-generator-system)
+		* [export your resources](Using the application#export-your-resources)		
+	* [create own projects](Using the application#create-own-projects)		
 
 development :
 * [[The model]]
@@ -49,7 +53,7 @@ development :
 	* [localisation](Building and development#localisation)
 
 
-![client-gui](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/images/simpleOverview.png)
+[[wiki-images/images/simpleOverview.png]]
 The [chummer](https://github.com/finsterdexter/chummer2) project seems to be discontinued but some of the resources are already ported the shr5 system, so I write a simple XSL transformation to store the chummer data in the format of the application.
 ![client-gui1](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/images/character.png)
 There are several customized editors to edit the resources.

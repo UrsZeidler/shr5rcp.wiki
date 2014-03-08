@@ -28,7 +28,7 @@ When you create a new items they are available for selection in their specific c
 The first shrList called **resources** contains all the definition stuff grouped by their type. Most of the resources came from an import of the cummer2 resources. There are all the available items, skills ect. located.
 
 A resource set is bound to a project (see [create own projects](Using the application#create-own-projects) ) and is simply a [xmi](http://de.wikipedia.org/wiki/XMI) document in the workspace. The workspace it self is located in the directory **shr_workspace/** normally in the application directory. 
-Every object in the resource set is a resource and can be exported. See [Export/Import your resources](Using the application#Export-your-resources).    
+Every object in the resource set is a resource and can be exported. See [export your resources](Using the application#export-your-resources).    
 [[wiki-images/images/model-explorer.png|align=left]]
 
 
