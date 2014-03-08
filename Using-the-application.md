@@ -10,23 +10,22 @@
 			* [character sheet](Using the application#character-sheet)
 		* [freestyle](Using the application#freestyle)
 		* [define your own generator system](Using the application#define-your-own-generator-system)
+		* [Export/Import your resources](Using the application#Export-your-resources)		
 	* [create own projects](Using the application#create-own-projects)		
 
 
 # using the application
 
-[[_TOC_]]
 After [[Installation and starting]] you can browse the resource set(the model tree) and view/edit objects by double click them. The resource set are used to be the whole world of your shadowrun universe, the characters you generate, the resource like gears or new skills you create for your group, the creation rules used to create the characters and so on. 
 [[wiki-images/images/BasicResourceSet-1.png|float]] The resources set is a kind of context or database or your file system, where all objects live in. The simples analogies would be the filesystem, and the model explorer is your file system Explorer with an integrated editor. You use it to browse thru your object tree, select elements and via context menu you can **add child objects**, **delete** or **import childs** or **export** the objects. For a brief overview over the gui elements you can refer to the [emf client platform docu](http://eclipsesource.com/blogs/tutorials/getting-started-with-the-emf-client-platform/#components).
-[[]]
 
 When you create a new items they are available for selection in their specific context, for example creating a new firearm some where in the resource set makes it available in all selections where can select a firearm, like buying gear. The objects are mostly stored in a container called **shrList**, which is a **Beschreibbar** and can have a name and an image, also a description for clarification. This list is used to group the objects together, in the explorer view you can show the child of the element by expanding it.
 [[wiki-images/images/BasicResourceSet-2.png|float]]
 The first shrList called **resources** contains all the definition stuff grouped by their type. Most of the resources came from an import of the cummer2 resources.
 
 [[wiki-images/images/model-explorer.png|align=right]]
-A resource set is bound to a project (see [create own projects](Using the application#create-own-projects) ) and is simply a xmi document in the workspace. The workspace it self is located in the directory **shr_workspace/** normally in the application directory. 
-Every object in the resource set is a resource and can be exported.    
+A resource set is bound to a project (see [create own projects](Using the application#create-own-projects) ) and is simply a [xmi](http://de.wikipedia.org/wiki/XMI) document in the workspace. The workspace it self is located in the directory **shr_workspace/** normally in the application directory. 
+Every object in the resource set is a resource and can be exported. See [Export/Import your resources](Using the application#Export-your-resources).    
 
 
 ## browsing objects
@@ -141,6 +140,9 @@ To use the newly created system you just select the system in the generator.
 ### Export your resources
 
 You can export a selected resources, like your generator system, to a file by selecting the elemet and use the **Export** action in the context menu. [[wiki-images/images/export-shr5-generator-1.png|float]] And import the element also by the context menu as a child of the selected element. 
+You can use the import and export function to migrate your data from one version to another. Normally there should be no compatibility problem.
+
+If you want to creates your own report of the data, like in chummer the data format is a xml dialect and you can use xslt for example.
  
 
 
