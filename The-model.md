@@ -2,6 +2,7 @@ As the development is model centric the model are the vital part of the developm
 
 * table of content
 	* [the shr5 model](The model#the-shr5-model)
+		* [management](The model#management)
 		* [createable Persona Types](The model#createable-Persona-Types)
 		* [persona](The model#persona)
 		* [modifications](The model#modifications)
@@ -14,6 +15,12 @@ As the development is model centric the model are the vital part of the developm
 # the shr5 model
 
 This model describes the basic elements, the building blocks, in the model and the basic concepts. It contains the types of all objects described by the core rule book. The element of the model defines the structure and behavior of a specific type of objects. The notation of the diagrams are a simple [uml](http://en.wikipedia.org/wiki/Class_diagram) style ([Ecore](http://wiki.eclipse.org/Ecore_Tools) which is a [EMOF](http://en.wikipedia.org/wiki/Meta-Object_Facility)).
+
+## management
+
+The management container mainly serve the purpose to reduce the number of create able child objects to the one a gamemaster need to access in most times.
+[[wiki-images/model-images/GameMasterManagement.png]]
+
 
 
 ## createable Persona Types

@@ -10,7 +10,7 @@
 			* [character sheet](Using the application#character-sheet)
 		* [freestyle](Using the application#freestyle)
 		* [define your own generator system](Using the application#define-your-own-generator-system)
-		* [Export your resources](Using the application#Export-your-resources)		
+		* [Export your resources](Using the application#export-your-resources)		
 	* [create own projects](Using the application#create-own-projects)		
 
 
@@ -41,6 +41,18 @@ You save the resource set back to the disk by using the save button on the to of
 
 To edit an object you need simply double click it, and the corresponding editor will show up. All the properties of the object are available for editing. In the context menu of the explorer you can also create new objects of any kind. To see the different kind of objects refer to the [gear](The model#gear) and the [modifications](The model#modifications) section in the model document.
 [[wiki-images/images/editor-examples.png]]
+
+### using your own images
+
+As the **Beschreibbar** contract contains an image which is used in the for example in the tree you might want to change/set the image of a **Beschreibbar** in its editor with the **change** button. In the dialog you can select images in your workspace, simply type the name or a wildcard and the dialog will show up the corresponding files in your workspace. 
+
+#### importing images
+
+To provide the workspace with your own files you need to import them with the **import** action in the menu project. 
+
+Here you select _File System_ and choose _next_ 
+[[wiki-images/images/import-images.png]]
+The convention is to use the _shr5Resource/images_ folder for the images, after import these files are also available in the **change** image dialog, simply by typing the beginning of the file name.
 
 
 ## create characters by using the generators
@@ -100,9 +112,7 @@ On the advancement page you can exchange karma.
 [[wiki-images/images/character_advacements.png]]
 
 You need to select an advancement type, like increase an attributes or learn a new spell, depending on your character. The software will track two dates associated with the change, the change when you did it in the real world, and a setable date in the shadowrun world.
-
 [[wiki-images/images/character_advacements-1.png]]
-
 
 
 #### character sheet
@@ -112,12 +122,20 @@ You can find the Character sheet as last page in the character and generator edi
 
 When you change  your character you need to refresh the printing.
 
+
 ### freestyle
 
 The freestyle generator has no rules. You need to choose between an already created persona or define the metype and the persona type to create. After that you could change the properties of the character and commit all time.
 [[wiki-images/images/freestyle-generator-1.png]]
 [[wiki-images/images/freestyle-generator-2.png]]
- 
+
+
+### grunts
+
+Grunts are described in the core rule book at page 378 as stated there are groups of npc.
+You can create grunt group as child of the **Gamemaster Management** object, the grunts stats it self are defined as non player character and simply referred.  
+[[wiki-images/images/create-grunt-group.png]]
+
 
 ### define your own generator system
 
@@ -138,7 +156,8 @@ You can change the  building options by adding or removing skills for example, t
 
 To use the newly created system you just select the system in the generator.
 
-### Export your resources
+
+### export your resources
 
 You can export a selected resources, like your generator system, to a file by selecting the elemet and use the **Export** action in the context menu. [[wiki-images/images/export-shr5-generator-1.png|float]] And import the element also by the context menu as a child of the selected element. 
 You can use the import and export function to migrate your data from one version to another. Normally there should be no compatibility problem.
