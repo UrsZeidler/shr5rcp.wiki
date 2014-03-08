@@ -2,6 +2,8 @@
 * table of content
 	* [browsing objects](Using the application#browsing-objects)
 	* [editing objects](Using the application#editing-objects)
+		* [using your own images](Using the application#using-your-own-images)
+			* [importing images](Using the application#importing-images)
 	* [create characters by using the generators](Using the application#create-characters-by-using-the-generators)
 		* [shr5 core rule](Using the application#shr5-core-rule)
 			* [the page abstract persona](Using the application#the-page-abstract-persona)
@@ -34,7 +36,7 @@ Every object in the resource set is a resource and can be exported. See [Export/
 
 It's all about resources. The resources and the resource set are the main concept in this application. There are like a directory structure in which the objects are contain. The objects are mostly stored in a container called shrList, which is a **Beschreibbar** and can have a name and an image, also a description for clarification or what ever. This list is used to group the objects together, in the explorer view you can show the child of the element by expanding it.
 
-You save the resource set back to the disk by using the save button on the to of the explorer tree. [[wiki-images/images/model-explorer.png|float]] For a brief overview over the gui elements you can refer to the [emf client platform docu](http://eclipsesource.com/blogs/tutorials/getting-started-with-the-emf-client-platform/#components).
+You save the resource set back to the disk by using the save button on the to of the explorer tree. [[wiki-images/images/model-explorer.png|float]].
 
 [[wiki-images/images/BasicResourceSet-2.png|float]]
 

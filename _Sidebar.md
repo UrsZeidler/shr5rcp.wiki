@@ -6,6 +6,8 @@ using :
 * [[Using the application]]
 	* [browsing objects](Using the application#browsing-objects)
 	* [editing objects](Using the application#editing-objects)
+		* [using your own images](Using the application#using-your-own-images)
+			* [importing images](Using the application#importing-images)
 	* [create characters by using the generators](Using the application#create-characters-by-using-the-generators)
 		* [shr5 core rule](Using the application#shr5-core-rule)
 			* [the page abstract persona](Using the application#the-page-abstract-persona)
