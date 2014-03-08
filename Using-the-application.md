@@ -136,7 +136,9 @@ The freestyle generator has no rules. You need to choose between an already crea
 Grunts are described in the core rule book at page 378 as stated there are groups of npc.
 You can create grunt group as child of the **Gamemaster Management** object(see [management](The model#management)), the grunts stats it self are defined as non player character and simply referred.  
 [[wiki-images/images/create-grunt-group.png]]
-The sheet of the grout group contains the data needed for using it in the game play.
+In the grunt group editor you create the groups you need and link then to a **Non player character**, set the professional rating and so on.
+[[wiki-images/images/grunt-group-editor.png]]
+The sheet of the grunt group contains the data needed for using it in the game play.
 [[wiki-images/images/grunt-group-sheet.png]]
 
 
