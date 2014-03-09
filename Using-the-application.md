@@ -41,16 +41,16 @@ You save the resource set back to the disk by using the save button on the to of
 
 ## editing objects
 
-To edit an object you need simply double click it, and the corresponding editor will show up. All the properties of the object are available for editing. In the context menu of the explorer you can also create new objects of any kind. To see the different kind of objects refer to the [gear](The model#gear) and the [modifications](The model#modifications) section in the model document.
+To edit an object you need simply double click it, and the corresponding editor will show up. All the properties of the object are available for editing. In the context menu of the explorer you can also create new objects as child of the selected object. To see the different kind of objects refer to the [gear](The model#gear) and the [modifications](The model#modifications) section in the model document.
 [[wiki-images/images/editor-examples.png]]
 
 ### using your own images
 
-As the **Beschreibbar** contract contains an image which is used in the for example in the tree you might want to change/set the image of a **Beschreibbar** in its editor with the **change** button. In the dialog you can select images in your workspace, simply type the name or a wildcard and the dialog will show up the corresponding files in your workspace. 
+As the **Beschreibbar** contract contains an image which is used in the for example in the tree, you might want to change/set the image of a **Beschreibbar** in its editor with the **change** button. In the dialog you can select images in your workspace, simply type the name or a wildcard and the dialog will show up the corresponding files in your workspace. 
 
 #### importing images
 
-To provide the workspace with your own files you need to import them with the **import** action in the menu project. 
+To provide the workspace with your own files you need to import them with the **import** action in the menu **project**. 
 
 Here you select _File System_ and choose _next_ 
 [[wiki-images/images/import-images.png]]
@@ -87,10 +87,10 @@ A character need a group to be associated with, as the group is the primary cont
 When you create your character the _2. create_ section will be opened and the editor get some new pages to edit the created character.
 [[wiki-images/images/shr5-generator-created.png]]
 Here you can exchange karma for resources and check which points you need to spend.
-With the reset command, you will destroy the managed character.
+**With the reset command, you will destroy the managed character.** So be careful with that axe eugen.
 
 
-#### the page abstract persona
+#### the page persona
 
 [[wiki-images/images/shr5-generator-addSkills.png]]
 On this page of the editor you define the attributes, skills and other persona related stuff of your character. All skill defined in the resource set are displayed, you could simple add new skills by creating them. The column value hold the skill or group value and the column dice pool displays the corresponding attribute and the effective dice pool.
@@ -98,7 +98,7 @@ Note that on this page you also manage the cyber and bioware also as the spells 
 Please refer to [persona](The model#persona) in the model to get an overview over the types and properties a persona has.
 
 
-#### the page inventory
+#### the page character
 
 [[wiki-images/images/shr5-generator-inventar.png]]
 All the gear and the contracts are managed on this page, you also define the native language and the main life style, also the sex of your character. This is mostly the managed character part of the object, look to [character](The model#character) in the model section.
