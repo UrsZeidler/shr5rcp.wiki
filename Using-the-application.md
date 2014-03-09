@@ -6,8 +6,8 @@
 			* [importing images](Using the application#importing-images)
 	* [create characters by using the generators](Using the application#create-characters-by-using-the-generators)
 		* [shr5 core rule](Using the application#shr5-core-rule)
-			* [the page abstract persona](Using the application#the-page-abstract-persona)
-			* [the page inventory](Using the application#the-page-inventory)
+			* [the page persona](Using the application#the-page-persona)
+			* [the page character](Using the application#the-page-character)
 			* [advancements](Using the application#advancements)
 			* [character sheet](Using the application#character-sheet)
 				* [editing the character](Using the application#editing-the-character)
@@ -129,7 +129,7 @@ When you change  your character you need to refresh the printing.
 
 [[wiki-images/images/CharacterTree-1.png]]
 Characters are stored in the group you choose in the generator page. As the imported resources are not cover every aspect, and also you might want to have other stuff or change properties of it you can simply open the editor and change it the way it need. You can take a look at the example characters Rob and Kyra or Gu. This is mostly true for the edges and flaw and the bio/cyberware which lacking most modificators. You can use the context menu to create the appropriated.  
-[[wiki-images/images/CharacterTree-1.png|float]]
+[[wiki-images/images/CharacterTree-2.png|float]]
 
 ### freestyle
 
