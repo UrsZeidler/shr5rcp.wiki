@@ -1,7 +1,7 @@
 # Dependencies
 
 As the software is an eclipse product you need to download unpack the software for your system and start the application, you will need to have **java** installed.
-* supported are currently linux 32/64, win32 and macOs
+* supported are currently linux 32/64, win32/64 and macOS
 * zip to unpack
 * java at least 1.6
 
@@ -14,7 +14,8 @@ depending on your operating system you need to start the **run_shr** or **run_sh
 
 From here you can refer the [[Using the application]] document.
 
-If you want to change language of the application (currently supported are english and german) to be different from your system setting, you could change the setting by editig the file 
+If you want to change language of the application (currently supported are English and German) to be different from your system setting, you could change the setting by adding the -nl <local> start parameter to your program starter.
+
 
 
 
