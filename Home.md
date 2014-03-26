@@ -8,7 +8,6 @@ For now it contains :
 * a simple character sheet
 * grunt editor and sheet
 
-one test
 
 see the upcoming and past changes : [changelog](https://github.com/UrsZeidler/shr5rcp/blob/master/build/etc/ChangeLog)
 
