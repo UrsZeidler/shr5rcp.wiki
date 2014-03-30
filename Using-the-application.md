@@ -183,7 +183,7 @@ To use the newly created system you just select the system in the generator.
 
 ### export your resources
 
-You can export a selected resources, like your generator system, to a file by selecting the elemet and use the **Export** action in the context menu. [[wiki-images/images/export-shr5-generator-1.png|float]] And import the element also by the context menu as a child of the selected element. 
+You can export any selected resources, like your generator system or a created and committed character to a file by selecting the element and use the **Export** action in the context menu. [[wiki-images/images/export-shr5-generator-1.png|float]] And import the element also by the context menu as a child of the selected element. 
 You can use the import and export function to migrate your data from one version to another. Normally there should be no compatibility problem.
 
 If you want to creates your own report of the data, like in chummer the data format is a xml dialect and you can use xslt for example.
