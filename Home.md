@@ -54,6 +54,6 @@ development :
 
 [[wiki-images/images/simpleOverview.png]]
 The [chummer](https://github.com/finsterdexter/chummer2) project seems to be discontinued but some of the resources are already ported the shr5 system, so I write a simple XSL transformation to store the chummer data in the format of the application.
-![client-gui1](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/images/character.png)
+![client-gui1](wiki-images/images/character.png)
 There are several customized editors to edit the resources.
-![client-gui1](https://raw.github.com/wiki/UrsZeidler/shr5rcp/wiki-images/images/fwgui.png)
+![client-gui1](wiki-images/images/fwgui.png)

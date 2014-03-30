@@ -56,29 +56,35 @@ Here you select _File System_ and choose _next_
 [[wiki-images/images/import-images.png]]
 The convention is to use the _shr5Resource/images_ folder for the images, after import these files are also available in the **change** image dialog, simply by typing the beginning of the file name.
 
+### change the printer preferences
+[[wiki-images/images/print-Preferences.png]]
+In the printer preferences you can change some printer relevant settings, like the currency symbol, or the page margin, the size and type of the fonts. As the sheet it self it is not sofisticated, the preferences are also.
+
 
 ## create characters by using the generators
 
 As it would be possible to create a character "by hand" with the editors, it would be hard to keep track with all theses constrains described in the core rule book. So to create a character you use a generator object which keeps track of all the constrains and the choices you made to define it.
 
-A generator is a builder to create one character, and is connected to a generator system, which describes the rules and options the user can choose. The generator system is a set of objects describing the rules and constrains for building a character. 
+A **generator** is a builder to create one character, and is connected to a generator system, which describes the rules and options the user can choose. The **generator system** is a set of objects describing the rules and constrains for building a character. It defines the start end exchange values and the limit contrains when buildig a system conform character. 
 
 A generator has set of simple states, describing the generation phase it is in. 
 
 * **new** this is the first state 
 * **ready for creation** when all necessary choices are made the generator will change to this state and you are able to apply your choices
 * **persona Created** when you have applied your generation choices the character is created and you will need to match the creation constrains defined by the rule system
-* **committed** when all constrains are satisfied your character is able to be committed, a committed character is ready for gameplay and the generator will be disabled 
+* **committed** when all constrains are satisfied your character is able to be committed, a committed character is ready for gameplay and the generator will moved in the character.
 
 
 ### shr5 core rule
 
-The shr5 core rule system is described in the [shadowrun fifth edition core rulebook](http://www.shadowruntabletop.com/) and is a kind of priority system. Thanks to the chummer2 project the complete data can be imported. To create a character with the shr5 core rule system, you need a shr5 generator object, linked with the rule system you like. Just double click it and the editor of the generator will open, this is a kind of wizard besides it doesn’t block and you could save the state of the generator whenever you want. In the validation section all violated rules are listed to give you hint what is missing before your character is ready to commit.
+The shr5 core rule system is described in the [shadowrun fifth edition core rulebook](http://www.shadowruntabletop.com/) and is a kind of priority system. Thanks to the chummer2 project the data can be imported. To create a character with the shr5 core rule system, you need a **shr5 generator** object, linked with the rule system you like. Just double click it and the editor of the generator will open, this is a kind of wizard besides it doesn’t block and you could save the state of the generator whenever you want. In the validation section all violated rules are listed to give you hint what is missing before your character is ready to commit. 
 [[wiki-images/images/validation.png]]
+When you commit the character the generator object will be moved in the character as we want to keep the information of how the character was created. I have included the example characters from the core rule book as samples, the generator for Rob is ready to commit, as the character of Kyra is missing the option to spend the last karma on binding spirits for now, for James we miss the complex forms resources which we could not find in the chummer2 data.
+
 
 #### the page generator
 
-When you double click a new shr5 generator it's editor open and look  like this.
+When you double click a new shr5 generator it's editor open and look  like this. This is the page for the generator object, it here you choose the the **shr5 generator system** you like to use and after select the different priority options provided by the **shr5 generator system**. 
 [[wiki-images/images/shr5-generator-new.png]]
 A character need a group to be associated with, as the group is the primary container for a managed character.
 
@@ -124,6 +130,12 @@ You can find the Character sheet as last page in the character and generator edi
 [[wiki-images/images/character_sheet.png]]
 
 When you change  your character you need to refresh the printing.
+
+#### shr5 generator sheet page
+
+The generator page contains all information to check the spended resources points and so on. It should be usable for a game master to check all the character data fast and verify it.
+[[wiki-images/images/shr5GeneratorSheet.png]]
+
 
 ##### editing the character
 
