@@ -77,7 +77,9 @@ A generator has set of simple states, describing the generation phase it is in.
 
 ### shr5 core rule
 
-The shr5 core rule system is described in the [shadowrun fifth edition core rulebook](http://www.shadowruntabletop.com/) and is a kind of priority system. Thanks to the chummer2 project the data can be imported. To create a character with the shr5 core rule system, you need a **shr5 generator** object, linked with the rule system you like. Just double click it and the editor of the generator will open, this is a kind of wizard besides it doesn’t block and you could save the state of the generator whenever you want. In the validation section all violated rules are listed to give you hint what is missing before your character is ready to commit. 
+The shr5 core rule system is described in the [shadowrun fifth edition core rulebook](http://www.shadowruntabletop.com/) and is a kind of priority system. Thanks to the chummer2 project the data can be imported. To create a character with the shr5 core rule system, you need a **shr5 generator** object,
+[[wiki-images/images/copy-shr5-generator.png]]
+ linked with the rule system you like. Just double click it and the editor of the generator will open, this is a kind of wizard besides it doesn’t block and you could save the state of the generator whenever you want. In the validation section all violated rules are listed to give you hint what is missing before your character is ready to commit. 
 [[wiki-images/images/validation.png]]
 When you commit the character the generator object will be moved in the character as we want to keep the information of how the character was created. I have included the example characters from the core rule book as samples, the generator for Rob is ready to commit, as the character of Kyra is missing the option to spend the last karma on binding spirits for now, for James we miss the complex forms resources which we could not find in the chummer2 data.
 
