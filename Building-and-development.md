@@ -5,13 +5,12 @@ The application is developed with eclipse http://eclipse.org/downloads/ currentl
 List of dependencies :
 * [EMF](http://www.eclipse.org/modeling/emf/) of course
 * [EcoreTools](http://eclipse.org/ecoretools/) to work with the ecore diagram files
-* [EMF Client Platform](http://www.eclipse.org/ecp/) 1.1 *
-* [EMFForms](http://eclipse.org/ecp/emfforms/) 1.1 *
-* [nebular widgets](https://www.eclipse.org/nebula/) * 
+* [EMF Client Platform](http://www.eclipse.org/ecp/) 1.1 
+* [EMFForms](http://eclipse.org/ecp/emfforms/) 1.1 
+* [nebular widgets](https://www.eclipse.org/nebula/) 
 	* CdateTime
 	* Paperclip
 
-The with * marked feature are the only dependencies you need to install in the [Eclipse Modeling Tools](http://eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr1) platform.
 
 Check out the code with git, simplest to do so is with the eGit plugin in eclipse.
 
@@ -73,3 +72,23 @@ So if you want to have the application in your preferred language you need to ad
  
 
 Currently german and english are supported.
+
+# roadmap 
+
+There are some short terms objectives, but also some more long terms. It is not bad to distinct them from another.
+
+## short objectives 
+
+The basic objectives are simply in one sentence : Provide a shr5 character editor to create characters conforming to the building rules which can be printed as sheet.
+
+This implies the following
+
+* a description of the elements building a character, this we call the model
+* a set of editors to define the elements
+* a set of elements as described in the rule books
+
+
+## long objectives 
+
+As we have all the data from the characters we could provide gamemaster aid as initiative/state tracking, management of players and none players. 
+Building of scenarios and campaigns. 
