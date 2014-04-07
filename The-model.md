@@ -13,6 +13,11 @@ As the development is model centric the model are the vital part of the developm
 			* [shr5 karma based generator](The model#shr5-karma-based-generator)
 		* [gear](The model#gear)
 
+There is a generated report of the models :
+ * [[shr5-model]]
+ * [[shr5Management-model]]
+
+
 # the shr5 model
 
 This model describes the basic elements, the building blocks, in the model and the basic concepts. It contains the types of all objects described by the core rule book. The element of the model defines the structure and behavior of a specific type of objects. The notation of the diagrams are a simple [uml](http://en.wikipedia.org/wiki/Class_diagram) style ([Ecore](http://wiki.eclipse.org/Ecore_Tools) which is a [EMOF](http://en.wikipedia.org/wiki/Meta-Object_Facility)).
