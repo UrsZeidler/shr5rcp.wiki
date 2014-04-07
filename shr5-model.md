@@ -62,6 +62,7 @@
 ## Beschreibbar
 
 
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -74,6 +75,7 @@ name|EString|1-1|true
 ## Quelle
 
 
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -84,11 +86,12 @@ page|EString|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
 
 ## SourceBook
 
 |[Beschreibbar] (shr5-model#beschreibbar)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -103,6 +106,7 @@ endShrTime|ShrDate|0-1|true
 ## AbstraktPersona
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[KoerperlicheAttribute] (shr5-model#koerperlicheattribute)|[SpezielleAttribute] (shr5-model#spezielleattribute)|[GeistigeAttribute] (shr5-model#geistigeattribute)|[ChrakterLimits] (shr5-model#chrakterlimits)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -141,13 +145,14 @@ modManager|ModificationManager|1-1|false
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-fertigkeiten|PersonaFertigkeit|true|0-*|true
-fertigkeitsGruppen|PersonaFertigkeitsGruppe|true|0-*|true
-spezies|Spezies|false|1-1|true
+fertigkeiten|[PersonaFertigkeit] (shr5-model#personafertigkeit)|true|0-*|true
+fertigkeitsGruppen|[PersonaFertigkeitsGruppe] (shr5-model#personafertigkeitsgruppe)|true|0-*|true
+spezies|[Spezies] (shr5-model#spezies)|false|1-1|true
 
 ## Gegenstand
 
 |[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -165,11 +170,12 @@ stufe|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-mods|AttributModifikatorWert|true|0-*|true
-fertigkeit|Fertigkeit|false|0-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+fertigkeit|[Fertigkeit] (shr5-model#fertigkeit)|false|0-1|true
 
 ## GeldWert
+
 
 
 **attributes**
@@ -183,6 +189,7 @@ verfuegbarkeit|EString|0-1|true
 ## Reichweite
 
 |[Beschreibbar] (shr5-model#beschreibbar)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -200,6 +207,7 @@ extrem|EInt|1-1|true
 ## AttributModifikatorWert
 
 
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -210,10 +218,11 @@ wert|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-attribut|EAttribute|false|0-1|true
-modifiziertes|Modifizierbar|false|0-1|true
+attribut|[EAttribute] (ecore-model#eattribute)|false|0-1|true
+modifiziertes|[Modifizierbar] (shr5-model#modifizierbar)|false|0-1|true
 
 ## Modifizierbar
+
 
 
 
@@ -221,9 +230,10 @@ modifiziertes|Modifizierbar|false|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-mods|AttributModifikatorWert|true|0-*|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
 
 ## KoerperlicheAttribute
+
 
 
 **attributes**
@@ -237,6 +247,7 @@ staerke|EInt|0-1|false
 
 
 ## SpezielleAttribute
+
 
 
 **attributes**
@@ -254,6 +265,7 @@ edge|EInt|0-1|false
 ## AbstraktGegenstand
 
 |[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -269,13 +281,14 @@ name|EString|1-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-mods|AttributModifikatorWert|true|0-*|true
-fertigkeit|Fertigkeit|false|0-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+fertigkeit|[Fertigkeit] (shr5-model#fertigkeit)|false|0-1|true
 
 ## AbstaktFernKampfwaffe
 
 |[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)|[AbstaktWaffe] (shr5-model#abstaktwaffe)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -295,14 +308,15 @@ durchschlagsKraft|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-mods|AttributModifikatorWert|true|0-*|true
-fertigkeit|Fertigkeit|false|0-1|true
-reichweite|Reichweite|false|1-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+fertigkeit|[Fertigkeit] (shr5-model#fertigkeit)|false|0-1|true
+reichweite|[Reichweite] (shr5-model#reichweite)|false|1-1|true
 
 ## AbstaktWaffe
 
 |[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -322,13 +336,14 @@ durchschlagsKraft|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-mods|AttributModifikatorWert|true|0-*|true
-fertigkeit|Fertigkeit|false|0-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+fertigkeit|[Fertigkeit] (shr5-model#fertigkeit)|false|0-1|true
 
 ## Nahkampfwaffe
 
 |[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)|[AbstaktWaffe] (shr5-model#abstaktwaffe)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -349,13 +364,14 @@ reichweite|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-mods|AttributModifikatorWert|true|0-*|true
-fertigkeit|Fertigkeit|false|0-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+fertigkeit|[Fertigkeit] (shr5-model#fertigkeit)|false|0-1|true
 
 ## Feuerwaffe
 
 |[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)|[AbstaktWaffe] (shr5-model#abstaktwaffe)|[AbstaktFernKampfwaffe] (shr5-model#abstaktfernkampfwaffe)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -380,16 +396,17 @@ rueckstoss|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-mods|AttributModifikatorWert|true|0-*|true
-fertigkeit|Fertigkeit|false|0-1|true
-reichweite|Reichweite|false|1-1|true
-einbau|FernkampfwaffeModifikator|true|0-*|true
-magazin|Munition|false|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+fertigkeit|[Fertigkeit] (shr5-model#fertigkeit)|false|0-1|true
+reichweite|[Reichweite] (shr5-model#reichweite)|false|1-1|true
+einbau|[FernkampfwaffeModifikator] (shr5-model#fernkampfwaffemodifikator)|true|0-*|true
+magazin|[Munition] (shr5-model#munition)|false|0-*|true
 
 ## Wurfwaffe
 
 |[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)|[AbstaktWaffe] (shr5-model#abstaktwaffe)|[AbstaktFernKampfwaffe] (shr5-model#abstaktfernkampfwaffe)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -409,14 +426,15 @@ durchschlagsKraft|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-mods|AttributModifikatorWert|true|0-*|true
-fertigkeit|Fertigkeit|false|0-1|true
-reichweite|Reichweite|false|1-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+fertigkeit|[Fertigkeit] (shr5-model#fertigkeit)|false|0-1|true
+reichweite|[Reichweite] (shr5-model#reichweite)|false|1-1|true
 
 ## ShrList
 
 |[Beschreibbar] (shr5-model#beschreibbar)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -429,11 +447,12 @@ name|EString|1-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-entries|EObject|true|0-*|true
+entries|[EObject] (ecore-model#eobject)|true|0-*|true
 
 ## Projektilwaffe
 
 |[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)|[AbstaktWaffe] (shr5-model#abstaktwaffe)|[AbstaktFernKampfwaffe] (shr5-model#abstaktfernkampfwaffe)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -453,14 +472,15 @@ durchschlagsKraft|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-mods|AttributModifikatorWert|true|0-*|true
-fertigkeit|Fertigkeit|false|0-1|true
-reichweite|Reichweite|false|1-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+fertigkeit|[Fertigkeit] (shr5-model#fertigkeit)|false|0-1|true
+reichweite|[Reichweite] (shr5-model#reichweite)|false|1-1|true
 
 ## FertigkeitsGruppe
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -474,12 +494,13 @@ page|EString|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-fertigkeiten|Fertigkeit|true|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+fertigkeiten|[Fertigkeit] (shr5-model#fertigkeit)|true|0-*|true
 
 ## Fertigkeit
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -496,12 +517,13 @@ spezialisierungen|EString|0-*|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-attribut|EAttribute|false|0-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+attribut|[EAttribute] (ecore-model#eattribute)|false|0-1|true
 
 ## PersonaFertigkeit
 
 |[Erlernbar] (shr5-model#erlernbar)|[Steigerbar] (shr5-model#steigerbar)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -513,11 +535,12 @@ spezialisierungen|EString|0-*|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-fertigkeit|Fertigkeit|false|0-1|true
+fertigkeit|[Fertigkeit] (shr5-model#fertigkeit)|false|0-1|true
 
 ## PersonaFertigkeitsGruppe
 
 |[Erlernbar] (shr5-model#erlernbar)|[Steigerbar] (shr5-model#steigerbar)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -528,11 +551,12 @@ stufe|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-gruppe|FertigkeitsGruppe|false|0-1|true
+gruppe|[FertigkeitsGruppe] (shr5-model#fertigkeitsgruppe)|false|0-1|true
 
 ## Cyberware
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)|[Koerpermods] (shr5-model#koerpermods)|[GeldWert] (shr5-model#geldwert)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -548,14 +572,15 @@ verfuegbarkeit|EString|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-mods|AttributModifikatorWert|true|0-*|true
-srcBook|SourceBook|false|0-1|true
-persona|AbstraktPersona|false|0-1|true
-einbau|AbstraktGegenstand|true|0-*|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+persona|[AbstraktPersona] (shr5-model#abstraktpersona)|false|0-1|true
+einbau|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)|true|0-*|true
 
 ## BioWare
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)|[Koerpermods] (shr5-model#koerpermods)|[GeldWert] (shr5-model#geldwert)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -571,13 +596,14 @@ verfuegbarkeit|EString|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-mods|AttributModifikatorWert|true|0-*|true
-srcBook|SourceBook|false|0-1|true
-persona|AbstraktPersona|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+persona|[AbstraktPersona] (shr5-model#abstraktpersona)|false|0-1|true
 
 ## Koerpermods
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -591,12 +617,13 @@ page|EString|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-mods|AttributModifikatorWert|true|0-*|true
-srcBook|SourceBook|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
 
 ## AbstraktModifikatoren
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -610,10 +637,11 @@ page|EString|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-mods|AttributModifikatorWert|true|0-*|true
-srcBook|SourceBook|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
 
 ## GeistigeAttribute
+
 
 
 **attributes**
@@ -629,6 +657,7 @@ logik|EInt|0-1|false
 ## MudanPersona
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[KoerperlicheAttribute] (shr5-model#koerperlicheattribute)|[SpezielleAttribute] (shr5-model#spezielleattribute)|[GeistigeAttribute] (shr5-model#geistigeattribute)|[ChrakterLimits] (shr5-model#chrakterlimits)|[AbstraktPersona] (shr5-model#abstraktpersona)|[Panzerung] (shr5-model#panzerung)|[PersonaZustand] (shr5-model#personazustand)|[KoerperPersona] (shr5-model#koerperpersona)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -673,15 +702,16 @@ zustandGeistig|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-fertigkeiten|PersonaFertigkeit|true|0-*|true
-fertigkeitsGruppen|PersonaFertigkeitsGruppe|true|0-*|true
-spezies|Spezies|false|1-1|true
-koerperMods|Koerpermods|true|0-*|true
-eigenschaften|PersonaEigenschaft|true|0-*|true
+fertigkeiten|[PersonaFertigkeit] (shr5-model#personafertigkeit)|true|0-*|true
+fertigkeitsGruppen|[PersonaFertigkeitsGruppe] (shr5-model#personafertigkeitsgruppe)|true|0-*|true
+spezies|[Spezies] (shr5-model#spezies)|false|1-1|true
+koerperMods|[Koerpermods] (shr5-model#koerpermods)|true|0-*|true
+eigenschaften|[PersonaEigenschaft] (shr5-model#personaeigenschaft)|true|0-*|true
 
 ## KoerperPersona
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[KoerperlicheAttribute] (shr5-model#koerperlicheattribute)|[SpezielleAttribute] (shr5-model#spezielleattribute)|[GeistigeAttribute] (shr5-model#geistigeattribute)|[ChrakterLimits] (shr5-model#chrakterlimits)|[AbstraktPersona] (shr5-model#abstraktpersona)|[Panzerung] (shr5-model#panzerung)|[PersonaZustand] (shr5-model#personazustand)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -726,15 +756,16 @@ zustandGeistig|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-fertigkeiten|PersonaFertigkeit|true|0-*|true
-fertigkeitsGruppen|PersonaFertigkeitsGruppe|true|0-*|true
-spezies|Spezies|false|1-1|true
-koerperMods|Koerpermods|true|0-*|true
-eigenschaften|PersonaEigenschaft|true|0-*|true
+fertigkeiten|[PersonaFertigkeit] (shr5-model#personafertigkeit)|true|0-*|true
+fertigkeitsGruppen|[PersonaFertigkeitsGruppe] (shr5-model#personafertigkeitsgruppe)|true|0-*|true
+spezies|[Spezies] (shr5-model#spezies)|false|1-1|true
+koerperMods|[Koerpermods] (shr5-model#koerpermods)|true|0-*|true
+eigenschaften|[PersonaEigenschaft] (shr5-model#personaeigenschaft)|true|0-*|true
 
 ## MagischeMods
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -748,12 +779,13 @@ page|EString|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-mods|AttributModifikatorWert|true|0-*|true
-srcBook|SourceBook|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
 
 ## KiKraft
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)|[MagischeMods] (shr5-model#magischemods)|[Erlernbar] (shr5-model#erlernbar)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -768,12 +800,13 @@ kraftpunkte|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-mods|AttributModifikatorWert|true|0-*|true
-srcBook|SourceBook|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
 
 ## MagischePersona
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[KoerperlicheAttribute] (shr5-model#koerperlicheattribute)|[SpezielleAttribute] (shr5-model#spezielleattribute)|[GeistigeAttribute] (shr5-model#geistigeattribute)|[ChrakterLimits] (shr5-model#chrakterlimits)|[AbstraktPersona] (shr5-model#abstraktpersona)|[Panzerung] (shr5-model#panzerung)|[PersonaZustand] (shr5-model#personazustand)|[KoerperPersona] (shr5-model#koerperpersona)|[BaseMagischePersona] (shr5-model#basemagischepersona)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -820,15 +853,16 @@ magieBasis|EInt|1-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-fertigkeiten|PersonaFertigkeit|true|0-*|true
-fertigkeitsGruppen|PersonaFertigkeitsGruppe|true|0-*|true
-spezies|Spezies|false|1-1|true
-koerperMods|Koerpermods|true|0-*|true
-eigenschaften|PersonaEigenschaft|true|0-*|true
-initationen|Initation|true|0-*|true
-mentor|Schutzgeist|false|0-1|true
+fertigkeiten|[PersonaFertigkeit] (shr5-model#personafertigkeit)|true|0-*|true
+fertigkeitsGruppen|[PersonaFertigkeitsGruppe] (shr5-model#personafertigkeitsgruppe)|true|0-*|true
+spezies|[Spezies] (shr5-model#spezies)|false|1-1|true
+koerperMods|[Koerpermods] (shr5-model#koerpermods)|true|0-*|true
+eigenschaften|[PersonaEigenschaft] (shr5-model#personaeigenschaft)|true|0-*|true
+initationen|[Initation] (shr5-model#initation)|true|0-*|true
+mentor|[Schutzgeist] (shr5-model#schutzgeist)|false|0-1|true
 
 ## BaseMagischePersona
+
 
 
 **attributes**
@@ -842,9 +876,10 @@ magieBasis|EInt|1-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-initationen|Initation|true|0-*|true
+initationen|[Initation] (shr5-model#initation)|true|0-*|true
 
 ## FernkampfwaffenModifikatoren
+
 
 
 **attributes**
@@ -861,6 +896,7 @@ vergroesserung|EInt|0-1|true
 ## Sichtverhaeltnisse
 
 
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -873,6 +909,7 @@ ultrasound|ModifikatorType|0-1|true
 ## Spezies
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -913,11 +950,12 @@ sprinten|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-mods|AttributModifikatorWert|true|0-*|true
-srcBook|SourceBook|false|0-1|true
-angriff|Nahkampfwaffe|true|1-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+angriff|[Nahkampfwaffe] (shr5-model#nahkampfwaffe)|true|1-1|true
 
 ## GegenstandStufen
+
 
 
 **attributes**
@@ -935,6 +973,7 @@ antiProtection|EInt|0-1|true
 ## KiAdept
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[KoerperlicheAttribute] (shr5-model#koerperlicheattribute)|[SpezielleAttribute] (shr5-model#spezielleattribute)|[GeistigeAttribute] (shr5-model#geistigeattribute)|[ChrakterLimits] (shr5-model#chrakterlimits)|[AbstraktPersona] (shr5-model#abstraktpersona)|[Panzerung] (shr5-model#panzerung)|[PersonaZustand] (shr5-model#personazustand)|[KoerperPersona] (shr5-model#koerperpersona)|[BaseMagischePersona] (shr5-model#basemagischepersona)|[MagischePersona] (shr5-model#magischepersona)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -981,18 +1020,19 @@ magieBasis|EInt|1-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-fertigkeiten|PersonaFertigkeit|true|0-*|true
-fertigkeitsGruppen|PersonaFertigkeitsGruppe|true|0-*|true
-spezies|Spezies|false|1-1|true
-koerperMods|Koerpermods|true|0-*|true
-eigenschaften|PersonaEigenschaft|true|0-*|true
-initationen|Initation|true|0-*|true
-mentor|Schutzgeist|false|0-1|true
-kikraft|KiKraft|true|0-*|true
+fertigkeiten|[PersonaFertigkeit] (shr5-model#personafertigkeit)|true|0-*|true
+fertigkeitsGruppen|[PersonaFertigkeitsGruppe] (shr5-model#personafertigkeitsgruppe)|true|0-*|true
+spezies|[Spezies] (shr5-model#spezies)|false|1-1|true
+koerperMods|[Koerpermods] (shr5-model#koerpermods)|true|0-*|true
+eigenschaften|[PersonaEigenschaft] (shr5-model#personaeigenschaft)|true|0-*|true
+initationen|[Initation] (shr5-model#initation)|true|0-*|true
+mentor|[Schutzgeist] (shr5-model#schutzgeist)|false|0-1|true
+kikraft|[KiKraft] (shr5-model#kikraft)|true|0-*|true
 
 ## Kleidung
 
 |[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1009,13 +1049,14 @@ ruestung|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-mods|AttributModifikatorWert|true|0-*|true
-fertigkeit|Fertigkeit|false|0-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+fertigkeit|[Fertigkeit] (shr5-model#fertigkeit)|false|0-1|true
 
 ## FernkampfwaffeModifikator
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1030,10 +1071,11 @@ ep|FeuwerwaffenErweiterung|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-mods|AttributModifikatorWert|true|0-*|true
-srcBook|SourceBook|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
 
 ## Anwendbar
+
 
 
 
@@ -1041,11 +1083,12 @@ srcBook|SourceBook|false|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-fertigkeit|Fertigkeit|false|0-1|true
+fertigkeit|[Fertigkeit] (shr5-model#fertigkeit)|false|0-1|true
 
 ## PersonaEigenschaft
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)|[Erlernbar] (shr5-model#erlernbar)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1060,10 +1103,11 @@ karmaKosten|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-mods|AttributModifikatorWert|true|0-*|true
-srcBook|SourceBook|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
 
 ## ProbenModifikatoren
+
 
 
 **attributes**
@@ -1077,6 +1121,7 @@ heilung|EInt|0-1|true
 ## Magier
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[KoerperlicheAttribute] (shr5-model#koerperlicheattribute)|[SpezielleAttribute] (shr5-model#spezielleattribute)|[GeistigeAttribute] (shr5-model#geistigeattribute)|[ChrakterLimits] (shr5-model#chrakterlimits)|[AbstraktPersona] (shr5-model#abstraktpersona)|[Panzerung] (shr5-model#panzerung)|[PersonaZustand] (shr5-model#personazustand)|[KoerperPersona] (shr5-model#koerperpersona)|[BaseMagischePersona] (shr5-model#basemagischepersona)|[MagischePersona] (shr5-model#magischepersona)|[Zauberer] (shr5-model#zauberer)|[AstraleProjektion] (shr5-model#astraleprojektion)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1133,16 +1178,17 @@ astralePanzerung|EInt|0-1|false
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-fertigkeiten|PersonaFertigkeit|true|0-*|true
-fertigkeitsGruppen|PersonaFertigkeitsGruppe|true|0-*|true
-spezies|Spezies|false|1-1|true
-koerperMods|Koerpermods|true|0-*|true
-eigenschaften|PersonaEigenschaft|true|0-*|true
-initationen|Initation|true|0-*|true
-mentor|Schutzgeist|false|0-1|true
-zauber|PersonaZauber|true|0-*|true
+fertigkeiten|[PersonaFertigkeit] (shr5-model#personafertigkeit)|true|0-*|true
+fertigkeitsGruppen|[PersonaFertigkeitsGruppe] (shr5-model#personafertigkeitsgruppe)|true|0-*|true
+spezies|[Spezies] (shr5-model#spezies)|false|1-1|true
+koerperMods|[Koerpermods] (shr5-model#koerpermods)|true|0-*|true
+eigenschaften|[PersonaEigenschaft] (shr5-model#personaeigenschaft)|true|0-*|true
+initationen|[Initation] (shr5-model#initation)|true|0-*|true
+mentor|[Schutzgeist] (shr5-model#schutzgeist)|false|0-1|true
+zauber|[PersonaZauber] (shr5-model#personazauber)|true|0-*|true
 
 ## Zauberer
+
 
 
 **attributes**
@@ -1156,11 +1202,12 @@ tradition|MagischeTradition|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-zauber|PersonaZauber|true|0-*|true
+zauber|[PersonaZauber] (shr5-model#personazauber)|true|0-*|true
 
 ## MysticAdept
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[KoerperlicheAttribute] (shr5-model#koerperlicheattribute)|[SpezielleAttribute] (shr5-model#spezielleattribute)|[GeistigeAttribute] (shr5-model#geistigeattribute)|[ChrakterLimits] (shr5-model#chrakterlimits)|[AbstraktPersona] (shr5-model#abstraktpersona)|[Panzerung] (shr5-model#panzerung)|[PersonaZustand] (shr5-model#personazustand)|[KoerperPersona] (shr5-model#koerperpersona)|[BaseMagischePersona] (shr5-model#basemagischepersona)|[MagischePersona] (shr5-model#magischepersona)|[KiAdept] (shr5-model#kiadept)|[Zauberer] (shr5-model#zauberer)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1209,19 +1256,20 @@ tradition|MagischeTradition|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-fertigkeiten|PersonaFertigkeit|true|0-*|true
-fertigkeitsGruppen|PersonaFertigkeitsGruppe|true|0-*|true
-spezies|Spezies|false|1-1|true
-koerperMods|Koerpermods|true|0-*|true
-eigenschaften|PersonaEigenschaft|true|0-*|true
-initationen|Initation|true|0-*|true
-mentor|Schutzgeist|false|0-1|true
-kikraft|KiKraft|true|0-*|true
-zauber|PersonaZauber|true|0-*|true
+fertigkeiten|[PersonaFertigkeit] (shr5-model#personafertigkeit)|true|0-*|true
+fertigkeitsGruppen|[PersonaFertigkeitsGruppe] (shr5-model#personafertigkeitsgruppe)|true|0-*|true
+spezies|[Spezies] (shr5-model#spezies)|false|1-1|true
+koerperMods|[Koerpermods] (shr5-model#koerpermods)|true|0-*|true
+eigenschaften|[PersonaEigenschaft] (shr5-model#personaeigenschaft)|true|0-*|true
+initationen|[Initation] (shr5-model#initation)|true|0-*|true
+mentor|[Schutzgeist] (shr5-model#schutzgeist)|false|0-1|true
+kikraft|[KiKraft] (shr5-model#kikraft)|true|0-*|true
+zauber|[PersonaZauber] (shr5-model#personazauber)|true|0-*|true
 
 ## PersonaZauber
 
 |[Erlernbar] (shr5-model#erlernbar)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1232,11 +1280,12 @@ stufe|EInt|1-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-formel|Zauber|false|1-1|true
+formel|[Zauber] (shr5-model#zauber)|false|1-1|true
 
 ## Zauber
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1257,9 +1306,10 @@ merkmale|EString|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
 
 ## ChrakterLimits
+
 
 
 **attributes**
@@ -1274,6 +1324,7 @@ sozial|EInt|1-1|false
 ## Panzerung
 
 
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1284,6 +1335,7 @@ panzer|EInt|0-1|false
 ## AspektMagier
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[KoerperlicheAttribute] (shr5-model#koerperlicheattribute)|[SpezielleAttribute] (shr5-model#spezielleattribute)|[GeistigeAttribute] (shr5-model#geistigeattribute)|[ChrakterLimits] (shr5-model#chrakterlimits)|[AbstraktPersona] (shr5-model#abstraktpersona)|[Panzerung] (shr5-model#panzerung)|[PersonaZustand] (shr5-model#personazustand)|[KoerperPersona] (shr5-model#koerperpersona)|[BaseMagischePersona] (shr5-model#basemagischepersona)|[MagischePersona] (shr5-model#magischepersona)|[Zauberer] (shr5-model#zauberer)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1332,17 +1384,18 @@ tradition|MagischeTradition|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-fertigkeiten|PersonaFertigkeit|true|0-*|true
-fertigkeitsGruppen|PersonaFertigkeitsGruppe|true|0-*|true
-spezies|Spezies|false|1-1|true
-koerperMods|Koerpermods|true|0-*|true
-eigenschaften|PersonaEigenschaft|true|0-*|true
-initationen|Initation|true|0-*|true
-mentor|Schutzgeist|false|0-1|true
-zauber|PersonaZauber|true|0-*|true
-aspekt|FertigkeitsGruppe|false|1-1|true
+fertigkeiten|[PersonaFertigkeit] (shr5-model#personafertigkeit)|true|0-*|true
+fertigkeitsGruppen|[PersonaFertigkeitsGruppe] (shr5-model#personafertigkeitsgruppe)|true|0-*|true
+spezies|[Spezies] (shr5-model#spezies)|false|1-1|true
+koerperMods|[Koerpermods] (shr5-model#koerpermods)|true|0-*|true
+eigenschaften|[PersonaEigenschaft] (shr5-model#personaeigenschaft)|true|0-*|true
+initationen|[Initation] (shr5-model#initation)|true|0-*|true
+mentor|[Schutzgeist] (shr5-model#schutzgeist)|false|0-1|true
+zauber|[PersonaZauber] (shr5-model#personazauber)|true|0-*|true
+aspekt|[FertigkeitsGruppe] (shr5-model#fertigkeitsgruppe)|false|1-1|true
 
 ## AstraleProjektion
+
 
 
 **attributes**
@@ -1362,6 +1415,7 @@ astralePanzerung|EInt|0-1|false
 ## Schutzgeist
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)|[MagischeMods] (shr5-model#magischemods)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1377,12 +1431,13 @@ nachteile|EString|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-mods|AttributModifikatorWert|true|0-*|true
-srcBook|SourceBook|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
 
 ## Initation
 
 |[Erlernbar] (shr5-model#erlernbar)|[Steigerbar] (shr5-model#steigerbar)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1393,11 +1448,12 @@ stufe|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-erlernt|MetaMagie|false|0-1|true
+erlernt|[MetaMagie] (shr5-model#metamagie)|false|0-1|true
 
 ## MetaMagie
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1411,11 +1467,12 @@ page|EString|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
 
 ## CritterKraft
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)|[MagischeMods] (shr5-model#magischemods)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1433,12 +1490,13 @@ dauer|CritterDauer|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-mods|AttributModifikatorWert|true|0-*|true
-srcBook|SourceBook|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
 
 ## Fahrzeug
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Anwendbar] (shr5-model#anwendbar)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1461,13 +1519,14 @@ fahrzeugTyp|EString|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-fertigkeit|Fertigkeit|false|0-1|true
-modifizierungen|FahrzeugModifikation|true|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+fertigkeit|[Fertigkeit] (shr5-model#fertigkeit)|false|0-1|true
+modifizierungen|[FahrzeugModifikation] (shr5-model#fahrzeugmodifikation)|true|0-*|true
 
 ## Bodenfahrzeug
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Anwendbar] (shr5-model#anwendbar)|[Fahrzeug] (shr5-model#fahrzeug)|[PassagierFahrzeug] (shr5-model#passagierfahrzeug)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1493,13 +1552,14 @@ geschwindigkeitGelaende|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-fertigkeit|Fertigkeit|false|0-1|true
-modifizierungen|FahrzeugModifikation|true|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+fertigkeit|[Fertigkeit] (shr5-model#fertigkeit)|false|0-1|true
+modifizierungen|[FahrzeugModifikation] (shr5-model#fahrzeugmodifikation)|true|0-*|true
 
 ## PassagierFahrzeug
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Anwendbar] (shr5-model#anwendbar)|[Fahrzeug] (shr5-model#fahrzeug)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1523,13 +1583,14 @@ sitze|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-fertigkeit|Fertigkeit|false|0-1|true
-modifizierungen|FahrzeugModifikation|true|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+fertigkeit|[Fertigkeit] (shr5-model#fertigkeit)|false|0-1|true
+modifizierungen|[FahrzeugModifikation] (shr5-model#fahrzeugmodifikation)|true|0-*|true
 
 ## Drohne
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Anwendbar] (shr5-model#anwendbar)|[Fahrzeug] (shr5-model#fahrzeug)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1552,13 +1613,14 @@ fahrzeugTyp|EString|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-fertigkeit|Fertigkeit|false|0-1|true
-modifizierungen|FahrzeugModifikation|true|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+fertigkeit|[Fertigkeit] (shr5-model#fertigkeit)|false|0-1|true
+modifizierungen|[FahrzeugModifikation] (shr5-model#fahrzeugmodifikation)|true|0-*|true
 
 ## FahrzeugModifikation
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1574,12 +1636,13 @@ verfuegbarkeit|EString|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-funktion|AbstraktGegenstand|true|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+funktion|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)|true|0-*|true
 
 ## Technomancer
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[KoerperlicheAttribute] (shr5-model#koerperlicheattribute)|[SpezielleAttribute] (shr5-model#spezielleattribute)|[GeistigeAttribute] (shr5-model#geistigeattribute)|[ChrakterLimits] (shr5-model#chrakterlimits)|[AbstraktPersona] (shr5-model#abstraktpersona)|[Panzerung] (shr5-model#panzerung)|[PersonaZustand] (shr5-model#personazustand)|[KoerperPersona] (shr5-model#koerperpersona)|[ResonanzPersona] (shr5-model#resonanzpersona)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1631,15 +1694,16 @@ resonanzBasis|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-fertigkeiten|PersonaFertigkeit|true|0-*|true
-fertigkeitsGruppen|PersonaFertigkeitsGruppe|true|0-*|true
-spezies|Spezies|false|1-1|true
-koerperMods|Koerpermods|true|0-*|true
-eigenschaften|PersonaEigenschaft|true|0-*|true
-complexForms|PersonaKomplexForm|true|0-*|true
-echos|Echo|true|0-*|true
+fertigkeiten|[PersonaFertigkeit] (shr5-model#personafertigkeit)|true|0-*|true
+fertigkeitsGruppen|[PersonaFertigkeitsGruppe] (shr5-model#personafertigkeitsgruppe)|true|0-*|true
+spezies|[Spezies] (shr5-model#spezies)|false|1-1|true
+koerperMods|[Koerpermods] (shr5-model#koerpermods)|true|0-*|true
+eigenschaften|[PersonaEigenschaft] (shr5-model#personaeigenschaft)|true|0-*|true
+complexForms|[PersonaKomplexForm] (shr5-model#personakomplexform)|true|0-*|true
+echos|[Echo] (shr5-model#echo)|true|0-*|true
 
 ## ResonanzPersona
+
 
 
 **attributes**
@@ -1658,6 +1722,7 @@ resonanzBasis|EInt|0-1|true
 ## KomplexeForm
 
 |[Quelle] (shr5-model#quelle)|[Beschreibbar] (shr5-model#beschreibbar)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1674,11 +1739,12 @@ schwund|EString|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
 
 ## PersonaKomplexForm
 
 |[Erlernbar] (shr5-model#erlernbar)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1689,11 +1755,12 @@ stufe|EInt|1-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-form|KomplexeForm|false|1-1|true
+form|[KomplexeForm] (shr5-model#komplexeform)|false|1-1|true
 
 ## Sprite
 
 |[ResonanzPersona] (shr5-model#resonanzpersona)|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1720,11 +1787,12 @@ initativeMod|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
 
 ## Echo
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1738,12 +1806,13 @@ page|EString|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-mods|AttributModifikatorWert|true|0-*|true
-srcBook|SourceBook|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
 
 ## Vertrag
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1759,11 +1828,12 @@ verfuegbarkeit|EString|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
 
 ## Lifestyle
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Vertrag] (shr5-model#vertrag)|[IntervallVertrag] (shr5-model#intervallvertrag)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1780,11 +1850,12 @@ faelligkeitsIntervall|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
 
 ## Wissensfertigkeit
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[Fertigkeit] (shr5-model#fertigkeit)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1801,12 +1872,13 @@ spezialisierungen|EString|0-*|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-attribut|EAttribute|false|0-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+attribut|[EAttribute] (ecore-model#eattribute)|false|0-1|true
 
 ## Sprachfertigkeit
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[Fertigkeit] (shr5-model#fertigkeit)|[Wissensfertigkeit] (shr5-model#wissensfertigkeit)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1823,10 +1895,11 @@ spezialisierungen|EString|0-*|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-attribut|EAttribute|false|0-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+attribut|[EAttribute] (ecore-model#eattribute)|false|0-1|true
 
 ## PersonaZustand
+
 
 
 **attributes**
@@ -1841,6 +1914,7 @@ zustandGrenze|EInt|0-1|false
 ## Critter
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[Spezies] (shr5-model#spezies)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1881,14 +1955,15 @@ sprinten|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-mods|AttributModifikatorWert|true|0-*|true
-srcBook|SourceBook|false|0-1|true
-angriff|Nahkampfwaffe|true|1-1|true
-kraefte|CritterKraft|true|0-*|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+angriff|[Nahkampfwaffe] (shr5-model#nahkampfwaffe)|true|1-1|true
+kraefte|[CritterKraft] (shr5-model#critterkraft)|true|0-*|true
 
 ## IntervallVertrag
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Vertrag] (shr5-model#vertrag)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1905,11 +1980,12 @@ faelligkeitsIntervall|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
 
 ## Sin
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Vertrag] (shr5-model#vertrag)|[Fakeable] (shr5-model#fakeable)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1927,11 +2003,12 @@ gefaelscht|EBoolean|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
 
 ## Lizenz
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Vertrag] (shr5-model#vertrag)|[Fakeable] (shr5-model#fakeable)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1950,12 +2027,13 @@ lizenGegenstand|EString|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-lizenzTraeger|Sin|false|1-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+lizenzTraeger|[Sin] (shr5-model#sin)|false|1-1|true
 
 ## Fakeable
 
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Vertrag] (shr5-model#vertrag)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1973,11 +2051,12 @@ gefaelscht|EBoolean|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
 
 ## Steigerbar
 
 |[Erlernbar] (shr5-model#erlernbar)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1990,9 +2069,11 @@ stufe|EInt|0-1|true
 
 
 
+
 ## Credstick
 
 |[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -2010,11 +2091,12 @@ maxValue|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-mods|AttributModifikatorWert|true|0-*|true
-fertigkeit|Fertigkeit|false|0-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+fertigkeit|[Fertigkeit] (shr5-model#fertigkeit)|false|0-1|true
 
 ## Menge
+
 
 
 **attributes**
@@ -2028,6 +2110,7 @@ proAnzahl|EInt|0-1|true
 ## Munition
 
 |[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)|[Menge] (shr5-model#menge)
+
 **attributes**
 
 name | type | cardinality | changeable 
@@ -2048,9 +2131,9 @@ armorMod|EInt|0-1|true
 
 name | type | containment | cardinality | changeable
 ----|---|---|---|---
-srcBook|SourceBook|false|0-1|true
-mods|AttributModifikatorWert|true|0-*|true
-fertigkeit|Fertigkeit|false|0-1|true
-type|Reichweite|false|1-1|true
+srcBook|[SourceBook] (shr5-model#sourcebook)|false|0-1|true
+mods|[AttributModifikatorWert] (shr5-model#attributmodifikatorwert)|true|0-*|true
+fertigkeit|[Fertigkeit] (shr5-model#fertigkeit)|false|0-1|true
+type|[Reichweite] (shr5-model#reichweite)|false|1-1|true
 
 
