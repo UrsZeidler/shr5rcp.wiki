@@ -80,7 +80,7 @@ generatorSrc|[CharacterGenerator] (shr5management-model#charactergenerator)|true
 
 
 
-** all super types :**
+**all super types :**
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)| 
 
 **attributes**
@@ -105,7 +105,7 @@ characterAdvancements|[CharacterAdvancementSystem] (shr5management-model#charact
 
 The priority system collects a set of generation options.
 
-** all super types :**
+**all super types :**
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[CharacterGeneratorSystem] (shr5management-model#charactergeneratorsystem)| 
 
 **attributes**
@@ -132,7 +132,7 @@ priorities|[PriorityCategorie] (shr5management-model#prioritycategorie)|true|0-*
 
 
 
-** all super types :**
+**all super types :**
 |[ManagedCharacter] (shr5management-model#managedcharacter)| 
 
 **attributes**
@@ -185,7 +185,7 @@ character|[ManagedCharacter] (shr5management-model#managedcharacter)|false|0-1|t
 
 
 
-** all super types :**
+**all super types :**
 |[Changes] (shr5management-model#changes)| 
 
 **attributes**
@@ -208,7 +208,7 @@ character|[ManagedCharacter] (shr5management-model#managedcharacter)|false|0-1|t
 
 
 
-** all super types :**
+**all super types :**
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[CharacterGeneratorSystem] (shr5management-model#charactergeneratorsystem)| 
 
 **attributes**
@@ -245,7 +245,7 @@ cost|EInt|0-1|true
 
 The shr5System describes the values of the different rule factors. This is the main description of the character generator system for shr5.
 
-** all super types :**
+**all super types :**
 |[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[CharacterGeneratorSystem] (shr5management-model#charactergeneratorsystem)|[PrioritySystem] (shr5management-model#prioritysystem)| 
 
 **attributes**
@@ -283,7 +283,7 @@ priorities|[PriorityCategorie] (shr5management-model#prioritycategorie)|true|0-*
 
 
 
-** all super types :**
+**all super types :**
 |[PriorityCategorie] (shr5management-model#prioritycategorie)| 
 
 **attributes**
@@ -304,7 +304,7 @@ choosableTypes|[Spezies] (shr5-model#spezies)|false|1-1|true
 
 
 
-** all super types :**
+**all super types :**
 |[PriorityCategorie] (shr5management-model#prioritycategorie)| 
 
 **attributes**
@@ -320,7 +320,7 @@ attibutePoints|EInt|1-1|true
 
 
 
-** all super types :**
+**all super types :**
 |[PriorityCategorie] (shr5management-model#prioritycategorie)| 
 
 **attributes**
@@ -337,7 +337,7 @@ groupPoints|EInt|1-1|true
 
 
 
-** all super types :**
+**all super types :**
 |[PriorityCategorie] (shr5management-model#prioritycategorie)| 
 
 **attributes**
@@ -353,7 +353,7 @@ resource|EInt|1-1|true
 
 
 
-** all super types :**
+**all super types :**
 |[PriorityCategorie] (shr5management-model#prioritycategorie)| 
 
 **attributes**
@@ -377,7 +377,7 @@ selectableSkillGroups|[FertigkeitsGruppe] (shr5-model#fertigkeitsgruppe)|false|0
 
 
 
-** all super types :**
+**all super types :**
 |[PriorityCategorie] (shr5management-model#prioritycategorie)|[SpecialType] (shr5management-model#specialtype)| 
 
 **attributes**
@@ -403,7 +403,7 @@ selectableSkillGroups|[FertigkeitsGruppe] (shr5-model#fertigkeitsgruppe)|false|0
 
 
 
-** all super types :**
+**all super types :**
 |[PriorityCategorie] (shr5management-model#prioritycategorie)|[SpecialType] (shr5management-model#specialtype)|[Adept] (shr5management-model#adept)| 
 
 **attributes**
@@ -429,7 +429,7 @@ selectableSkillGroups|[FertigkeitsGruppe] (shr5-model#fertigkeitsgruppe)|false|0
 
 
 
-** all super types :**
+**all super types :**
 |[PriorityCategorie] (shr5management-model#prioritycategorie)|[SpecialType] (shr5management-model#specialtype)| 
 
 **attributes**
@@ -474,7 +474,7 @@ selectedGroup|[CharacterGroup] (shr5management-model#charactergroup)|false|1-1|t
 
 
 
-** all super types :**
+**all super types :**
 |[CharacterGenerator] (shr5management-model#charactergenerator)| 
 
 **attributes**
@@ -501,7 +501,7 @@ selectedType|[EClass] (ecore-model#eclass)|false|0-1|true
 
 
 
-** all super types :**
+**all super types :**
 |[CharacterGenerator] (shr5management-model#charactergenerator)|[Shr5RuleGenerator] (shr5management-model#shr5rulegenerator)| 
 
 **attributes**
@@ -542,7 +542,7 @@ magic|[SpecialType] (shr5management-model#specialtype)|false|1-1|true
 
 
 
-** all super types :**
+**all super types :**
 |[Changes] (shr5management-model#changes)|[PersonaValueChange] (shr5management-model#personavaluechange)| 
 
 **attributes**
@@ -567,7 +567,7 @@ attibute|[EAttribute] (ecore-model#eattribute)|false|0-1|true
 
 
 
-** all super types :**
+**all super types :**
 |[ManagedCharacter] (shr5management-model#managedcharacter)| 
 
 **attributes**
@@ -601,7 +601,7 @@ generatorSrc|[CharacterGenerator] (shr5management-model#charactergenerator)|true
 
 
 
-** all super types :**
+**all super types :**
 |[PriorityCategorie] (shr5management-model#prioritycategorie)|[SpecialType] (shr5management-model#specialtype)| 
 
 **attributes**
@@ -625,7 +625,7 @@ selectableSkillGroups|[FertigkeitsGruppe] (shr5-model#fertigkeitsgruppe)|false|0
 
 
 
-** all super types :**
+**all super types :**
 |[Beschreibbar] (shr5-model#beschreibbar)| 
 
 **attributes**
@@ -663,7 +663,7 @@ character|[ManagedCharacter] (shr5management-model#managedcharacter)|false|1-1|t
 
 
 
-** all super types :**
+**all super types :**
 |[Changes] (shr5management-model#changes)|[PersonaValueChange] (shr5management-model#personavaluechange)| 
 
 **attributes**
@@ -688,7 +688,7 @@ changeable|[Erlernbar] (shr5-model#erlernbar)|false|1-1|true
 
 
 
-** all super types :**
+**all super types :**
 |[Changes] (shr5management-model#changes)| 
 
 **attributes**
@@ -735,7 +735,7 @@ karmaFactor|EInt|1-1|true
 
 
 
-** all super types :**
+**all super types :**
 |[Advancement] (shr5management-model#advancement)| 
 
 **attributes**
@@ -771,7 +771,7 @@ lifeStyles|[Lifestyle] (shr5-model#lifestyle)|false|0-*|true
 
 
 
-** all super types :**
+**all super types :**
 |[Beschreibbar] (shr5-model#beschreibbar)| 
 
 **attributes**
@@ -792,7 +792,7 @@ entries|[EObject] (ecore-model#eobject)|true|0-*|true
 
 This is a grunt group.
 
-** all super types :**
+**all super types :**
 |[Beschreibbar] (shr5-model#beschreibbar)| 
 
 **attributes**
@@ -831,7 +831,7 @@ nsc|[NonPlayerCharacter] (shr5management-model#nonplayercharacter)|false|1-1|tru
 
 
 
-** all super types :**
+**all super types :**
 |[Beschreibbar] (shr5-model#beschreibbar)| 
 
 **attributes**
@@ -854,7 +854,7 @@ entries|[PlayerManagement] (shr5management-model#playermanagement)|true|0-*|true
 
 
 
-** all super types :**
+**all super types :**
 |[Beschreibbar] (shr5-model#beschreibbar)|[PlayerManagement] (shr5management-model#playermanagement)| 
 
 **attributes**
@@ -878,7 +878,7 @@ grunts|[GruntGroup] (shr5management-model#gruntgroup)|true|0-*|true
 
 
 
-** all super types :**
+**all super types :**
 |[Beschreibbar] (shr5-model#beschreibbar)| 
 
 **attributes**
@@ -899,7 +899,7 @@ characterAdvancements|[Advancement] (shr5management-model#advancement)|true|0-*|
 
 The shr5 rule generator collects the main rules for all character generation.
 
-** all super types :**
+**all super types :**
 |[CharacterGenerator] (shr5management-model#charactergenerator)| 
 
 **attributes**
@@ -923,7 +923,7 @@ shr5Generator|[Shr5System] (shr5management-model#shr5system)|false|0-1|false
 
 The karma generator supports only two choises, one for the meta type and another for the persona type. All other changes are direcly handled throu karama.
 
-** all super types :**
+**all super types :**
 |[CharacterGenerator] (shr5management-model#charactergenerator)|[Shr5RuleGenerator] (shr5management-model#shr5rulegenerator)| 
 
 **attributes**
