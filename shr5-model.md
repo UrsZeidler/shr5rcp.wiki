@@ -2,57 +2,57 @@
 
 ## all AbstraktPersona
 
-* [MudanPersona] (shr5-model#MudanPersona)
-* [KiAdept] (shr5-model#KiAdept)
-* [Magier] (shr5-model#Magier)
-* [MysticAdept] (shr5-model#MysticAdept)
-* [AspektMagier] (shr5-model#AspektMagier)
-* [Technomancer] (shr5-model#Technomancer)
+* [MudanPersona] (shr5-model#mudanpersona)
+* [KiAdept] (shr5-model#kiadept)
+* [Magier] (shr5-model#magier)
+* [MysticAdept] (shr5-model#mysticadept)
+* [AspektMagier] (shr5-model#aspektmagier)
+* [Technomancer] (shr5-model#technomancer)
 
 
 ## all Erlernbar
 
-* [PersonaFertigkeit] (shr5-model#PersonaFertigkeit)
-* [PersonaFertigkeitsGruppe] (shr5-model#PersonaFertigkeitsGruppe)
-* [KiKraft] (shr5-model#KiKraft)
-* [PersonaEigenschaft] (shr5-model#PersonaEigenschaft)
-* [PersonaZauber] (shr5-model#PersonaZauber)
-* [Initation] (shr5-model#Initation)
-* [PersonaKomplexForm] (shr5-model#PersonaKomplexForm)
+* [PersonaFertigkeit] (shr5-model#personafertigkeit)
+* [PersonaFertigkeitsGruppe] (shr5-model#personafertigkeitsgruppe)
+* [KiKraft] (shr5-model#kikraft)
+* [PersonaEigenschaft] (shr5-model#personaeigenschaft)
+* [PersonaZauber] (shr5-model#personazauber)
+* [Initation] (shr5-model#initation)
+* [PersonaKomplexForm] (shr5-model#personakomplexform)
 
 
 ## all AbstraktModifikatoren
 
-* [Cyberware] (shr5-model#Cyberware)
-* [BioWare] (shr5-model#BioWare)
-* [KiKraft] (shr5-model#KiKraft)
-* [FernkampfwaffeModifikator] (shr5-model#FernkampfwaffeModifikator)
-* [PersonaEigenschaft] (shr5-model#PersonaEigenschaft)
-* [Schutzgeist] (shr5-model#Schutzgeist)
-* [CritterKraft] (shr5-model#CritterKraft)
-* [Echo] (shr5-model#Echo)
+* [Cyberware] (shr5-model#cyberware)
+* [BioWare] (shr5-model#bioware)
+* [KiKraft] (shr5-model#kikraft)
+* [FernkampfwaffeModifikator] (shr5-model#fernkampfwaffemodifikator)
+* [PersonaEigenschaft] (shr5-model#personaeigenschaft)
+* [Schutzgeist] (shr5-model#schutzgeist)
+* [CritterKraft] (shr5-model#critterkraft)
+* [Echo] (shr5-model#echo)
 
 
 ## all GeldWert
 
-* [Gegenstand] (shr5-model#Gegenstand)
-* [Nahkampfwaffe] (shr5-model#Nahkampfwaffe)
-* [Feuerwaffe] (shr5-model#Feuerwaffe)
-* [Wurfwaffe] (shr5-model#Wurfwaffe)
-* [Projektilwaffe] (shr5-model#Projektilwaffe)
-* [Cyberware] (shr5-model#Cyberware)
-* [BioWare] (shr5-model#BioWare)
-* [Kleidung] (shr5-model#Kleidung)
-* [Bodenfahrzeug] (shr5-model#Bodenfahrzeug)
-* [PassagierFahrzeug] (shr5-model#PassagierFahrzeug)
-* [Drohne] (shr5-model#Drohne)
-* [FahrzeugModifikation] (shr5-model#FahrzeugModifikation)
-* [Vertrag] (shr5-model#Vertrag)
-* [Lifestyle] (shr5-model#Lifestyle)
-* [Sin] (shr5-model#Sin)
-* [Lizenz] (shr5-model#Lizenz)
-* [Credstick] (shr5-model#Credstick)
-* [Munition] (shr5-model#Munition)
+* [Gegenstand] (shr5-model#gegenstand)
+* [Nahkampfwaffe] (shr5-model#nahkampfwaffe)
+* [Feuerwaffe] (shr5-model#feuerwaffe)
+* [Wurfwaffe] (shr5-model#wurfwaffe)
+* [Projektilwaffe] (shr5-model#projektilwaffe)
+* [Cyberware] (shr5-model#cyberware)
+* [BioWare] (shr5-model#bioware)
+* [Kleidung] (shr5-model#kleidung)
+* [Bodenfahrzeug] (shr5-model#bodenfahrzeug)
+* [PassagierFahrzeug] (shr5-model#passagierfahrzeug)
+* [Drohne] (shr5-model#drohne)
+* [FahrzeugModifikation] (shr5-model#fahrzeugmodifikation)
+* [Vertrag] (shr5-model#vertrag)
+* [Lifestyle] (shr5-model#lifestyle)
+* [Sin] (shr5-model#sin)
+* [Lizenz] (shr5-model#lizenz)
+* [Credstick] (shr5-model#credstick)
+* [Munition] (shr5-model#munition)
 
 
 
@@ -88,7 +88,7 @@ srcBook|SourceBook|false|0-1|true
 
 ## SourceBook
 
-|[Beschreibbar] (shr5-model#Beschreibbar)
+|[Beschreibbar] (shr5-model#beschreibbar)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -102,7 +102,7 @@ endShrTime|ShrDate|0-1|true
 
 ## AbstraktPersona
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[KoerperlicheAttribute] (shr5-model#KoerperlicheAttribute)|[SpezielleAttribute] (shr5-model#SpezielleAttribute)|[GeistigeAttribute] (shr5-model#GeistigeAttribute)|[ChrakterLimits] (shr5-model#ChrakterLimits)
+|[Beschreibbar] (shr5-model#beschreibbar)|[KoerperlicheAttribute] (shr5-model#koerperlicheattribute)|[SpezielleAttribute] (shr5-model#spezielleattribute)|[GeistigeAttribute] (shr5-model#geistigeattribute)|[ChrakterLimits] (shr5-model#chrakterlimits)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -147,7 +147,7 @@ spezies|Spezies|false|1-1|true
 
 ## Gegenstand
 
-|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Anwendbar] (shr5-model#Anwendbar)|[AbstraktGegenstand] (shr5-model#AbstraktGegenstand)
+|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -182,7 +182,7 @@ verfuegbarkeit|EString|0-1|true
 
 ## Reichweite
 
-|[Beschreibbar] (shr5-model#Beschreibbar)
+|[Beschreibbar] (shr5-model#beschreibbar)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -253,7 +253,7 @@ edge|EInt|0-1|false
 
 ## AbstraktGegenstand
 
-|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Anwendbar] (shr5-model#Anwendbar)
+|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -275,7 +275,7 @@ fertigkeit|Fertigkeit|false|0-1|true
 
 ## AbstaktFernKampfwaffe
 
-|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Anwendbar] (shr5-model#Anwendbar)|[AbstraktGegenstand] (shr5-model#AbstraktGegenstand)|[AbstaktWaffe] (shr5-model#AbstaktWaffe)
+|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)|[AbstaktWaffe] (shr5-model#abstaktwaffe)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -302,7 +302,7 @@ reichweite|Reichweite|false|1-1|true
 
 ## AbstaktWaffe
 
-|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Anwendbar] (shr5-model#Anwendbar)|[AbstraktGegenstand] (shr5-model#AbstraktGegenstand)
+|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -328,7 +328,7 @@ fertigkeit|Fertigkeit|false|0-1|true
 
 ## Nahkampfwaffe
 
-|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Anwendbar] (shr5-model#Anwendbar)|[AbstraktGegenstand] (shr5-model#AbstraktGegenstand)|[AbstaktWaffe] (shr5-model#AbstaktWaffe)
+|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)|[AbstaktWaffe] (shr5-model#abstaktwaffe)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -355,7 +355,7 @@ fertigkeit|Fertigkeit|false|0-1|true
 
 ## Feuerwaffe
 
-|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Anwendbar] (shr5-model#Anwendbar)|[AbstraktGegenstand] (shr5-model#AbstraktGegenstand)|[AbstaktWaffe] (shr5-model#AbstaktWaffe)|[AbstaktFernKampfwaffe] (shr5-model#AbstaktFernKampfwaffe)
+|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)|[AbstaktWaffe] (shr5-model#abstaktwaffe)|[AbstaktFernKampfwaffe] (shr5-model#abstaktfernkampfwaffe)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -389,7 +389,7 @@ magazin|Munition|false|0-*|true
 
 ## Wurfwaffe
 
-|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Anwendbar] (shr5-model#Anwendbar)|[AbstraktGegenstand] (shr5-model#AbstraktGegenstand)|[AbstaktWaffe] (shr5-model#AbstaktWaffe)|[AbstaktFernKampfwaffe] (shr5-model#AbstaktFernKampfwaffe)
+|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)|[AbstaktWaffe] (shr5-model#abstaktwaffe)|[AbstaktFernKampfwaffe] (shr5-model#abstaktfernkampfwaffe)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -416,7 +416,7 @@ reichweite|Reichweite|false|1-1|true
 
 ## ShrList
 
-|[Beschreibbar] (shr5-model#Beschreibbar)
+|[Beschreibbar] (shr5-model#beschreibbar)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -433,7 +433,7 @@ entries|EObject|true|0-*|true
 
 ## Projektilwaffe
 
-|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Anwendbar] (shr5-model#Anwendbar)|[AbstraktGegenstand] (shr5-model#AbstraktGegenstand)|[AbstaktWaffe] (shr5-model#AbstaktWaffe)|[AbstaktFernKampfwaffe] (shr5-model#AbstaktFernKampfwaffe)
+|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)|[AbstaktWaffe] (shr5-model#abstaktwaffe)|[AbstaktFernKampfwaffe] (shr5-model#abstaktfernkampfwaffe)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -460,7 +460,7 @@ reichweite|Reichweite|false|1-1|true
 
 ## FertigkeitsGruppe
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -479,7 +479,7 @@ fertigkeiten|Fertigkeit|true|0-*|true
 
 ## Fertigkeit
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -501,7 +501,7 @@ attribut|EAttribute|false|0-1|true
 
 ## PersonaFertigkeit
 
-|[Erlernbar] (shr5-model#Erlernbar)|[Steigerbar] (shr5-model#Steigerbar)
+|[Erlernbar] (shr5-model#erlernbar)|[Steigerbar] (shr5-model#steigerbar)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -517,7 +517,7 @@ fertigkeit|Fertigkeit|false|0-1|true
 
 ## PersonaFertigkeitsGruppe
 
-|[Erlernbar] (shr5-model#Erlernbar)|[Steigerbar] (shr5-model#Steigerbar)
+|[Erlernbar] (shr5-model#erlernbar)|[Steigerbar] (shr5-model#steigerbar)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -532,7 +532,7 @@ gruppe|FertigkeitsGruppe|false|0-1|true
 
 ## Cyberware
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Quelle] (shr5-model#Quelle)|[AbstraktModifikatoren] (shr5-model#AbstraktModifikatoren)|[Koerpermods] (shr5-model#Koerpermods)|[GeldWert] (shr5-model#GeldWert)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)|[Koerpermods] (shr5-model#koerpermods)|[GeldWert] (shr5-model#geldwert)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -555,7 +555,7 @@ einbau|AbstraktGegenstand|true|0-*|true
 
 ## BioWare
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Quelle] (shr5-model#Quelle)|[AbstraktModifikatoren] (shr5-model#AbstraktModifikatoren)|[Koerpermods] (shr5-model#Koerpermods)|[GeldWert] (shr5-model#GeldWert)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)|[Koerpermods] (shr5-model#koerpermods)|[GeldWert] (shr5-model#geldwert)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -577,7 +577,7 @@ persona|AbstraktPersona|false|0-1|true
 
 ## Koerpermods
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Quelle] (shr5-model#Quelle)|[AbstraktModifikatoren] (shr5-model#AbstraktModifikatoren)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -596,7 +596,7 @@ srcBook|SourceBook|false|0-1|true
 
 ## AbstraktModifikatoren
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Quelle] (shr5-model#Quelle)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -628,7 +628,7 @@ logik|EInt|0-1|false
 
 ## MudanPersona
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[KoerperlicheAttribute] (shr5-model#KoerperlicheAttribute)|[SpezielleAttribute] (shr5-model#SpezielleAttribute)|[GeistigeAttribute] (shr5-model#GeistigeAttribute)|[ChrakterLimits] (shr5-model#ChrakterLimits)|[AbstraktPersona] (shr5-model#AbstraktPersona)|[Panzerung] (shr5-model#Panzerung)|[PersonaZustand] (shr5-model#PersonaZustand)|[KoerperPersona] (shr5-model#KoerperPersona)
+|[Beschreibbar] (shr5-model#beschreibbar)|[KoerperlicheAttribute] (shr5-model#koerperlicheattribute)|[SpezielleAttribute] (shr5-model#spezielleattribute)|[GeistigeAttribute] (shr5-model#geistigeattribute)|[ChrakterLimits] (shr5-model#chrakterlimits)|[AbstraktPersona] (shr5-model#abstraktpersona)|[Panzerung] (shr5-model#panzerung)|[PersonaZustand] (shr5-model#personazustand)|[KoerperPersona] (shr5-model#koerperpersona)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -681,7 +681,7 @@ eigenschaften|PersonaEigenschaft|true|0-*|true
 
 ## KoerperPersona
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[KoerperlicheAttribute] (shr5-model#KoerperlicheAttribute)|[SpezielleAttribute] (shr5-model#SpezielleAttribute)|[GeistigeAttribute] (shr5-model#GeistigeAttribute)|[ChrakterLimits] (shr5-model#ChrakterLimits)|[AbstraktPersona] (shr5-model#AbstraktPersona)|[Panzerung] (shr5-model#Panzerung)|[PersonaZustand] (shr5-model#PersonaZustand)
+|[Beschreibbar] (shr5-model#beschreibbar)|[KoerperlicheAttribute] (shr5-model#koerperlicheattribute)|[SpezielleAttribute] (shr5-model#spezielleattribute)|[GeistigeAttribute] (shr5-model#geistigeattribute)|[ChrakterLimits] (shr5-model#chrakterlimits)|[AbstraktPersona] (shr5-model#abstraktpersona)|[Panzerung] (shr5-model#panzerung)|[PersonaZustand] (shr5-model#personazustand)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -734,7 +734,7 @@ eigenschaften|PersonaEigenschaft|true|0-*|true
 
 ## MagischeMods
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Quelle] (shr5-model#Quelle)|[AbstraktModifikatoren] (shr5-model#AbstraktModifikatoren)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -753,7 +753,7 @@ srcBook|SourceBook|false|0-1|true
 
 ## KiKraft
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Quelle] (shr5-model#Quelle)|[AbstraktModifikatoren] (shr5-model#AbstraktModifikatoren)|[MagischeMods] (shr5-model#MagischeMods)|[Erlernbar] (shr5-model#Erlernbar)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)|[MagischeMods] (shr5-model#magischemods)|[Erlernbar] (shr5-model#erlernbar)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -773,7 +773,7 @@ srcBook|SourceBook|false|0-1|true
 
 ## MagischePersona
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[KoerperlicheAttribute] (shr5-model#KoerperlicheAttribute)|[SpezielleAttribute] (shr5-model#SpezielleAttribute)|[GeistigeAttribute] (shr5-model#GeistigeAttribute)|[ChrakterLimits] (shr5-model#ChrakterLimits)|[AbstraktPersona] (shr5-model#AbstraktPersona)|[Panzerung] (shr5-model#Panzerung)|[PersonaZustand] (shr5-model#PersonaZustand)|[KoerperPersona] (shr5-model#KoerperPersona)|[BaseMagischePersona] (shr5-model#BaseMagischePersona)
+|[Beschreibbar] (shr5-model#beschreibbar)|[KoerperlicheAttribute] (shr5-model#koerperlicheattribute)|[SpezielleAttribute] (shr5-model#spezielleattribute)|[GeistigeAttribute] (shr5-model#geistigeattribute)|[ChrakterLimits] (shr5-model#chrakterlimits)|[AbstraktPersona] (shr5-model#abstraktpersona)|[Panzerung] (shr5-model#panzerung)|[PersonaZustand] (shr5-model#personazustand)|[KoerperPersona] (shr5-model#koerperpersona)|[BaseMagischePersona] (shr5-model#basemagischepersona)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -872,7 +872,7 @@ ultrasound|ModifikatorType|0-1|true
 
 ## Spezies
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Quelle] (shr5-model#Quelle)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -934,7 +934,7 @@ antiProtection|EInt|0-1|true
 
 ## KiAdept
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[KoerperlicheAttribute] (shr5-model#KoerperlicheAttribute)|[SpezielleAttribute] (shr5-model#SpezielleAttribute)|[GeistigeAttribute] (shr5-model#GeistigeAttribute)|[ChrakterLimits] (shr5-model#ChrakterLimits)|[AbstraktPersona] (shr5-model#AbstraktPersona)|[Panzerung] (shr5-model#Panzerung)|[PersonaZustand] (shr5-model#PersonaZustand)|[KoerperPersona] (shr5-model#KoerperPersona)|[BaseMagischePersona] (shr5-model#BaseMagischePersona)|[MagischePersona] (shr5-model#MagischePersona)
+|[Beschreibbar] (shr5-model#beschreibbar)|[KoerperlicheAttribute] (shr5-model#koerperlicheattribute)|[SpezielleAttribute] (shr5-model#spezielleattribute)|[GeistigeAttribute] (shr5-model#geistigeattribute)|[ChrakterLimits] (shr5-model#chrakterlimits)|[AbstraktPersona] (shr5-model#abstraktpersona)|[Panzerung] (shr5-model#panzerung)|[PersonaZustand] (shr5-model#personazustand)|[KoerperPersona] (shr5-model#koerperpersona)|[BaseMagischePersona] (shr5-model#basemagischepersona)|[MagischePersona] (shr5-model#magischepersona)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -992,7 +992,7 @@ kikraft|KiKraft|true|0-*|true
 
 ## Kleidung
 
-|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Anwendbar] (shr5-model#Anwendbar)|[AbstraktGegenstand] (shr5-model#AbstraktGegenstand)
+|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1015,7 +1015,7 @@ fertigkeit|Fertigkeit|false|0-1|true
 
 ## FernkampfwaffeModifikator
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Quelle] (shr5-model#Quelle)|[AbstraktModifikatoren] (shr5-model#AbstraktModifikatoren)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1045,7 +1045,7 @@ fertigkeit|Fertigkeit|false|0-1|true
 
 ## PersonaEigenschaft
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Quelle] (shr5-model#Quelle)|[AbstraktModifikatoren] (shr5-model#AbstraktModifikatoren)|[Erlernbar] (shr5-model#Erlernbar)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)|[Erlernbar] (shr5-model#erlernbar)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1076,7 +1076,7 @@ heilung|EInt|0-1|true
 
 ## Magier
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[KoerperlicheAttribute] (shr5-model#KoerperlicheAttribute)|[SpezielleAttribute] (shr5-model#SpezielleAttribute)|[GeistigeAttribute] (shr5-model#GeistigeAttribute)|[ChrakterLimits] (shr5-model#ChrakterLimits)|[AbstraktPersona] (shr5-model#AbstraktPersona)|[Panzerung] (shr5-model#Panzerung)|[PersonaZustand] (shr5-model#PersonaZustand)|[KoerperPersona] (shr5-model#KoerperPersona)|[BaseMagischePersona] (shr5-model#BaseMagischePersona)|[MagischePersona] (shr5-model#MagischePersona)|[Zauberer] (shr5-model#Zauberer)|[AstraleProjektion] (shr5-model#AstraleProjektion)
+|[Beschreibbar] (shr5-model#beschreibbar)|[KoerperlicheAttribute] (shr5-model#koerperlicheattribute)|[SpezielleAttribute] (shr5-model#spezielleattribute)|[GeistigeAttribute] (shr5-model#geistigeattribute)|[ChrakterLimits] (shr5-model#chrakterlimits)|[AbstraktPersona] (shr5-model#abstraktpersona)|[Panzerung] (shr5-model#panzerung)|[PersonaZustand] (shr5-model#personazustand)|[KoerperPersona] (shr5-model#koerperpersona)|[BaseMagischePersona] (shr5-model#basemagischepersona)|[MagischePersona] (shr5-model#magischepersona)|[Zauberer] (shr5-model#zauberer)|[AstraleProjektion] (shr5-model#astraleprojektion)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1160,7 +1160,7 @@ zauber|PersonaZauber|true|0-*|true
 
 ## MysticAdept
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[KoerperlicheAttribute] (shr5-model#KoerperlicheAttribute)|[SpezielleAttribute] (shr5-model#SpezielleAttribute)|[GeistigeAttribute] (shr5-model#GeistigeAttribute)|[ChrakterLimits] (shr5-model#ChrakterLimits)|[AbstraktPersona] (shr5-model#AbstraktPersona)|[Panzerung] (shr5-model#Panzerung)|[PersonaZustand] (shr5-model#PersonaZustand)|[KoerperPersona] (shr5-model#KoerperPersona)|[BaseMagischePersona] (shr5-model#BaseMagischePersona)|[MagischePersona] (shr5-model#MagischePersona)|[KiAdept] (shr5-model#KiAdept)|[Zauberer] (shr5-model#Zauberer)
+|[Beschreibbar] (shr5-model#beschreibbar)|[KoerperlicheAttribute] (shr5-model#koerperlicheattribute)|[SpezielleAttribute] (shr5-model#spezielleattribute)|[GeistigeAttribute] (shr5-model#geistigeattribute)|[ChrakterLimits] (shr5-model#chrakterlimits)|[AbstraktPersona] (shr5-model#abstraktpersona)|[Panzerung] (shr5-model#panzerung)|[PersonaZustand] (shr5-model#personazustand)|[KoerperPersona] (shr5-model#koerperpersona)|[BaseMagischePersona] (shr5-model#basemagischepersona)|[MagischePersona] (shr5-model#magischepersona)|[KiAdept] (shr5-model#kiadept)|[Zauberer] (shr5-model#zauberer)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1221,7 +1221,7 @@ zauber|PersonaZauber|true|0-*|true
 
 ## PersonaZauber
 
-|[Erlernbar] (shr5-model#Erlernbar)
+|[Erlernbar] (shr5-model#erlernbar)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1236,7 +1236,7 @@ formel|Zauber|false|1-1|true
 
 ## Zauber
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1283,7 +1283,7 @@ panzer|EInt|0-1|false
 
 ## AspektMagier
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[KoerperlicheAttribute] (shr5-model#KoerperlicheAttribute)|[SpezielleAttribute] (shr5-model#SpezielleAttribute)|[GeistigeAttribute] (shr5-model#GeistigeAttribute)|[ChrakterLimits] (shr5-model#ChrakterLimits)|[AbstraktPersona] (shr5-model#AbstraktPersona)|[Panzerung] (shr5-model#Panzerung)|[PersonaZustand] (shr5-model#PersonaZustand)|[KoerperPersona] (shr5-model#KoerperPersona)|[BaseMagischePersona] (shr5-model#BaseMagischePersona)|[MagischePersona] (shr5-model#MagischePersona)|[Zauberer] (shr5-model#Zauberer)
+|[Beschreibbar] (shr5-model#beschreibbar)|[KoerperlicheAttribute] (shr5-model#koerperlicheattribute)|[SpezielleAttribute] (shr5-model#spezielleattribute)|[GeistigeAttribute] (shr5-model#geistigeattribute)|[ChrakterLimits] (shr5-model#chrakterlimits)|[AbstraktPersona] (shr5-model#abstraktpersona)|[Panzerung] (shr5-model#panzerung)|[PersonaZustand] (shr5-model#personazustand)|[KoerperPersona] (shr5-model#koerperpersona)|[BaseMagischePersona] (shr5-model#basemagischepersona)|[MagischePersona] (shr5-model#magischepersona)|[Zauberer] (shr5-model#zauberer)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1361,7 +1361,7 @@ astralePanzerung|EInt|0-1|false
 
 ## Schutzgeist
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Quelle] (shr5-model#Quelle)|[AbstraktModifikatoren] (shr5-model#AbstraktModifikatoren)|[MagischeMods] (shr5-model#MagischeMods)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)|[MagischeMods] (shr5-model#magischemods)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1382,7 +1382,7 @@ srcBook|SourceBook|false|0-1|true
 
 ## Initation
 
-|[Erlernbar] (shr5-model#Erlernbar)|[Steigerbar] (shr5-model#Steigerbar)
+|[Erlernbar] (shr5-model#erlernbar)|[Steigerbar] (shr5-model#steigerbar)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1397,7 +1397,7 @@ erlernt|MetaMagie|false|0-1|true
 
 ## MetaMagie
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1415,7 +1415,7 @@ srcBook|SourceBook|false|0-1|true
 
 ## CritterKraft
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Quelle] (shr5-model#Quelle)|[AbstraktModifikatoren] (shr5-model#AbstraktModifikatoren)|[MagischeMods] (shr5-model#MagischeMods)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)|[MagischeMods] (shr5-model#magischemods)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1438,7 +1438,7 @@ srcBook|SourceBook|false|0-1|true
 
 ## Fahrzeug
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Anwendbar] (shr5-model#Anwendbar)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Anwendbar] (shr5-model#anwendbar)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1467,7 +1467,7 @@ modifizierungen|FahrzeugModifikation|true|0-*|true
 
 ## Bodenfahrzeug
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Anwendbar] (shr5-model#Anwendbar)|[Fahrzeug] (shr5-model#Fahrzeug)|[PassagierFahrzeug] (shr5-model#PassagierFahrzeug)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Anwendbar] (shr5-model#anwendbar)|[Fahrzeug] (shr5-model#fahrzeug)|[PassagierFahrzeug] (shr5-model#passagierfahrzeug)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1499,7 +1499,7 @@ modifizierungen|FahrzeugModifikation|true|0-*|true
 
 ## PassagierFahrzeug
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Anwendbar] (shr5-model#Anwendbar)|[Fahrzeug] (shr5-model#Fahrzeug)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Anwendbar] (shr5-model#anwendbar)|[Fahrzeug] (shr5-model#fahrzeug)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1529,7 +1529,7 @@ modifizierungen|FahrzeugModifikation|true|0-*|true
 
 ## Drohne
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Anwendbar] (shr5-model#Anwendbar)|[Fahrzeug] (shr5-model#Fahrzeug)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Anwendbar] (shr5-model#anwendbar)|[Fahrzeug] (shr5-model#fahrzeug)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1558,7 +1558,7 @@ modifizierungen|FahrzeugModifikation|true|0-*|true
 
 ## FahrzeugModifikation
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1579,7 +1579,7 @@ funktion|AbstraktGegenstand|true|0-*|true
 
 ## Technomancer
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[KoerperlicheAttribute] (shr5-model#KoerperlicheAttribute)|[SpezielleAttribute] (shr5-model#SpezielleAttribute)|[GeistigeAttribute] (shr5-model#GeistigeAttribute)|[ChrakterLimits] (shr5-model#ChrakterLimits)|[AbstraktPersona] (shr5-model#AbstraktPersona)|[Panzerung] (shr5-model#Panzerung)|[PersonaZustand] (shr5-model#PersonaZustand)|[KoerperPersona] (shr5-model#KoerperPersona)|[ResonanzPersona] (shr5-model#ResonanzPersona)
+|[Beschreibbar] (shr5-model#beschreibbar)|[KoerperlicheAttribute] (shr5-model#koerperlicheattribute)|[SpezielleAttribute] (shr5-model#spezielleattribute)|[GeistigeAttribute] (shr5-model#geistigeattribute)|[ChrakterLimits] (shr5-model#chrakterlimits)|[AbstraktPersona] (shr5-model#abstraktpersona)|[Panzerung] (shr5-model#panzerung)|[PersonaZustand] (shr5-model#personazustand)|[KoerperPersona] (shr5-model#koerperpersona)|[ResonanzPersona] (shr5-model#resonanzpersona)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1657,7 +1657,7 @@ resonanzBasis|EInt|0-1|true
 
 ## KomplexeForm
 
-|[Quelle] (shr5-model#Quelle)|[Beschreibbar] (shr5-model#Beschreibbar)
+|[Quelle] (shr5-model#quelle)|[Beschreibbar] (shr5-model#beschreibbar)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1678,7 +1678,7 @@ srcBook|SourceBook|false|0-1|true
 
 ## PersonaKomplexForm
 
-|[Erlernbar] (shr5-model#Erlernbar)
+|[Erlernbar] (shr5-model#erlernbar)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1693,7 +1693,7 @@ form|KomplexeForm|false|1-1|true
 
 ## Sprite
 
-|[ResonanzPersona] (shr5-model#ResonanzPersona)|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)
+|[ResonanzPersona] (shr5-model#resonanzpersona)|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1724,7 +1724,7 @@ srcBook|SourceBook|false|0-1|true
 
 ## Echo
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Quelle] (shr5-model#Quelle)|[AbstraktModifikatoren] (shr5-model#AbstraktModifikatoren)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[AbstraktModifikatoren] (shr5-model#abstraktmodifikatoren)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1743,7 +1743,7 @@ srcBook|SourceBook|false|0-1|true
 
 ## Vertrag
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1763,7 +1763,7 @@ srcBook|SourceBook|false|0-1|true
 
 ## Lifestyle
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Vertrag] (shr5-model#Vertrag)|[IntervallVertrag] (shr5-model#IntervallVertrag)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Vertrag] (shr5-model#vertrag)|[IntervallVertrag] (shr5-model#intervallvertrag)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1784,7 +1784,7 @@ srcBook|SourceBook|false|0-1|true
 
 ## Wissensfertigkeit
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)|[Fertigkeit] (shr5-model#Fertigkeit)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[Fertigkeit] (shr5-model#fertigkeit)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1806,7 +1806,7 @@ attribut|EAttribute|false|0-1|true
 
 ## Sprachfertigkeit
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)|[Fertigkeit] (shr5-model#Fertigkeit)|[Wissensfertigkeit] (shr5-model#Wissensfertigkeit)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[Fertigkeit] (shr5-model#fertigkeit)|[Wissensfertigkeit] (shr5-model#wissensfertigkeit)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1840,7 +1840,7 @@ zustandGrenze|EInt|0-1|false
 
 ## Critter
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Quelle] (shr5-model#Quelle)|[Spezies] (shr5-model#Spezies)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Quelle] (shr5-model#quelle)|[Spezies] (shr5-model#spezies)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1888,7 +1888,7 @@ kraefte|CritterKraft|true|0-*|true
 
 ## IntervallVertrag
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Vertrag] (shr5-model#Vertrag)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Vertrag] (shr5-model#vertrag)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1909,7 +1909,7 @@ srcBook|SourceBook|false|0-1|true
 
 ## Sin
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Vertrag] (shr5-model#Vertrag)|[Fakeable] (shr5-model#Fakeable)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Vertrag] (shr5-model#vertrag)|[Fakeable] (shr5-model#fakeable)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1931,7 +1931,7 @@ srcBook|SourceBook|false|0-1|true
 
 ## Lizenz
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Vertrag] (shr5-model#Vertrag)|[Fakeable] (shr5-model#Fakeable)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Vertrag] (shr5-model#vertrag)|[Fakeable] (shr5-model#fakeable)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1955,7 +1955,7 @@ lizenzTraeger|Sin|false|1-1|true
 
 ## Fakeable
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Vertrag] (shr5-model#Vertrag)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Vertrag] (shr5-model#vertrag)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1977,7 +1977,7 @@ srcBook|SourceBook|false|0-1|true
 
 ## Steigerbar
 
-|[Erlernbar] (shr5-model#Erlernbar)
+|[Erlernbar] (shr5-model#erlernbar)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -1992,7 +1992,7 @@ stufe|EInt|0-1|true
 
 ## Credstick
 
-|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Anwendbar] (shr5-model#Anwendbar)|[AbstraktGegenstand] (shr5-model#AbstraktGegenstand)
+|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -2027,7 +2027,7 @@ proAnzahl|EInt|0-1|true
 
 ## Munition
 
-|[Quelle] (shr5-model#Quelle)|[GeldWert] (shr5-model#GeldWert)|[Beschreibbar] (shr5-model#Beschreibbar)|[Modifizierbar] (shr5-model#Modifizierbar)|[Anwendbar] (shr5-model#Anwendbar)|[AbstraktGegenstand] (shr5-model#AbstraktGegenstand)|[Menge] (shr5-model#Menge)
+|[Quelle] (shr5-model#quelle)|[GeldWert] (shr5-model#geldwert)|[Beschreibbar] (shr5-model#beschreibbar)|[Modifizierbar] (shr5-model#modifizierbar)|[Anwendbar] (shr5-model#anwendbar)|[AbstraktGegenstand] (shr5-model#abstraktgegenstand)|[Menge] (shr5-model#menge)
 **attributes**
 
 name | type | cardinality | changeable 

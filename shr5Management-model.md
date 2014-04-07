@@ -2,34 +2,34 @@
 
 ## all CharacterGeneratorSystem
 
-* [FreeStyle] (shr5Management-model#FreeStyle)
-* [Shr5System] (shr5Management-model#Shr5System)
+* [FreeStyle] (shr5management-model#freestyle)
+* [Shr5System] (shr5management-model#shr5system)
 
 
 ## all Changes
 
-* [KarmaGaint] (shr5Management-model#KarmaGaint)
-* [AttributeChange] (shr5Management-model#AttributeChange)
-* [PersonaChange] (shr5Management-model#PersonaChange)
+* [KarmaGaint] (shr5management-model#karmagaint)
+* [AttributeChange] (shr5management-model#attributechange)
+* [PersonaChange] (shr5management-model#personachange)
 
 
 ## all PriorityCategorie
 
-* [MetaType] (shr5Management-model#MetaType)
-* [Attributes] (shr5Management-model#Attributes)
-* [Skill] (shr5Management-model#Skill)
-* [Resourcen] (shr5Management-model#Resourcen)
-* [Technomancer] (shr5Management-model#Technomancer)
-* [Spellcaster] (shr5Management-model#Spellcaster)
-* [Adept] (shr5Management-model#Adept)
-* [Mudan] (shr5Management-model#Mudan)
+* [MetaType] (shr5management-model#metatype)
+* [Attributes] (shr5management-model#attributes)
+* [Skill] (shr5management-model#skill)
+* [Resourcen] (shr5management-model#resourcen)
+* [Technomancer] (shr5management-model#technomancer)
+* [Spellcaster] (shr5management-model#spellcaster)
+* [Adept] (shr5management-model#adept)
+* [Mudan] (shr5management-model#mudan)
 
 
 ## all CharacterGenerator
 
-* [FreeStyleGenerator] (shr5Management-model#FreeStyleGenerator)
-* [Shr5Generator] (shr5Management-model#Shr5Generator)
-* [Shr5KarmaGenerator] (shr5Management-model#Shr5KarmaGenerator)
+* [FreeStyleGenerator] (shr5management-model#freestylegenerator)
+* [Shr5Generator] (shr5management-model#shr5generator)
+* [Shr5KarmaGenerator] (shr5management-model#shr5karmagenerator)
 
 
 
@@ -68,7 +68,7 @@ generatorSrc|CharacterGenerator|true|0-1|true
 
 ## CharacterGeneratorSystem
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -89,7 +89,7 @@ characterAdvancements|CharacterAdvancementSystem|false|1-1|true
 
 ## PrioritySystem
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)|[CharacterGeneratorSystem] (shr5Management-model#CharacterGeneratorSystem)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[CharacterGeneratorSystem] (shr5management-model#charactergeneratorsystem)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -112,7 +112,7 @@ priorities|PriorityCategorie|true|0-*|true
 
 ## NonPlayerCharacter
 
-|[ManagedCharacter] (shr5Management-model#ManagedCharacter)
+|[ManagedCharacter] (shr5management-model#managedcharacter)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -160,7 +160,7 @@ character|ManagedCharacter|false|0-1|true
 
 ## KarmaGaint
 
-|[Changes] (shr5Management-model#Changes)
+|[Changes] (shr5management-model#changes)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -179,7 +179,7 @@ character|ManagedCharacter|false|0-1|true
 
 ## FreeStyle
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)|[CharacterGeneratorSystem] (shr5Management-model#CharacterGeneratorSystem)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[CharacterGeneratorSystem] (shr5management-model#charactergeneratorsystem)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -211,7 +211,7 @@ cost|EInt|0-1|true
 
 ## Shr5System
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[Quelle] (shr5-model#Quelle)|[CharacterGeneratorSystem] (shr5Management-model#CharacterGeneratorSystem)|[PrioritySystem] (shr5Management-model#PrioritySystem)
+|[Beschreibbar] (shr5-model#beschreibbar)|[Quelle] (shr5-model#quelle)|[CharacterGeneratorSystem] (shr5management-model#charactergeneratorsystem)|[PrioritySystem] (shr5management-model#prioritysystem)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -245,7 +245,7 @@ priorities|PriorityCategorie|true|0-*|true
 
 ## MetaType
 
-|[PriorityCategorie] (shr5Management-model#PriorityCategorie)
+|[PriorityCategorie] (shr5management-model#prioritycategorie)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -262,7 +262,7 @@ choosableTypes|Spezies|false|1-1|true
 
 ## Attributes
 
-|[PriorityCategorie] (shr5Management-model#PriorityCategorie)
+|[PriorityCategorie] (shr5management-model#prioritycategorie)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -274,7 +274,7 @@ attibutePoints|EInt|1-1|true
 
 ## Skill
 
-|[PriorityCategorie] (shr5Management-model#PriorityCategorie)
+|[PriorityCategorie] (shr5management-model#prioritycategorie)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -287,7 +287,7 @@ groupPoints|EInt|1-1|true
 
 ## Resourcen
 
-|[PriorityCategorie] (shr5Management-model#PriorityCategorie)
+|[PriorityCategorie] (shr5management-model#prioritycategorie)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -299,7 +299,7 @@ resource|EInt|1-1|true
 
 ## SpecialType
 
-|[PriorityCategorie] (shr5Management-model#PriorityCategorie)
+|[PriorityCategorie] (shr5management-model#prioritycategorie)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -319,7 +319,7 @@ selectableSkillGroups|FertigkeitsGruppe|false|0-*|true
 
 ## Technomancer
 
-|[PriorityCategorie] (shr5Management-model#PriorityCategorie)|[SpecialType] (shr5Management-model#SpecialType)
+|[PriorityCategorie] (shr5management-model#prioritycategorie)|[SpecialType] (shr5management-model#specialtype)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -341,7 +341,7 @@ selectableSkillGroups|FertigkeitsGruppe|false|0-*|true
 
 ## Spellcaster
 
-|[PriorityCategorie] (shr5Management-model#PriorityCategorie)|[SpecialType] (shr5Management-model#SpecialType)|[Adept] (shr5Management-model#Adept)
+|[PriorityCategorie] (shr5management-model#prioritycategorie)|[SpecialType] (shr5management-model#specialtype)|[Adept] (shr5management-model#adept)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -363,7 +363,7 @@ selectableSkillGroups|FertigkeitsGruppe|false|0-*|true
 
 ## Adept
 
-|[PriorityCategorie] (shr5Management-model#PriorityCategorie)|[SpecialType] (shr5Management-model#SpecialType)
+|[PriorityCategorie] (shr5management-model#prioritycategorie)|[SpecialType] (shr5management-model#specialtype)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -403,7 +403,7 @@ selectedGroup|CharacterGroup|false|1-1|true
 
 ## FreeStyleGenerator
 
-|[CharacterGenerator] (shr5Management-model#CharacterGenerator)
+|[CharacterGenerator] (shr5management-model#charactergenerator)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -426,7 +426,7 @@ selectedType|EClass|false|0-1|true
 
 ## Shr5Generator
 
-|[CharacterGenerator] (shr5Management-model#CharacterGenerator)|[Shr5RuleGenerator] (shr5Management-model#Shr5RuleGenerator)
+|[CharacterGenerator] (shr5management-model#charactergenerator)|[Shr5RuleGenerator] (shr5management-model#shr5rulegenerator)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -463,7 +463,7 @@ magic|SpecialType|false|1-1|true
 
 ## AttributeChange
 
-|[Changes] (shr5Management-model#Changes)|[PersonaValueChange] (shr5Management-model#PersonaValueChange)
+|[Changes] (shr5management-model#changes)|[PersonaValueChange] (shr5management-model#personavaluechange)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -484,7 +484,7 @@ attibute|EAttribute|false|0-1|true
 
 ## PlayerCharacter
 
-|[ManagedCharacter] (shr5Management-model#ManagedCharacter)
+|[ManagedCharacter] (shr5management-model#managedcharacter)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -514,7 +514,7 @@ generatorSrc|CharacterGenerator|true|0-1|true
 
 ## Mudan
 
-|[PriorityCategorie] (shr5Management-model#PriorityCategorie)|[SpecialType] (shr5Management-model#SpecialType)
+|[PriorityCategorie] (shr5management-model#prioritycategorie)|[SpecialType] (shr5management-model#specialtype)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -534,7 +534,7 @@ selectableSkillGroups|FertigkeitsGruppe|false|0-*|true
 
 ## CharacterGroup
 
-|[Beschreibbar] (shr5-model#Beschreibbar)
+|[Beschreibbar] (shr5-model#beschreibbar)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -567,7 +567,7 @@ character|ManagedCharacter|false|1-1|true
 
 ## PersonaChange
 
-|[Changes] (shr5Management-model#Changes)|[PersonaValueChange] (shr5Management-model#PersonaValueChange)
+|[Changes] (shr5management-model#changes)|[PersonaValueChange] (shr5management-model#personavaluechange)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -588,7 +588,7 @@ changeable|Erlernbar|false|1-1|true
 
 ## PersonaValueChange
 
-|[Changes] (shr5Management-model#Changes)
+|[Changes] (shr5management-model#changes)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -629,7 +629,7 @@ karmaFactor|EInt|1-1|true
 
 ## IncreaseCharacterPart
 
-|[Advancement] (shr5Management-model#Advancement)
+|[Advancement] (shr5management-model#advancement)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -660,7 +660,7 @@ lifeStyles|Lifestyle|false|0-*|true
 
 ## ShrMgmtList
 
-|[Beschreibbar] (shr5-model#Beschreibbar)
+|[Beschreibbar] (shr5-model#beschreibbar)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -677,7 +677,7 @@ entries|EObject|true|0-*|true
 
 ## GruntGroup
 
-|[Beschreibbar] (shr5-model#Beschreibbar)
+|[Beschreibbar] (shr5-model#beschreibbar)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -711,7 +711,7 @@ nsc|NonPlayerCharacter|false|1-1|true
 
 ## PlayerManagement
 
-|[Beschreibbar] (shr5-model#Beschreibbar)
+|[Beschreibbar] (shr5-model#beschreibbar)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -730,7 +730,7 @@ entries|PlayerManagement|true|0-*|true
 
 ## GamemasterManagement
 
-|[Beschreibbar] (shr5-model#Beschreibbar)|[PlayerManagement] (shr5Management-model#PlayerManagement)
+|[Beschreibbar] (shr5-model#beschreibbar)|[PlayerManagement] (shr5management-model#playermanagement)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -750,7 +750,7 @@ grunts|GruntGroup|true|0-*|true
 
 ## CharacterAdvancementSystem
 
-|[Beschreibbar] (shr5-model#Beschreibbar)
+|[Beschreibbar] (shr5-model#beschreibbar)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -767,7 +767,7 @@ characterAdvancements|Advancement|true|0-*|true
 
 ## Shr5RuleGenerator
 
-|[CharacterGenerator] (shr5Management-model#CharacterGenerator)
+|[CharacterGenerator] (shr5management-model#charactergenerator)
 **attributes**
 
 name | type | cardinality | changeable 
@@ -787,7 +787,7 @@ shr5Generator|Shr5System|false|0-1|false
 
 ## Shr5KarmaGenerator
 
-|[CharacterGenerator] (shr5Management-model#CharacterGenerator)|[Shr5RuleGenerator] (shr5Management-model#Shr5RuleGenerator)
+|[CharacterGenerator] (shr5management-model#charactergenerator)|[Shr5RuleGenerator] (shr5management-model#shr5rulegenerator)
 **attributes**
 
 name | type | cardinality | changeable 
