@@ -11,6 +11,9 @@ For now it contains :
 see the upcoming and past changes : [changelog](https://github.com/UrsZeidler/shr5rcp/blob/master/build/etc/ChangeLog)
 
 * the upcoming [[docu|/0.1.5/shr5-model]]
+* the upcoming [[docu|0.1.5/shr5-model]]
+* the upcoming [[docu|/testfolder/faq1]]
+* the upcoming [[docu|testfolder/faq1]]
 
 [[wiki-images/images/editor-examples.png]]
 
