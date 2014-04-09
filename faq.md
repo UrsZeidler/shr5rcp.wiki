@@ -2,6 +2,10 @@ A collection of raised and valid questions :
 
 ## application
 
+Q : While loading something like __Failed to load the JNI shared library "C:\Program Files\Java\jre8\bin\server\jvm.dll"__ pops up and the application won't start.
+
+A : This happens when you use the wrong 32/64 version of eclipse for the installed jdk. For windows you need for now install a 32 bit java version as we don't create the product for the win64 platform for now.
+
 Q : The application start but then some thing goes wrong, I don't even know what. How could I provide the info to help solving this issue.
 
 A: The simples way getting useful informations is provides by the application it self and can be access via the menu **About** 
