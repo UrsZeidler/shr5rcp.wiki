@@ -22,6 +22,17 @@ You could also simply get the log file for your self it is located at **shr_work
 
 ## using the application
 
+Q: I am having trouble when it comes to cyberware. It doesn't seem to calculate essence reduction properly, and I can't find a way to change the grade of cyberware. I've looked through the wiki, but cannot find any help. Not sure whether it's a user issue or just something that is still being developed.
+
+A:  Yeah, it is mentioned in the doc, but perhaps not prominent enough. As the resources came from an import of the chummer2 project, and the concept differs, the import is not complete.
+For now you can edit the cyberware directly, after adding it to you character and make it the way you need.
+[editing the character](Using the application#editing-the-character).
+To solve this we will need the correct definition of all these stuff, and the import we did are only example, or a working ground.
+This is the corresponding issue : [update the resources](https://github.com/UrsZeidler/shr5rcp/issues/1)
+ 
+
+
+
 Q : How do you select multiple levels of the same Adept Power? Or any kind of objects.
 
 A : Just open up the dialog again.
