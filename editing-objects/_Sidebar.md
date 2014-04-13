@@ -6,7 +6,10 @@ using :
 * [[editing]]
 	* [browsing objects](editing#browsing-objects)
 	* [editing objects](editing#editing-objects)
-
+		* [adding childs](editing#adding-childs)
+		* [editing childs](editing#editing-childs)
+		* [removing objects](editing#removing-objects)
+* [[faq]]
 
 development :
 * [[The model]]
