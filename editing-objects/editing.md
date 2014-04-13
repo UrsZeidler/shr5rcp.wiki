@@ -37,11 +37,21 @@ To exchange the objects you created or changed with others you can export and im
 
 ### exporting
 
-You can export any selected resources, like your generator system or a created and committed character to a file by selecting the element and use the **Export** action in the context menu. [[wiki-images/images/export-shr5-generator-1.png|float]] And import the element also by the context menu as a child of the selected element. 
+You can export any selected resources, like your generator system or a created and committed character to a file by selecting the element and use the **Export** action in the context menu. ![export generator](wiki-images/images/export-shr5-generator-1.png) And import the element also by the context menu as a child of the selected element. 
 You can use the import and export function to migrate your data from one version to another. Normally there should be no compatibility problem.
+
+As long as the character generator is not commited, there are two objects, the generator and the managed character in different locations, the generator where you created it, and the character in the selected group, so to export both you would need the export the **container** of both.
+
+As after committing the generator is moved to the character, you can simply export the character, the generator and all owed stuff get export as well.
 
 If you want to creates your own report of the data, like in chummer the data format is a xml dialect and you can use xslt for example.
 
+
+
 ### importing 
+
+You always import an object as a child of another, and of course  not every object can have every other object as child, it must be applicable. 
+![import-child](wiki-images/images/import-child.png)
+So you select your parent object and choose **import ** from the context menu and select the file you want to import. When the object can be a child of the selected object it will be insert as one, if not a dialog show up and informs you.
 
 
