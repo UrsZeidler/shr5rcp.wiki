@@ -10,6 +10,8 @@ using :
 		* [editing childs](editing#editing-childs)
 		* [removing objects](editing#removing-objects)
 	* [importing/exporting resources](editing#importing-exporting-resources)
+		* [exporting](editing#exporting)
+		* [importing](editing#importing)
 * [[faq]]
 
 development :

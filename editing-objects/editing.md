@@ -52,6 +52,6 @@ If you want to creates your own report of the data, like in chummer the data for
 
 You always import an object as a child of another, and of course  not every object can have every other object as child, it must be applicable. 
 ![import-child](wiki-images/images/import-child.png)
-So you select your parent object and choose **import ** from the context menu and select the file you want to import. When the object can be a child of the selected object it will be insert as one, if not a dialog show up and informs you.
+So you select your parent object and choose **import child** from the context menu and select the file you want to import. When the object can be a child of the selected object it will be insert as one, if not a dialog show up and informs you.
 
 
