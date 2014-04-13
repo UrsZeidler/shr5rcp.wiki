@@ -10,7 +10,7 @@ You save the resource set back to the disk by using the save button on the to of
 
 ## editing objects
 
-To edit an object you need simply double click it, and the corresponding editor will show up. All the properties of the object are available for editing. In the context menu of the explorer you can also create new objects as child of the selected object. To see the different kind of objects refer to the [gear](The model#gear) and the [modifications](The model#modifications) section in the model document or in the [[shr5-model]]/[[shr5Management-model]]. 
+To edit an object you need simply **double click** it in the model explorer, and the corresponding editor will show up. All the properties of the object are available for editing. In the context menu of the explorer you can also create new objects as child of the selected object. To see the different kind of objects refer to the [gear](The model#gear) and the [modifications](The model#modifications) section in the model document or in the [[shr5-model]] and [[shr5Management-model]]. 
 ![editor-example](wiki-images/images/editor-examples.png)
 
 ### adding childs
@@ -26,5 +26,22 @@ After selected the editor of the newly created object will open up.
 As every object is a child of another except for the root node, childs and objects are the same concept , so editing childs is in fact editing objects.
 
 ### removing objects
+
+For removing object you simple select the object you want to remove and select **delete model element**
+![remove-child](wiki-images/images/delete-child.png)
+
+## importing exporting resources
+
+To exchange the objects you created or changed with others you can export and import objects and it's child's.
+
+
+### exporting
+
+You can export any selected resources, like your generator system or a created and committed character to a file by selecting the element and use the **Export** action in the context menu. [[wiki-images/images/export-shr5-generator-1.png|float]] And import the element also by the context menu as a child of the selected element. 
+You can use the import and export function to migrate your data from one version to another. Normally there should be no compatibility problem.
+
+If you want to creates your own report of the data, like in chummer the data format is a xml dialect and you can use xslt for example.
+
+### importing 
 
 

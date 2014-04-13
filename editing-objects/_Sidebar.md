@@ -9,6 +9,7 @@ using :
 		* [adding childs](editing#adding-childs)
 		* [editing childs](editing#editing-childs)
 		* [removing objects](editing#removing-objects)
+	* [importing/exporting resources](editing#importing-exporting-resources)
 * [[faq]]
 
 development :
