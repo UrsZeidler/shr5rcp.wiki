@@ -81,7 +81,7 @@ There are some short terms objectives, but also some more long terms. It is not 
 
 The basic objectives are simply in one sentence : Provide a shr5 character editor to create characters conforming to the building rules which can be printed as sheet.
 
-This implies the following
+This implies the following :
 
 * a description of the elements building a character, this we call the model
 * a set of editors to define the elements
@@ -90,5 +90,11 @@ This implies the following
 
 ## long objectives 
 
-As we have all the data from the characters we could provide gamemaster aid as initiative/state tracking, management of players and none players. 
+As we have all the data from the characters we could provide game master aid as initiative/state tracking, management of players and none players. 
 Building of scenarios and campaigns. 
+
+There are a lot of interesting technologies available around the eclipse platform.
+
+* http://www.eclipse.org/ecf/
+* http://eclipse.org/rap/
+
