@@ -12,6 +12,8 @@ You save the resource set back to the disk by using the save button on the to of
 
 To edit an object you need simply **double click** it in the model explorer, and the corresponding editor will show up. All the properties of the object are available for editing. In the context menu of the explorer you can also create new objects as child of the selected object. To see the different kind of objects refer to the [gear](The model#gear) and the [modifications](The model#modifications) section in the model document or in the [[shr5-model]] and [[shr5Management-model]]. 
 ![editor-example](wiki-images/images/editor-examples.png)
+An editor contains several pages, this kind of editor is called _multipage editor_ and caintains pages for the different aspects of the object to edit. 
+
 
 ### adding childs
 
