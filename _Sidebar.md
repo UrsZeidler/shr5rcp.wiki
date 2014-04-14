@@ -32,6 +32,8 @@ development :
 			* [freestyle generator](The model#freestyle-generator)
 			* [shr5 core rule generator](The model#shr5-core-rule-generator)
 		* [gear](The model#gear)
+* [[shr5-model]]
+* [[shr5Management-model]]
 	
 * [[Building and development]]
 	* [building](Building and development#building)
