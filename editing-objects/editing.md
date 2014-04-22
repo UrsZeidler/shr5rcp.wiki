@@ -38,6 +38,7 @@ For removing object you simple select the object you want to remove and select *
 
 You can edit the character directly by it's various editor pages, you can also edit the child objects like the connection, contracts etc.
 see [ManagedCharacter](shr5management-model#managedcharacter) for an overview. As the objects like contracts, vehicles gets copied from the resource you can always edit them in the way you like to have them, without changing it for all other. You can open the editor and change the for example vehicle in your way.
+
 ![character](wiki-images/images/CharacterTree-1.png)
 Characters are stored in the group you choose in the generator page. As the imported resources are not cover every aspect, and also you might want to have other stuff or change properties of it you can simply open the editor and change it the way it need. You can take a look at the example characters Rob and Kyra or Gu. This is mostly true for the edges and flaw and the bio/cyberware which lacking most modificators. You can use the context menu to create the appropriated.  
 
