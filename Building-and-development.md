@@ -1,3 +1,16 @@
+
+
+* [dependencies](Building and development#dependencies)
+	* [building](Building and development#building)
+	* [localisation](Building and development#localisation)
+* [release cycle](Building and development#release-cycle)
+* [roadmap](Building and development#roadmap)
+	* [short objectives](Building and development#short-objectives)
+	* [long objectives](Building and development#long-objectives)
+
+
+
+
 # dependencies
 
 The application is developed with eclipse http://eclipse.org/downloads/ currently in version 4.3 kepler, I recommend the [Eclipse Modeling Tools](http://eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr1) as it contains most stuff needed. 
@@ -5,8 +18,8 @@ The application is developed with eclipse http://eclipse.org/downloads/ currentl
 List of dependencies :
 * [EMF](http://www.eclipse.org/modeling/emf/) of course
 * [EcoreTools](http://eclipse.org/ecoretools/) to work with the ecore diagram files
-* [EMF Client Platform](http://www.eclipse.org/ecp/) 1.1 
-* [EMFForms](http://eclipse.org/ecp/emfforms/) 1.1 
+* [EMF Client Platform](http://www.eclipse.org/ecp/) 1.2.1
+* [EMFForms](http://eclipse.org/ecp/emfforms/) 1.2.1 
 * [nebular widgets](https://www.eclipse.org/nebula/) 
 	* CdateTime
 	* Paperclip
@@ -73,6 +86,19 @@ So if you want to have the application in your preferred language you need to ad
 
 Currently german and english are supported.
 
+# release cycle
+
+After doing some releases, the following cycle seems reasonable, after 3 weeks we make a release candidate, giving the community one week to find the obvious flaws and bugs. Also bringing the documentation up to date. So we could provide every 4 weeks a new release.
+
+This is a 4 week based cycle with one release candidate.
+
+* 3 weeks implementing new features
+* one week testing and fixing
+
+In github we manage these via [milestones](https://github.com/UrsZeidler/shr5rcp/issues/milestones).
+
+
+
 # roadmap 
 
 There are some short terms objectives, but also some more long terms. It is not bad to distinct them from another.
@@ -83,7 +109,10 @@ The basic objectives are simply in one sentence : Provide a shr5 character edito
 
 This implies the following :
 
-* a description of the elements building a character, this we call the model
+* a description of the elements building a character, this we call the model :
+	* all the acquirable things
+	* the different properties and kinds building a character
+	* the rules for character creation
 * a set of editors to define the elements
 * a set of elements as described in the rule books
 
