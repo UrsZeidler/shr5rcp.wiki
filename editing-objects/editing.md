@@ -1,5 +1,17 @@
 # browsing and editing managing the resources
 
+* [browsing objects](editing#browsing-objects)
+* [editing objects](editing#editing-objects)
+	* [adding childs](editing#adding-childs)
+	* [editing childs](editing#editing-childs)
+	* [removing objects](editing#removing-objects)
+* [editing characters](editing#editing-characters)
+	* [editing personas](editing#editing-personas)
+		* [modificators](editing#modificators)
+* [importing/exporting resources](editing#importing-exporting-resources)
+	* [exporting](editing#exporting)
+	* [importing](editing#importing)
+
 
 ## browsing objects
 
@@ -79,10 +91,10 @@ are all modificators, they are able to change ratings in the persona. To do so t
 The modificators can be managed in the _modificator_ page where you can add and remove it, like in other pages. 
 When adding, and dialog pops up where you choose the attribute, most the list off attributes should be ok, but not all are. 
 
-![add modificator](wiki-images/model-images/define-modificators.png)
+![add modificator](wiki-images/images/define-modificators.png)
 
 As the modificator are also child objects you could edit the manualy. Here you can select every attribute (there are many).
-![add modificator](wiki-images/model-images/attributs-mod-2.png)
+![edit modificator](wiki-images/images/attributs-mod-2.png)
 
 
 The essence are measured as one from hundred. 
