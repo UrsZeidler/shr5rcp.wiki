@@ -59,7 +59,7 @@ development :
 	* [roadmap](Building and development#roadmap)
 		* [short objectives](Building and development#short-objectives)
 		* [long objectives](Building and development#long-objectives)
-		* [localisation](Building and development#localisation)
+	* [localisation](Building and development#localisation)
 
 
 [[wiki-images/images/simpleOverview.png]]

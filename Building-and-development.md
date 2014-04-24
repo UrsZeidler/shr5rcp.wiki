@@ -11,7 +11,7 @@
 * [roadmap](Building and development#roadmap)
 	* [short objectives](Building and development#short-objectives)
 	* [long objectives](Building and development#long-objectives)
-	* [localisation](Building and development#localisation)
+* [localisation](Building and development#localisation)
 
 
 
@@ -86,7 +86,7 @@ The model resources can be handled in quite the same way, just export and send i
 As this is one of the main features of github, the process is complete defined. Fork and merge.
 You don't even need to code, as we use EMF you could also simply extend the ecore models and generate the code. Still fork and merge.
 
-When we integrate the update manager you could simply add your code in a other plugin. 
+When we integrate the update manager you could simply add your code in an other plugin. 
 
 ## write documentation
 
@@ -134,7 +134,7 @@ There are a lot of interesting technologies available around the eclipse platfor
 * http://eclipse.org/rap/
 
 
-## localisation 
+# localisation 
 
 The localization of the software falls in three different parts
 

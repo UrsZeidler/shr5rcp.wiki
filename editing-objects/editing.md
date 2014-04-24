@@ -77,7 +77,13 @@ On of the concept to define some game related modification done by wares, ki pow
 
 are all modificators, they are able to change ratings in the persona. To do so they simply refers the attribute they like to change and stores an integer value as the modification.
 The modificators can be managed in the _modificator_ page where you can add and remove it, like in other pages. 
-When adding, and dialog pops up where ypu choose the attribute, most the list off attributes should be ok, but not all are. As the modificator are also child objects you could edit the manualy. Here you can select every attribute (there are many).
+When adding, and dialog pops up where you choose the attribute, most the list off attributes should be ok, but not all are. 
+
+![add modificator](wiki-images/model-images/define-modificators.png)
+
+As the modificator are also child objects you could edit the manualy. Here you can select every attribute (there are many).
+![add modificator](wiki-images/model-images/attributs-mod-2.png)
+
 
 The essence are measured as one from hundred. 
 
