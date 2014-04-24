@@ -42,7 +42,8 @@ see [ManagedCharacter](shr5management-model#managedcharacter) for an overview. A
 ![character](wiki-images/images/CharacterTree-1.png)
 Characters are stored in the group you choose in the generator page. As the imported resources are not cover every aspect, and also you might want to have other stuff or change properties of it you can simply open the editor and change it the way it need. You can take a look at the example characters Rob and Kyra or Gu. This is mostly true for the edges and flaw and the bio/cyberware which lacking most modificators. You can use the context menu to create the appropriated.  
 
-The **managed character** contains mostly the "outer" part of a character.
+The **managed character** contains mostly the "outer" part of a character. It connects the character with the outer world like other characters or stuff and so on.
+
 ![character-model](wiki-images/model-images/shr5Management-character.png)
 
 ### editing personas
@@ -57,7 +58,7 @@ The persona defines the type and the basic properties of a character so there ar
 * [Technomancer](shr5-model#technomancer)
 
 each type support different properties.
-The persona contains the wares, the skills and skill groups, again you can simply open the child objects editor to modify it.
+The persona represent the inner character as it contains the wares, the skills and skill groups, again you can simply open the child objects editor to modify it.
 ![persona](wiki-images/images/CharacterTree-2.png)
 
 

@@ -20,6 +20,20 @@ using :
 		* [define your own generator system](Using the application#define-your-own-generator-system)
 		* [export your resources](Using the application#export-your-resources)		
 	* [create own projects](Using the application#create-own-projects)		
+* [[editing]]
+	* [browsing objects](editing#browsing-objects)
+	* [editing objects](editing#editing-objects)
+		* [adding childs](editing#adding-childs)
+		* [editing childs](editing#editing-childs)
+		* [removing objects](editing#removing-objects)
+	* [editing characters](editing#editing-characters)
+		* [editing personas](editing#editing-personas)
+			* [modificators](editing#modificators)
+	* [importing/exporting resources](editing#importing-exporting-resources)
+		* [exporting](editing#exporting)
+		* [importing](editing#importing)
+* [[faq]]
+
 
 development :
 * [[The model]]
@@ -33,9 +47,18 @@ development :
 			* [shr5 core rule generator](The model#shr5-core-rule-generator)
 		* [gear](The model#gear)
 * [[shr5-model]]
-* [[shr5Management-model]]
-	
+* [[shr5Management-model]]	
 * [[Building and development]]
-	* [building](Building and development#building)
-	* [localisation](Building and development#localisation)
+	* [dependencies](Building and development#dependencies)
+		* [building](Building and development#building)
+	* [contributing](Building and development#contributing)
+		* [providing examples](Building and development#providing-examples)
+			* [providing model resources](Building and development#providing-model-resources)
+		* [contributing code](Building and development#contributing-code)
+		* [write documentation](Building and development#write-documentation)
+	* [release cycle](Building and development#release-cycle)
+	* [roadmap](Building and development#roadmap)
+		* [short objectives](Building and development#short-objectives)
+		* [long objectives](Building and development#long-objectives)
+		* [localisation](Building and development#localisation)
 	

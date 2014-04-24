@@ -48,8 +48,18 @@ development :
 		* [gear](The model#gear)
 	
 * [[Building and development]]
-	* [building](Building and development#building)
-	* [localisation](Building and development#localisation)
+	* [dependencies](Building and development#dependencies)
+		* [building](Building and development#building)
+	* [contributing](Building and development#contributing)
+		* [providing examples](Building and development#providing-examples)
+			* [providing model resources](Building and development#providing-model-resources)
+		* [contributing code](Building and development#contributing-code)
+		* [write documentation](Building and development#write-documentation)
+	* [release cycle](Building and development#release-cycle)
+	* [roadmap](Building and development#roadmap)
+		* [short objectives](Building and development#short-objectives)
+		* [long objectives](Building and development#long-objectives)
+		* [localisation](Building and development#localisation)
 
 
 [[wiki-images/images/simpleOverview.png]]

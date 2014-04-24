@@ -2,11 +2,16 @@
 
 * [dependencies](Building and development#dependencies)
 	* [building](Building and development#building)
-	* [localisation](Building and development#localisation)
+* [contributing](Building and development#contributing)
+	* [providing examples](Building and development#providing-examples)
+		* [providing model resources](Building and development#providing-model-resources)
+	* [contributing code](Building and development#contributing-code)
+	* [write documentation](Building and development#write-documentation)
 * [release cycle](Building and development#release-cycle)
 * [roadmap](Building and development#roadmap)
 	* [short objectives](Building and development#short-objectives)
 	* [long objectives](Building and development#long-objectives)
+	* [localisation](Building and development#localisation)
 
 
 
@@ -49,42 +54,43 @@ The jenkins jobs can be found at  build/jenkins , there are three jobs, one to c
 You import the job via jenkins console.
 If have an other job pushing a release to github which uses the [ant script](https://github.com/UrsZeidler/shr5rcp/blob/master/build/ant/build.xml) to do so by calling the target __create.release__.
 
+# contributing
 
-## localisation 
+As a software product is a complex artifact of human culture it has very different requirements and so different thinks to do. An uncompleted list follows :
 
-The localization of the software falls in three different parts
+* contributing code
+* providing examples
+* providing model resources
+* provide artwork
+* provide localization
+* write documentation
+* manage issues and milestones
+* open issues as bugs or features
+* take care of the community
+* spread the word
+* develop new use-cases
 
-1. The resources, as the resources manage their names them self, they need to be in the specific language.
-2. The application, there are some files where all the strings are stored in a simple name=value format. The model part uses the default resource bundle implementation. 
-3. The workbench and the eclipse stuff. These are managed by the [babel project](https://www.eclipse.org/babel/) 
+A collaboration platform github is, so some of the contributing requires a github account.
+Feel invited to participate.   
 
-The project resources are located here :
+## providing examples
 
-[de.urszeidler.shr5.model.edit/plugin.properties](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.model.edit/plugin.properties) 
+To provide examples you simply need to export the resource, you can open an issue and attach it.
 
-[de.urszeidler.shr5.model.edit/plugin_de.properties](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.model.edit/plugin_de.properties) 
+### providing model resources
 
-[de.urszeidler.shr5.management.model.edit/plugin.properties](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.management.model.edit/plugin.properties) 
+The model resources can be handled in quite the same way, just export and send it to us.
 
-[de.urszeidler.shr5.management.model.edit/plugin.properties](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.management.model.edit/plugin_de.properties) 
+## contributing code
 
-While the gui and printer part uses the eclipse Message NL system [Message Bundles](http://help.eclipse.org/kepler/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Freference%2Fmisc%2Fmessage_bundles.html)
+As this is one of the main features of github, the process is complete defined. Fork and merge.
+You don't even need to code, as we use EMF you could also simply extend the ecore models and generate the code. Still fork and merge.
 
-[de.urszeidler.shr5.ecp/src/de/urszeidler/shr5/ecp/editor/pages/messages.properties](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.ecp/src/de/urszeidler/shr5/ecp/editor/pages/messages.properties)
+When we integrate the update manager you could simply add your code in a other plugin. 
 
-[de.urszeidler.shr5.ecp/src/de/urszeidler/shr5/ecp/editor/pages/messages_de.properties](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.ecp/src/de/urszeidler/shr5/ecp/editor/pages/messages_de.properties)
+## write documentation
 
-[de.urszeidler.shr5.ecp/src/de/urszeidler/shr5/ecp/printer/messages.properties](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.ecp/src/de/urszeidler/shr5/ecp/printer/messages.properties)
-
-[de.urszeidler.shr5.ecp/src/de/urszeidler/shr5/ecp/printer/messages_de.properties](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.ecp/src/de/urszeidler/shr5/ecp/printer/messages_de.properties)
-
-
-
- 
-So if you want to have the application in your preferred language you need to address these three points, if you lucky the bable resources already exist in a good quality.  
- 
-
-Currently german and english are supported.
+Working with a tool can only be as good as the knowledge to use it, that makes the documentation to a vital part of a software product.  
 
 # release cycle
 
@@ -127,3 +133,39 @@ There are a lot of interesting technologies available around the eclipse platfor
 * http://www.eclipse.org/ecf/
 * http://eclipse.org/rap/
 
+
+## localisation 
+
+The localization of the software falls in three different parts
+
+1. The resources, as the resources manage their names them self, they need to be in the specific language.
+2. The application, there are some files where all the strings are stored in a simple name=value format. The model part uses the default resource bundle implementation. 
+3. The workbench and the eclipse stuff. These are managed by the [babel project](https://www.eclipse.org/babel/) 
+
+The project resources are located here :
+
+[de.urszeidler.shr5.model.edit/plugin.properties](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.model.edit/plugin.properties) 
+
+[de.urszeidler.shr5.model.edit/plugin_de.properties](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.model.edit/plugin_de.properties) 
+
+[de.urszeidler.shr5.management.model.edit/plugin.properties](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.management.model.edit/plugin.properties) 
+
+[de.urszeidler.shr5.management.model.edit/plugin.properties](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.management.model.edit/plugin_de.properties) 
+
+While the gui and printer part uses the eclipse Message NL system [Message Bundles](http://help.eclipse.org/kepler/index.jsp?topic=%2Forg.eclipse.platform.doc.isv%2Freference%2Fmisc%2Fmessage_bundles.html)
+
+[de.urszeidler.shr5.ecp/src/de/urszeidler/shr5/ecp/editor/pages/messages.properties](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.ecp/src/de/urszeidler/shr5/ecp/editor/pages/messages.properties)
+
+[de.urszeidler.shr5.ecp/src/de/urszeidler/shr5/ecp/editor/pages/messages_de.properties](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.ecp/src/de/urszeidler/shr5/ecp/editor/pages/messages_de.properties)
+
+[de.urszeidler.shr5.ecp/src/de/urszeidler/shr5/ecp/printer/messages.properties](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.ecp/src/de/urszeidler/shr5/ecp/printer/messages.properties)
+
+[de.urszeidler.shr5.ecp/src/de/urszeidler/shr5/ecp/printer/messages_de.properties](https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.ecp/src/de/urszeidler/shr5/ecp/printer/messages_de.properties)
+
+
+
+ 
+So if you want to have the application in your preferred language you need to address these three points, if you lucky the bable resources already exist in a good quality.  
+ 
+
+Currently german and english are supported.
