@@ -99,6 +99,9 @@ As the modificator are also child objects you could edit the manualy. Here you c
 
 The essence are measured as one from hundred. 
 
+The exceptional attribute quality is defined by an attributes modificator referencing the corresponding max attribute of species.
+
+
 ## importing exporting resources
 
 To exchange the objects you created or changed with others you can export and import objects and it's child's.
