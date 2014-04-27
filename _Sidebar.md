@@ -6,6 +6,7 @@ using :
 * [[Using the application]]
 	* [browsing objects](Using the application#browsing-objects)
 	* [editing objects](Using the application#editing-objects)
+	* [model to text export](Using the application#model-to-text-export)
 		* [using your own images](Using the application#using-your-own-images)
 			* [importing images](Using the application#importing-images)
 	* [create characters by using the generators](Using the application#create-characters-by-using-the-generators)
