@@ -45,6 +45,25 @@ To edit an object you need simply double click it, and the corresponding editor 
 [[wiki-images/images/editor-examples.png]]
 For details see the [[editing]] page.
 
+## model to text export
+
+For a lot of objects a model to text report is available.
+![export](wiki-images/images/m2tButton.png)
+this action open a dialog where you select the export target, as this always produces an output file you need to select the
+target directory where the files will generated in.
+![export dialog](wiki-images/images/exportToTextDialog.png) 
+Here you select the export target suitable for the selected object.
+
+For a Shr5Generator :
+* phpB report
+
+For a managed character
+* phpB report
+* svg
+
+On groups the export option is also available and for each applicable object the export is done.
+
+
 ### using your own images
 
 As the **Beschreibbar** contract contains an image which is used in the for example in the tree, you might want to change/set the image of a **Beschreibbar** in its editor with the **change** button. In the dialog you can select images in your workspace, simply type the name or a wildcard and the dialog will show up the corresponding files in your workspace. 
