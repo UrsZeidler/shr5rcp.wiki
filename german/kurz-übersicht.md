@@ -38,7 +38,7 @@ Der Editor eines neu erstellten Objektes öffnet sich automatisch.
 
 ### Charakter erstellen
 
-Ließen sich Charaktere mit Hilfe der Edioren zwar erstellen, so wäre es doch eine mühselige Angelegenheit die ganzen Bedingungen und vergebene Punkte im Auge zu behalten um einen regle konformen Charakter zu erstellen.
+Ließen sich Charaktere mit Hilfe der Edioren zwar erstellen, so wäre es doch eine mühselige Angelegenheit die ganzen Bedingungen und die vergebenen Punkte im Auge zu behalten um einen regle konformen Charakter zu erstellen.
 Dafür existieren spezielle Objekte, sogenannte Generatoren. Ein Generator Objekt sammelt alle nötigen Informationen und Bedingungen für das erzeugen eines Charakters, es ist vergleichbar mir einem Dialog an dessen Ende der Charakter erstellt und bearbeitet werden kann.
 
 Ein Generator ist mit einem Generator System verbunden das die Regeln, Faktoren und Bedingungen beschreibt die der Generator anzuwenden hat. Die Generator Systeme lassen sich genauso bearbeiten verändern und erweitern wie alle Objekte. Im Augenblick existieren zwei verschiedene Typen von Generator Systemen :
