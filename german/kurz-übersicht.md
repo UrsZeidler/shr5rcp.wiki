@@ -12,6 +12,7 @@ Die Änderungen an den Objekten kann mit dem "speicher" button oder dem "speiche
 Diese Editoren enthalten in der Regel mehrere Seiten in denen die Eigenschaften nach Aspekten bearbeitet werden können. 
 
 So ein ResourcenSet ist das "Shadowrun Universum" in dem alle Objekte leben. Es enthält neben den Ausrüstungen, Fertigkeiten usw. auch die Generatorsysteme die die Regeln und Faktoren beschreiben wie ein Charaktere zu erstellen ist, die erstellten Charaktere und die Generator Objekte mit deren Hilfe Charaktere erstellt werden.
+Das Momentane resourcenSet entsteht durch eine Transformation der Chummer2 Daten und ist darum nicht vollständig.
 
 Durch das erstellen eines neuen Objektes im ResourcenSet wird dieses in seinem Kontext allen Objekten zur Verfügung gestellt.Z. B.  wird eine Fertigkeit hinzugefügt, so kann sie fortan in der  Charaktergenerierung eingesetzt werden.
 
@@ -40,7 +41,7 @@ Ein Generator ist mit einem Generator System verbunden das die Regeln, Faktoren 
 
 Und diese Generator Typen :
 
-* [shr5 generator](Using the application#shr5-core-rule) Dieser Generator stellt das im Grundregelwerk definierte Prioritäten System dar.
+* [shr5 generator](Using the application#shr5-core-rule-generator) Dieser Generator stellt das im Grundregelwerk definierte Prioritäten System dar.
 * [shr5 karma generator](Using the application#the-shr5-karma-based-generator) Ein Karma basiertes Erstellungssystem. 
 * [freestyle](Using the application#freestyle) Einen einfachen Generator zur Erstellung von Charakteren ohne Regeln, wie Schergen oder Connections etc..
 
@@ -64,6 +65,24 @@ Alle Generatoren bieten verschiedenen in ihren Editoren unterschiedliche Seiten 
 Charaktere werden in der gewählten Gruppe erzeugt.
 ![character](wiki-images/images/CharacterTree-1.png)
   
+#### bearbeiten der Charaktere
+ 
+Ein Charaker wird durch zwei Objekte beschrieben den  **Managed Charakter** der die Verbindung mit der Außenwelt darstellt, die Ausrüstung, Fahzeuge, Connections usw.
 
+![character](wiki-images/images/CharacterTree-1.png)
  
+und ein **Persona** Objekt das die inneren Eigenschaften, wie Fertigkeiten Einbauten usw. beschreibt.
  
+enstsprechend existieren 6 verschiedene Persona Typen :
+
+* [MudanPersona](shr5-model#mudanpersona)
+* [KiAdept](shr5-model#kiadept)
+* [Magier](shr5-model#magier)
+* [MysticAdept](shr5-model#mysticadept)
+* [AspektMagier](shr5-model#aspektmagier)
+* [Technomancer](shr5-model#technomancer)
+
+mit den durch das Regelwerk beschriebenen Eigenschaften.
+![persona](wiki-images/images/CharacterTree-2.png)
+
+Alle Objekte können per doppelklick bearbeitet werden.

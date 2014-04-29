@@ -106,7 +106,7 @@ All generators have a set of different pages allowing to edit the different aspe
 
 currently we support three different kind of character generators :
 
-* [shr5 core rule generator](Using the application#shr5-core-rule) This generator is the priority system defines by the core rule book.
+* [shr5 core rule generator](Using the application#shr5-core-rule-generator) This generator is the priority system defines by the core rule book.
 * [shr5 karma generator](Using the application#the-shr5-karma-based-generator) This is a karma based generator, no official refers exist for now.
 * [freestyle](Using the application#freestyle) A simple generator to create unconstrained character, like critter contact npc, grunts or so on.
 
