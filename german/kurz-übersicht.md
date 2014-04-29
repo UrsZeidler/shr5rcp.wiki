@@ -1,10 +1,14 @@
 
+* [resourcen basiert](kurz-übersicht#resourcen-basiert)
+	* [Objekte bearbeiten](kurz-übersicht#Objekte-bearbeiten)
+
+
 Eine einfache und schnelle Übersicht über die Arbeitsweise und die Konzepte der Applikation.
 
 ## resourcen basiert
 
 Das basis Konzept der Applikation ist das Resourcen Set, es ist die Versammlung aller Objekte. Das Resourcen Set ist wie ein Datei System in dem einige Objekte, wie Ordner andere Objekte enthalten.
-![rsourceset](wiki-images/images/BasicResourceSet-1.png)
+![resourceset](wiki-images/images/BasicResourceSet-1.png)
 Der Modelexplorer stellt dieses Objektbaum dar, die Objekte die Kinder enthalten lassen sich aufklappen, Analog zum Dateisystem Browser und mit einem doppelklick auf ein Objekt wird der zugehörige Editor geöffnet und das Objekt kann bearbeitet werden.
 Die Änderungen an den Objekten kann mit dem "speicher" button oder dem "speicher projekt" Menü Eintrag übernommen werden. 
 ![model-explorer](wiki-images/images/model-explorer.png)
