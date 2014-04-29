@@ -33,7 +33,7 @@ The syntax of the MTL language is quite simple , for an quite easy example take 
 For reusing some code, we have provide a lot of helping modules
 
 * [ShadowrunTools] (https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.acceleo/src/de/urszeidler/shr5/acceleo/common/ShadowrunTools.mtl) 
-* [ShadowrunManagmentTools] https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.acceleo/src/de/urszeidler/shr5/acceleo/common/ShadowrunManagmentTools.mtl 
+* [ShadowrunManagmentTools] (https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.acceleo/src/de/urszeidler/shr5/acceleo/common/ShadowrunManagmentTools.mtl) 
 * [ShadowrunSheetTools] (https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.acceleo/src/de/urszeidler/shr5/acceleo/common/ShadowrunSheetTools.mtl)
 * [shr5EEnumhelper] (https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.acceleo/src/de/urszeidler/shr5/acceleo/common/shr5EEnumhelper.mtl)
 * [shr5ManagementEEnumhelper] (https://github.com/UrsZeidler/shr5rcp/blob/master/de.urszeidler.shr5.acceleo/src/de/urszeidler/shr5/acceleo/common/shr5ManagementEEnumhelper.mtl)
