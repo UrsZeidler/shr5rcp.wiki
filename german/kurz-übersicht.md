@@ -28,21 +28,37 @@ Der Editor eines neu erstellten Objektes öffnet sich automatisch.
 Über das Kontext Menü lassen sich die Objekte auch entfernen.
 ![remove-child](wiki-images/images/delete-child.png)
 
-### Charakter Erstellung
+### Charakter erstellen
 
-Ließen sich Charaktere mit hilfe der Edioren zwar erstellen, so wäe es doch eine mühslige Angelegenheit die ganzen Bedingungen und vergebene Punkte im Auge zu behalten um einen reglekonformen Charakter zu erstellen.
+Ließen sich Charaktere mit Hilfe der Edioren zwar erstellen, so wäre es doch eine mühselige Angelegenheit die ganzen Bedingungen und vergebene Punkte im Auge zu behalten um einen regle konformen Charakter zu erstellen.
 Dafür existieren spezielle Objekte, sogenannte Generatoren. Ein Generator Objekt sammelt alle nötigen Informationen und Bedingungen für das erzeugen eines Charakters, es ist vergleichbar mir einem Dialog an dessen Ende der Charakter erstellt und bearbeitet werden kann.
 
-Im Augenblick bietet die Anwendung folgende Generator Typen an :
-
-* [grw generator](Using the application#shr5-core-rule) Dieser Generator stellt das im Grundregelwerk definierte Prioriäten System dar.
-* [shr5 karma generator](Using the application#the-shr5-karma-based-generator) Ein Karma basiertes Erstellungssystem. 
-* [freestyle](Using the application#freestyle) Einen einfachen Generator zur Erstellung von Chrakteren ohne Reglen, wie Schergen oder Connections etc..
-
-Ein Generator ist mit einem Generator System verbunden das die Regeln, Faktoren und Bedingengen beschreibt die der Generator anzuwenden hat. 
+Ein Generator ist mit einem Generator System verbunden das die Regeln, Faktoren und Bedingungen beschreibt die der Generator anzuwenden hat. Die Generator Systeme lassen sich genauso bearbeiten verändern und erweitern wie alle Objekte. Im Augenblick existieren zwei verschiedene Typen von Generator Systemen :
 
 * [FreeStyle](shr5management-model#freestyle)
 * [Shr5System](shr5management-model#shr5system)
+
+Und diese Generator Typen :
+
+* [shr5 generator](Using the application#shr5-core-rule) Dieser Generator stellt das im Grundregelwerk definierte Prioritäten System dar.
+* [shr5 karma generator](Using the application#the-shr5-karma-based-generator) Ein Karma basiertes Erstellungssystem. 
+* [freestyle](Using the application#freestyle) Einen einfachen Generator zur Erstellung von Charakteren ohne Regeln, wie Schergen oder Connections etc..
+
+Ein Generator befindet sich in einem der folgenden Zustände :
+
+* **neu** Der Zustand wenn der Generator erzeugt wurde.
+* **bereit zur Erstellung** Wenn alle notwendigen Eigenschaften des Generators bestimmt sind, kann der Basis Charakter anhand der Auswahl erzeugt werden.
+* **persona erstellt** Nach dem erzeugen kann der Charakter bearbeitet werden dabei müssen die Bedingungen des Generators erfüllt werden.
+* **festgeschrieben** Wenn alle Bedingungen des Generators erfüllt wurden, in dem z.B. alle Punkte verbraucht wurden, lässt sich der Charakter festschreiben. Dabei wird das Generator Objekt in den Charakter verschoben.
+
+Alle Generatoren bieten verschiedenen in ihren Editoren unterschiedliche Seiten an, je nach dem in welchem Zustand sie sich befinden.
+
+* [the page generator](Using the application#the-page-generator)
+* [the page persona](Using the application#the-page-persona)
+* [the page character](Using the application#the-page-character)
+* [advancements](Using the application#advancements)
+* [character sheet](Using the application#character-sheet)
+* [generator sheet](Using the application#generator-sheet)
 
 
   
