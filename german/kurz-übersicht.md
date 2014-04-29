@@ -1,6 +1,9 @@
 
 * [resourcen basiert](kurz-übersicht#resourcen-basiert)
-	* [Objekte bearbeiten](kurz-übersicht#Objekte-bearbeiten)
+	* [Objekte bearbeiten](kurz-übersicht#objekte-bearbeiten)
+	* [Charakter erstellen](kurz-übersicht#charakter-erstellenn)
+		* [bearbeiten der Charaktere](kurz-übersicht#bearbeiten-der-charaktere)
+* [import export](kurz-übersicht#import-export)
 
 
 Eine einfache und schnelle Übersicht über die Arbeitsweise und die Konzepte der Applikation.
