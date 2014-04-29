@@ -73,7 +73,7 @@ Ein Charaker wird durch zwei Objekte beschrieben den  **Managed Charakter** der 
  
 und ein **Persona** Objekt das die inneren Eigenschaften, wie Fertigkeiten Einbauten usw. beschreibt.
  
-enstsprechend existieren 6 verschiedene Persona Typen :
+entsprechend existieren 6 verschiedene Persona Typen :
 
 * [MudanPersona](shr5-model#mudanpersona)
 * [KiAdept](shr5-model#kiadept)
@@ -86,3 +86,14 @@ mit den durch das Regelwerk beschriebenen Eigenschaften.
 ![persona](wiki-images/images/CharacterTree-2.png)
 
 Alle Objekte können per doppelklick bearbeitet werden.
+
+
+## import export
+
+Alle Objekte lassen sich per Kontext Menü exportieren und als eigenständige Datei auf die Festplatte schreiben.
+![export](wiki-images/images/export-shr5-generator-1.png)
+
+Sie lassen sich als Kind eines ausgewählten Objektes importieren.
+![import-child](wiki-images/images/import-child.png)
+
+Nicht alle Objekte akzeptieren alle Objekte als Kinder. 
