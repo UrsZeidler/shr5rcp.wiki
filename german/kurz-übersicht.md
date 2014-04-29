@@ -61,6 +61,8 @@ Alle Generatoren bieten verschiedenen in ihren Editoren unterschiedliche Seiten 
 * [generator sheet](Using the application#generator-sheet)
 
 
+Charaktere werden in der gewählten Gruppe erzeugt.
+![character](wiki-images/images/CharacterTree-1.png)
   
 
  
