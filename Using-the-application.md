@@ -86,7 +86,7 @@ In the printer preferences you can change some printer relevant settings, like t
 
 As it would be possible to create a character "by hand" with the editors, it would be hard to keep track with all theses constrains described in the core rule book. So to create a character you use a generator object which keeps track of all the constrains and the choices you made to define it.
 
-A **generator** is a builder to create one character, and is connected to a generator system, which describes the rules and options the user can choose. The **generator system** is a set of objects describing the rules and constrains for building a character. It defines the start end exchange values and the limit contrains when buildig a system conform character. 
+A **generator** is a builder to create one character, and is connected to a generator system, which describes the rules and options the user can choose. The **generator system** is a set of objects describing the rules and constrains for building a character. It defines the start end exchange values and the limit constrains when building a system conform character. 
 
 A generator has set of simple states, describing the generation phase it is in. 
 
