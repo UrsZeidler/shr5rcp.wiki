@@ -87,7 +87,7 @@ generatorSrc|[CharacterGenerator](shr5management-model#charactergenerator)|true|
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## CharacterGeneratorSystem
 
@@ -111,7 +111,7 @@ characterAdvancements|[CharacterAdvancementSystem](shr5management-model#characte
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## PrioritySystem
 
@@ -141,7 +141,7 @@ priorities|[PriorityCategorie](shr5management-model#prioritycategorie)|true|0-*|
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## NonPlayerCharacter
 
@@ -158,7 +158,7 @@ Is used to define npcs.
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## Changes
 
@@ -192,7 +192,7 @@ name | doc
 ----|---|---|---|---|---
 applyChanges|
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## KarmaGaint
 
@@ -215,7 +215,7 @@ karma|EInt|1-1|true|
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## FreeStyle
 
@@ -234,7 +234,7 @@ The freestyle system has not values, as the generator has no constrains.
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## PriorityCategorie
 
@@ -256,7 +256,7 @@ cost|EInt|0-1|true|
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## Shr5System
 
@@ -293,7 +293,7 @@ karmaToConnectionFactor|EInt|0-1|true|The factor of Karma for a connection point
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## MetaType
 
@@ -326,7 +326,7 @@ name | doc
 ----|---|---|---|---|---
 calcSpecialPointsSpend|
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## Attributes
 
@@ -354,7 +354,7 @@ name | doc
 ----|---|---|---|---|---
 calcAttributesSpend|
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## Skill
 
@@ -386,7 +386,7 @@ calcGroupSpend|
 calcKnowledgeSkillSpend|
 calcKnowledgeSkillPoints|
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## Resourcen
 
@@ -414,7 +414,7 @@ name | doc
 ----|---|---|---|---|---
 calcResourceSpend|
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## SpecialType
 
@@ -450,7 +450,7 @@ name | doc
 ----|---|---|---|---|---
 calcSkillsSpend|
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## Technomancer
 
@@ -481,7 +481,7 @@ name | doc
 ----|---|---|---|---|---
 calcComplexFormsSpend|
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## Spellcaster
 
@@ -511,7 +511,7 @@ name | doc
 ----|---|---|---|---|---
 calcSpellPointsSpend|
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## Adept
 
@@ -541,7 +541,7 @@ name | doc
 ----|---|---|---|---|---
 calcPowerPointsSpend|
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## CharacterGenerator
 
@@ -571,7 +571,7 @@ selectedGroup|[CharacterGroup](shr5management-model#charactergroup)|false|1-1|tr
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## FreeStyleGenerator
 
@@ -596,7 +596,7 @@ selectedType|[EClass](ecore-model#eclass)|false|0-1|true|
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## Shr5Generator
 
@@ -660,7 +660,7 @@ hasSpendAllKarmaPoints|
 hasSpendAllSpellPoints|
 hasSpendAllPowerPoints|
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## AttributeChange
 
@@ -684,7 +684,7 @@ attibute|[EAttribute](ecore-model#eattribute)|false|0-1|true|
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## PlayerCharacter
 
@@ -701,7 +701,7 @@ false|false
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## Mudan
 
@@ -720,7 +720,7 @@ The generator system option for a simple mudan character.
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## CharacterGroup
 
@@ -742,7 +742,7 @@ members|[ManagedCharacter](shr5management-model#managedcharacter)|true|0-*|true|
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## Connection
 
@@ -769,7 +769,7 @@ character|[ManagedCharacter](shr5management-model#managedcharacter)|false|1-1|tr
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## PersonaChange
 
@@ -793,7 +793,7 @@ changeable|[Erlernbar](shr5-model#erlernbar)|false|1-1|true|
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## PersonaValueChange
 
@@ -817,7 +817,7 @@ to|EInt|1-1|true|
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## GeneratorStateToEStringMapEntry
 
@@ -839,7 +839,7 @@ value|EString|1-1|true|
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## Advancement
 
@@ -860,7 +860,7 @@ karmaFactor|EInt|1-1|true|
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## IncreaseCharacterPart
 
@@ -882,7 +882,7 @@ type|[EClass](ecore-model#eclass)|false|1-1|true|
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## LifestyleToStartMoney
 
@@ -909,7 +909,7 @@ lifeStyles|[Lifestyle](shr5-model#lifestyle)|false|0-*|true|
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## ShrMgmtList
 
@@ -931,7 +931,7 @@ entries|[EObject](ecore-model#eobject)|true|0-*|true|
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## GruntGroup
 
@@ -960,7 +960,7 @@ leader|[GruntMembers](shr5management-model#gruntmembers)|true|1-1|true|
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## GruntMembers
 
@@ -986,7 +986,7 @@ nsc|[NonPlayerCharacter](shr5management-model#nonplayercharacter)|false|1-1|true
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## PlayerManagement
 
@@ -1010,7 +1010,7 @@ entries|[PlayerManagement](shr5management-model#playermanagement)|true|0-*|true|
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## GamemasterManagement
 
@@ -1034,7 +1034,7 @@ grunts|[GruntGroup](shr5management-model#gruntgroup)|true|0-*|true|
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## CharacterAdvancementSystem
 
@@ -1056,7 +1056,7 @@ characterAdvancements|[Advancement](shr5management-model#advancement)|true|0-*|t
 
 
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## Shr5RuleGenerator
 
@@ -1087,7 +1087,7 @@ hasNoSkillsOverMax|No skills over the shr5System.skillMax.
 hasNotMoreSpecalism|Not more that shr5System.numberSpecalism for one skill.
 hasNoAttributesOverSpeciesAtt|No attribute over the defined species max value. There could be an exception defined by a modificator with the species max attributes.
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 ## Shr5KarmaGenerator
 
@@ -1127,6 +1127,6 @@ name | doc
 ----|---|---|---|---|---
 hasSpendAllKarmaPoints|Checks if all karma points are spended.
 
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5Management)
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
 
