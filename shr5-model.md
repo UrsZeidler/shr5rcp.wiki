@@ -68,7 +68,7 @@ All the things that can modify the character.
 
 The complete list of all EClasses in this package.
 
-|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[SourceBook](shr5-model#sourcebook)|[AbstraktPersona](shr5-model#abstraktpersona)|[Gegenstand](shr5-model#gegenstand)|[GeldWert](shr5-model#geldwert)|[Reichweite](shr5-model#reichweite)|[AttributModifikatorWert](shr5-model#attributmodifikatorwert)|[Modifizierbar](shr5-model#modifizierbar)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[AbstaktFernKampfwaffe](shr5-model#abstaktfernkampfwaffe)|[AbstaktWaffe](shr5-model#abstaktwaffe)|[Nahkampfwaffe](shr5-model#nahkampfwaffe)|[Feuerwaffe](shr5-model#feuerwaffe)|[Wurfwaffe](shr5-model#wurfwaffe)|[ShrList](shr5-model#shrlist)|[Projektilwaffe](shr5-model#projektilwaffe)|[FertigkeitsGruppe](shr5-model#fertigkeitsgruppe)|[Fertigkeit](shr5-model#fertigkeit)|[PersonaFertigkeit](shr5-model#personafertigkeit)|[PersonaFertigkeitsGruppe](shr5-model#personafertigkeitsgruppe)|[Cyberware](shr5-model#cyberware)|[BioWare](shr5-model#bioware)|[Koerpermods](shr5-model#koerpermods)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)|[GeistigeAttribute](shr5-model#geistigeattribute)|[MudanPersona](shr5-model#mudanpersona)|[KoerperPersona](shr5-model#koerperpersona)|[MagischeMods](shr5-model#magischemods)|[KiKraft](shr5-model#kikraft)|[MagischePersona](shr5-model#magischepersona)|[BaseMagischePersona](shr5-model#basemagischepersona)|[FernkampfwaffenModifikatoren](shr5-model#fernkampfwaffenmodifikatoren)|[Sichtverhaeltnisse](shr5-model#sichtverhaeltnisse)|[Spezies](shr5-model#spezies)|[GegenstandStufen](shr5-model#gegenstandstufen)|[KiAdept](shr5-model#kiadept)|[Kleidung](shr5-model#kleidung)|[FernkampfwaffeModifikator](shr5-model#fernkampfwaffemodifikator)|[Anwendbar](shr5-model#anwendbar)|[PersonaEigenschaft](shr5-model#personaeigenschaft)|[ProbenModifikatoren](shr5-model#probenmodifikatoren)|[Magier](shr5-model#magier)|[Zauberer](shr5-model#zauberer)|[MysticAdept](shr5-model#mysticadept)|[PersonaZauber](shr5-model#personazauber)|[Zauber](shr5-model#zauber)|[ChrakterLimits](shr5-model#chrakterlimits)|[Panzerung](shr5-model#panzerung)|[AspektMagier](shr5-model#aspektmagier)|[AstraleProjektion](shr5-model#astraleprojektion)|[Schutzgeist](shr5-model#schutzgeist)|[Initation](shr5-model#initation)|[MetaMagie](shr5-model#metamagie)|[CritterKraft](shr5-model#critterkraft)|[Fahrzeug](shr5-model#fahrzeug)|[Bodenfahrzeug](shr5-model#bodenfahrzeug)|[PassagierFahrzeug](shr5-model#passagierfahrzeug)|[Drohne](shr5-model#drohne)|[FahrzeugModifikation](shr5-model#fahrzeugmodifikation)|[Technomancer](shr5-model#technomancer)|[ResonanzPersona](shr5-model#resonanzpersona)|[KomplexeForm](shr5-model#komplexeform)|[PersonaKomplexForm](shr5-model#personakomplexform)|[Sprite](shr5-model#sprite)|[Echo](shr5-model#echo)|[Vertrag](shr5-model#vertrag)|[Lifestyle](shr5-model#lifestyle)|[Wissensfertigkeit](shr5-model#wissensfertigkeit)|[Sprachfertigkeit](shr5-model#sprachfertigkeit)|[PersonaZustand](shr5-model#personazustand)|[Critter](shr5-model#critter)|[IntervallVertrag](shr5-model#intervallvertrag)|[Sin](shr5-model#sin)|[Lizenz](shr5-model#lizenz)|[Fakeable](shr5-model#fakeable)|[Steigerbar](shr5-model#steigerbar)|[Erlernbar](shr5-model#erlernbar)|[Credstick](shr5-model#credstick)|[Menge](shr5-model#menge)|[Munition](shr5-model#munition)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[SourceBook](shr5-model#sourcebook)|[AbstraktPersona](shr5-model#abstraktpersona)|[Gegenstand](shr5-model#gegenstand)|[GeldWert](shr5-model#geldwert)|[Reichweite](shr5-model#reichweite)|[AttributModifikatorWert](shr5-model#attributmodifikatorwert)|[Modifizierbar](shr5-model#modifizierbar)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[AbstaktFernKampfwaffe](shr5-model#abstaktfernkampfwaffe)|[AbstaktWaffe](shr5-model#abstaktwaffe)|[Nahkampfwaffe](shr5-model#nahkampfwaffe)|[Feuerwaffe](shr5-model#feuerwaffe)|[Wurfwaffe](shr5-model#wurfwaffe)|[ShrList](shr5-model#shrlist)|[Projektilwaffe](shr5-model#projektilwaffe)|[FertigkeitsGruppe](shr5-model#fertigkeitsgruppe)|[Fertigkeit](shr5-model#fertigkeit)|[PersonaFertigkeit](shr5-model#personafertigkeit)|[PersonaFertigkeitsGruppe](shr5-model#personafertigkeitsgruppe)|[Cyberware](shr5-model#cyberware)|[BioWare](shr5-model#bioware)|[Koerpermods](shr5-model#koerpermods)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)|[GeistigeAttribute](shr5-model#geistigeattribute)|[MudanPersona](shr5-model#mudanpersona)|[KoerperPersona](shr5-model#koerperpersona)|[MagischeMods](shr5-model#magischemods)|[KiKraft](shr5-model#kikraft)|[MagischePersona](shr5-model#magischepersona)|[BaseMagischePersona](shr5-model#basemagischepersona)|[FernkampfwaffenModifikatoren](shr5-model#fernkampfwaffenmodifikatoren)|[Sichtverhaeltnisse](shr5-model#sichtverhaeltnisse)|[Spezies](shr5-model#spezies)|[GegenstandStufen](shr5-model#gegenstandstufen)|[KiAdept](shr5-model#kiadept)|[Kleidung](shr5-model#kleidung)|[FernkampfwaffeModifikator](shr5-model#fernkampfwaffemodifikator)|[Anwendbar](shr5-model#anwendbar)|[PersonaEigenschaft](shr5-model#personaeigenschaft)|[ProbenModifikatoren](shr5-model#probenmodifikatoren)|[Magier](shr5-model#magier)|[Zauberer](shr5-model#zauberer)|[MysticAdept](shr5-model#mysticadept)|[PersonaZauber](shr5-model#personazauber)|[Zauber](shr5-model#zauber)|[ChrakterLimits](shr5-model#chrakterlimits)|[Panzerung](shr5-model#panzerung)|[AspektMagier](shr5-model#aspektmagier)|[AstraleProjektion](shr5-model#astraleprojektion)|[Schutzgeist](shr5-model#schutzgeist)|[Initation](shr5-model#initation)|[MetaMagie](shr5-model#metamagie)|[CritterKraft](shr5-model#critterkraft)|[Fahrzeug](shr5-model#fahrzeug)|[Bodenfahrzeug](shr5-model#bodenfahrzeug)|[PassagierFahrzeug](shr5-model#passagierfahrzeug)|[Drohne](shr5-model#drohne)|[FahrzeugModifikation](shr5-model#fahrzeugmodifikation)|[Technomancer](shr5-model#technomancer)|[ResonanzPersona](shr5-model#resonanzpersona)|[KomplexeForm](shr5-model#komplexeform)|[PersonaKomplexForm](shr5-model#personakomplexform)|[Sprite](shr5-model#sprite)|[Echo](shr5-model#echo)|[Vertrag](shr5-model#vertrag)|[Lifestyle](shr5-model#lifestyle)|[Wissensfertigkeit](shr5-model#wissensfertigkeit)|[Sprachfertigkeit](shr5-model#sprachfertigkeit)|[PersonaZustand](shr5-model#personazustand)|[Critter](shr5-model#critter)|[IntervallVertrag](shr5-model#intervallvertrag)|[Sin](shr5-model#sin)|[Lizenz](shr5-model#lizenz)|[Fakeable](shr5-model#fakeable)|[Steigerbar](shr5-model#steigerbar)|[Erlernbar](shr5-model#erlernbar)|[Credstick](shr5-model#credstick)|[Menge](shr5-model#menge)|[Munition](shr5-model#munition)|[ModifikatorAttribute](shr5-model#modifikatorattribute)| 
 
 
 
@@ -156,6 +156,8 @@ true|false
 **direct super types :**
 |[Beschreibbar](shr5-model#beschreibbar)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|
 
+**all super types :**
+|[ModifikatorAttribute](shr5-model#modifikatorattribute)| 
 
 **attributes**
 
@@ -314,6 +316,8 @@ true|true
 
 
 
+**direct super types :**
+|[ModifikatorAttribute](shr5-model#modifikatorattribute)|
 
 
 **attributes**
@@ -338,6 +342,8 @@ true|true
 
 
 
+**direct super types :**
+|[ModifikatorAttribute](shr5-model#modifikatorattribute)|
 
 
 **attributes**
@@ -744,6 +750,8 @@ true|true
 
 
 
+**direct super types :**
+|[ModifikatorAttribute](shr5-model#modifikatorattribute)|
 
 
 **attributes**
@@ -772,7 +780,7 @@ false|false
 |[KoerperPersona](shr5-model#koerperpersona)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)| 
 
 
 
@@ -791,7 +799,7 @@ true|false
 |[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)| 
 
 **attributes**
 
@@ -867,7 +875,7 @@ true|false
 |[KoerperPersona](shr5-model#koerperpersona)|[BaseMagischePersona](shr5-model#basemagischepersona)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)| 
 
 **references**
 
@@ -912,8 +920,10 @@ abstract | interface
 ----|----
 true|true
 
+Modificators for ranged weapons.
 
-
+**direct super types :**
+|[ModifikatorAttribute](shr5-model#modifikatorattribute)|
 
 
 **attributes**
@@ -939,6 +949,8 @@ true|true
 
 
 
+**direct super types :**
+|[ModifikatorAttribute](shr5-model#modifikatorattribute)|
 
 
 **attributes**
@@ -1016,6 +1028,8 @@ true|true
 
 
 
+**direct super types :**
+|[ModifikatorAttribute](shr5-model#modifikatorattribute)|
 
 
 **attributes**
@@ -1046,7 +1060,7 @@ false|false
 |[MagischePersona](shr5-model#magischepersona)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[KoerperPersona](shr5-model#koerperpersona)|[BaseMagischePersona](shr5-model#basemagischepersona)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[KoerperPersona](shr5-model#koerperpersona)|[BaseMagischePersona](shr5-model#basemagischepersona)| 
 
 **references**
 
@@ -1159,8 +1173,10 @@ abstract | interface
 ----|----
 true|true
 
+Modificators changing a test.
 
-
+**direct super types :**
+|[ModifikatorAttribute](shr5-model#modifikatorattribute)|
 
 
 **attributes**
@@ -1187,7 +1203,7 @@ false|false
 |[MagischePersona](shr5-model#magischepersona)|[Zauberer](shr5-model#zauberer)|[AstraleProjektion](shr5-model#astraleprojektion)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[KoerperPersona](shr5-model#koerperpersona)|[BaseMagischePersona](shr5-model#basemagischepersona)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[KoerperPersona](shr5-model#koerperpersona)|[BaseMagischePersona](shr5-model#basemagischepersona)| 
 
 
 
@@ -1233,7 +1249,7 @@ false|false
 |[KiAdept](shr5-model#kiadept)|[Zauberer](shr5-model#zauberer)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[KoerperPersona](shr5-model#koerperpersona)|[BaseMagischePersona](shr5-model#basemagischepersona)|[MagischePersona](shr5-model#magischepersona)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[KoerperPersona](shr5-model#koerperpersona)|[BaseMagischePersona](shr5-model#basemagischepersona)|[MagischePersona](shr5-model#magischepersona)| 
 
 
 
@@ -1353,7 +1369,7 @@ false|false
 |[MagischePersona](shr5-model#magischepersona)|[Zauberer](shr5-model#zauberer)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[KoerperPersona](shr5-model#koerperpersona)|[BaseMagischePersona](shr5-model#basemagischepersona)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[KoerperPersona](shr5-model#koerperpersona)|[BaseMagischePersona](shr5-model#basemagischepersona)| 
 
 **references**
 
@@ -1626,7 +1642,7 @@ false|false
 |[KoerperPersona](shr5-model#koerperpersona)|[ResonanzPersona](shr5-model#resonanzpersona)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)| 
 
 **references**
 
@@ -2100,6 +2116,21 @@ armorMod|EInt|0-1|true|
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
 type|[Reichweite](shr5-model#reichweite)|false|1-1|true|
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## ModifikatorAttribute
+
+abstract | interface 
+----|----
+true|true
+
+Modificator attributes are used to define additional aspects.
+
+
+
 
 
 
