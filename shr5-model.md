@@ -68,7 +68,7 @@ All the things that can modify the character.
 
 The complete list of all EClasses in this package.
 
-|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[SourceBook](shr5-model#sourcebook)|[AbstraktPersona](shr5-model#abstraktpersona)|[Gegenstand](shr5-model#gegenstand)|[GeldWert](shr5-model#geldwert)|[Reichweite](shr5-model#reichweite)|[AttributModifikatorWert](shr5-model#attributmodifikatorwert)|[Modifizierbar](shr5-model#modifizierbar)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[AbstaktFernKampfwaffe](shr5-model#abstaktfernkampfwaffe)|[AbstaktWaffe](shr5-model#abstaktwaffe)|[Nahkampfwaffe](shr5-model#nahkampfwaffe)|[Feuerwaffe](shr5-model#feuerwaffe)|[Wurfwaffe](shr5-model#wurfwaffe)|[ShrList](shr5-model#shrlist)|[Projektilwaffe](shr5-model#projektilwaffe)|[FertigkeitsGruppe](shr5-model#fertigkeitsgruppe)|[Fertigkeit](shr5-model#fertigkeit)|[PersonaFertigkeit](shr5-model#personafertigkeit)|[PersonaFertigkeitsGruppe](shr5-model#personafertigkeitsgruppe)|[Cyberware](shr5-model#cyberware)|[BioWare](shr5-model#bioware)|[Koerpermods](shr5-model#koerpermods)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)|[GeistigeAttribute](shr5-model#geistigeattribute)|[MudanPersona](shr5-model#mudanpersona)|[KoerperPersona](shr5-model#koerperpersona)|[MagischeMods](shr5-model#magischemods)|[KiKraft](shr5-model#kikraft)|[MagischePersona](shr5-model#magischepersona)|[BaseMagischePersona](shr5-model#basemagischepersona)|[FernkampfwaffenModifikatoren](shr5-model#fernkampfwaffenmodifikatoren)|[Sichtverhaeltnisse](shr5-model#sichtverhaeltnisse)|[Spezies](shr5-model#spezies)|[GegenstandStufen](shr5-model#gegenstandstufen)|[KiAdept](shr5-model#kiadept)|[Kleidung](shr5-model#kleidung)|[FernkampfwaffeModifikator](shr5-model#fernkampfwaffemodifikator)|[Anwendbar](shr5-model#anwendbar)|[PersonaEigenschaft](shr5-model#personaeigenschaft)|[ProbenModifikatoren](shr5-model#probenmodifikatoren)|[Magier](shr5-model#magier)|[Zauberer](shr5-model#zauberer)|[MysticAdept](shr5-model#mysticadept)|[PersonaZauber](shr5-model#personazauber)|[Zauber](shr5-model#zauber)|[ChrakterLimits](shr5-model#chrakterlimits)|[Panzerung](shr5-model#panzerung)|[AspektMagier](shr5-model#aspektmagier)|[AstraleProjektion](shr5-model#astraleprojektion)|[Schutzgeist](shr5-model#schutzgeist)|[Initation](shr5-model#initation)|[MetaMagie](shr5-model#metamagie)|[CritterKraft](shr5-model#critterkraft)|[Fahrzeug](shr5-model#fahrzeug)|[Bodenfahrzeug](shr5-model#bodenfahrzeug)|[PassagierFahrzeug](shr5-model#passagierfahrzeug)|[Drohne](shr5-model#drohne)|[FahrzeugModifikation](shr5-model#fahrzeugmodifikation)|[Technomancer](shr5-model#technomancer)|[ResonanzPersona](shr5-model#resonanzpersona)|[KomplexeForm](shr5-model#komplexeform)|[PersonaKomplexForm](shr5-model#personakomplexform)|[Sprite](shr5-model#sprite)|[Echo](shr5-model#echo)|[Vertrag](shr5-model#vertrag)|[Lifestyle](shr5-model#lifestyle)|[Wissensfertigkeit](shr5-model#wissensfertigkeit)|[Sprachfertigkeit](shr5-model#sprachfertigkeit)|[PersonaZustand](shr5-model#personazustand)|[Critter](shr5-model#critter)|[IntervallVertrag](shr5-model#intervallvertrag)|[Sin](shr5-model#sin)|[Lizenz](shr5-model#lizenz)|[Fakeable](shr5-model#fakeable)|[Steigerbar](shr5-model#steigerbar)|[Erlernbar](shr5-model#erlernbar)|[Credstick](shr5-model#credstick)|[Menge](shr5-model#menge)|[Munition](shr5-model#munition)|[ModifikatorAttribute](shr5-model#modifikatorattribute)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[SourceBook](shr5-model#sourcebook)|[AbstraktPersona](shr5-model#abstraktpersona)|[Gegenstand](shr5-model#gegenstand)|[GeldWert](shr5-model#geldwert)|[Reichweite](shr5-model#reichweite)|[AttributModifikatorWert](shr5-model#attributmodifikatorwert)|[Modifizierbar](shr5-model#modifizierbar)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[AbstaktFernKampfwaffe](shr5-model#abstaktfernkampfwaffe)|[AbstaktWaffe](shr5-model#abstaktwaffe)|[Nahkampfwaffe](shr5-model#nahkampfwaffe)|[Feuerwaffe](shr5-model#feuerwaffe)|[Wurfwaffe](shr5-model#wurfwaffe)|[ShrList](shr5-model#shrlist)|[Projektilwaffe](shr5-model#projektilwaffe)|[FertigkeitsGruppe](shr5-model#fertigkeitsgruppe)|[Fertigkeit](shr5-model#fertigkeit)|[PersonaFertigkeit](shr5-model#personafertigkeit)|[PersonaFertigkeitsGruppe](shr5-model#personafertigkeitsgruppe)|[Cyberware](shr5-model#cyberware)|[BioWare](shr5-model#bioware)|[Koerpermods](shr5-model#koerpermods)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)|[GeistigeAttribute](shr5-model#geistigeattribute)|[MudanPersona](shr5-model#mudanpersona)|[KoerperPersona](shr5-model#koerperpersona)|[MagischeMods](shr5-model#magischemods)|[KiKraft](shr5-model#kikraft)|[MagischePersona](shr5-model#magischepersona)|[BaseMagischePersona](shr5-model#basemagischepersona)|[FernkampfwaffenModifikatoren](shr5-model#fernkampfwaffenmodifikatoren)|[Sichtverhaeltnisse](shr5-model#sichtverhaeltnisse)|[Spezies](shr5-model#spezies)|[GegenstandStufen](shr5-model#gegenstandstufen)|[KiAdept](shr5-model#kiadept)|[Kleidung](shr5-model#kleidung)|[FernkampfwaffeModifikator](shr5-model#fernkampfwaffemodifikator)|[Anwendbar](shr5-model#anwendbar)|[PersonaEigenschaft](shr5-model#personaeigenschaft)|[ProbenModifikatoren](shr5-model#probenmodifikatoren)|[Magier](shr5-model#magier)|[Zauberer](shr5-model#zauberer)|[MysticAdept](shr5-model#mysticadept)|[PersonaZauber](shr5-model#personazauber)|[Zauber](shr5-model#zauber)|[ChrakterLimits](shr5-model#chrakterlimits)|[Panzerung](shr5-model#panzerung)|[AspektMagier](shr5-model#aspektmagier)|[AstraleProjektion](shr5-model#astraleprojektion)|[Schutzgeist](shr5-model#schutzgeist)|[Initation](shr5-model#initation)|[MetaMagie](shr5-model#metamagie)|[CritterKraft](shr5-model#critterkraft)|[Fahrzeug](shr5-model#fahrzeug)|[Bodenfahrzeug](shr5-model#bodenfahrzeug)|[PassagierFahrzeug](shr5-model#passagierfahrzeug)|[Drohne](shr5-model#drohne)|[FahrzeugModifikation](shr5-model#fahrzeugmodifikation)|[Technomancer](shr5-model#technomancer)|[ResonanzPersona](shr5-model#resonanzpersona)|[KomplexeForm](shr5-model#komplexeform)|[PersonaKomplexForm](shr5-model#personakomplexform)|[Sprite](shr5-model#sprite)|[Echo](shr5-model#echo)|[Vertrag](shr5-model#vertrag)|[Lifestyle](shr5-model#lifestyle)|[Wissensfertigkeit](shr5-model#wissensfertigkeit)|[Sprachfertigkeit](shr5-model#sprachfertigkeit)|[PersonaZustand](shr5-model#personazustand)|[Critter](shr5-model#critter)|[IntervallVertrag](shr5-model#intervallvertrag)|[Sin](shr5-model#sin)|[Lizenz](shr5-model#lizenz)|[Fakeable](shr5-model#fakeable)|[Steigerbar](shr5-model#steigerbar)|[Erlernbar](shr5-model#erlernbar)|[Credstick](shr5-model#credstick)|[Menge](shr5-model#menge)|[Munition](shr5-model#munition)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[GebundenerGeist](shr5-model#gebundenergeist)|[StufenPersona](shr5-model#stufenpersona)|[Geist](shr5-model#geist)|[Identifiable](shr5-model#identifiable)|[CredstickTransaction](shr5-model#credsticktransaction)| 
 
 
 
@@ -103,6 +103,8 @@ true|true
 
 
 
+**direct super types :**
+|[Identifiable](shr5-model#identifiable)|
 
 
 **attributes**
@@ -137,8 +139,8 @@ false|false
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-startShrTime|ShrDate|0-1|true|
-endShrTime|ShrDate|0-1|true|
+startShrTime|[ShrDate](shr5-model#shrdate)|0-1|true|
+endShrTime|[ShrDate](shr5-model#shrdate)|0-1|true|
 
 
 
@@ -171,15 +173,15 @@ charismaBasis|EInt|0-1|true|
 willenskraftBasis|EInt|0-1|true|
 intuitionBasis|EInt|0-1|true|
 logikBasis|EInt|0-1|true|
-modManager|ModificationManager|1-1|false|
+modManager|[ModificationManager](shr5-model#modificationmanager)|1-1|false|Keeps track of the modicators.
 
 **references**
 
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
-fertigkeiten|[PersonaFertigkeit](shr5-model#personafertigkeit)|true|0-*|true|
-fertigkeitsGruppen|[PersonaFertigkeitsGruppe](shr5-model#personafertigkeitsgruppe)|true|0-*|true|
-spezies|[Spezies](shr5-model#spezies)|false|1-1|true|
+fertigkeiten|[PersonaFertigkeit](shr5-model#personafertigkeit)|true|0-*|true|Contains the fertigkeiten.
+fertigkeitsGruppen|[PersonaFertigkeitsGruppe](shr5-model#personafertigkeitsgruppe)|true|0-*|true|Contains the skillgroups.
+spezies|[Spezies](shr5-model#spezies)|false|1-1|true|Refers the metatyp or species the persona represent.
 
 
 
@@ -197,7 +199,7 @@ false|false
 |[AbstraktGegenstand](shr5-model#abstraktgegenstand)|
 
 **all super types :**
-|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)| 
+|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)| 
 
 **attributes**
 
@@ -373,6 +375,8 @@ true|false
 **direct super types :**
 |[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)|
 
+**all super types :**
+|[Identifiable](shr5-model#identifiable)| 
 
 
 
@@ -391,7 +395,7 @@ true|false
 |[AbstaktWaffe](shr5-model#abstaktwaffe)|
 
 **all super types :**
-|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)| 
+|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)| 
 
 **references**
 
@@ -415,14 +419,14 @@ true|false
 |[AbstraktGegenstand](shr5-model#abstraktgegenstand)|
 
 **all super types :**
-|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)| 
+|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)| 
 
 **attributes**
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
 schadenscode|EString|0-1|true|
-schadesTyp|SchadensTyp|0-1|true|
+schadesTyp|[SchadensTyp](shr5-model#schadenstyp)|0-1|true|
 praezision|EInt|0-1|true|
 durchschlagsKraft|EInt|0-1|true|
 
@@ -443,7 +447,7 @@ false|false
 |[AbstaktWaffe](shr5-model#abstaktwaffe)|
 
 **all super types :**
-|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)| 
+|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)| 
 
 **attributes**
 
@@ -468,16 +472,16 @@ false|false
 |[AbstaktFernKampfwaffe](shr5-model#abstaktfernkampfwaffe)|
 
 **all super types :**
-|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[AbstaktWaffe](shr5-model#abstaktwaffe)| 
+|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[AbstaktWaffe](shr5-model#abstaktwaffe)| 
 
 **attributes**
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-munitionstyp|MagazinTyp|0-1|true|
-modie|FeuerModus|0-*|true|
+munitionstyp|[MagazinTyp](shr5-model#magazintyp)|0-1|true|
+modie|[FeuerModus](shr5-model#feuermodus)|0-*|true|
 kapazitaet|EInt|0-1|true|
-erweiterung|FeuwerwaffenErweiterung|0-*|true|
+erweiterung|[FeuwerwaffenErweiterung](shr5-model#feuwerwaffenerweiterung)|0-*|true|
 rueckstoss|EInt|0-1|true|
 
 **references**
@@ -503,7 +507,7 @@ false|false
 |[AbstaktFernKampfwaffe](shr5-model#abstaktfernkampfwaffe)|
 
 **all super types :**
-|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[AbstaktWaffe](shr5-model#abstaktwaffe)| 
+|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[AbstaktWaffe](shr5-model#abstaktwaffe)| 
 
 
 
@@ -544,7 +548,7 @@ false|false
 |[AbstaktFernKampfwaffe](shr5-model#abstaktfernkampfwaffe)|
 
 **all super types :**
-|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[AbstaktWaffe](shr5-model#abstaktwaffe)| 
+|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[AbstaktWaffe](shr5-model#abstaktwaffe)| 
 
 
 
@@ -562,6 +566,8 @@ false|false
 **direct super types :**
 |[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|
 
+**all super types :**
+|[Identifiable](shr5-model#identifiable)| 
 
 **references**
 
@@ -584,6 +590,8 @@ false|false
 **direct super types :**
 |[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|
 
+**all super types :**
+|[Identifiable](shr5-model#identifiable)| 
 
 **attributes**
 
@@ -669,7 +677,7 @@ false|false
 |[Koerpermods](shr5-model#koerpermods)|[GeldWert](shr5-model#geldwert)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Quelle](shr5-model#quelle)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)| 
 
 **references**
 
@@ -694,7 +702,7 @@ false|false
 |[Koerpermods](shr5-model#koerpermods)|[GeldWert](shr5-model#geldwert)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Quelle](shr5-model#quelle)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)| 
 
 **references**
 
@@ -718,7 +726,7 @@ true|false
 |[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Quelle](shr5-model#quelle)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)| 
 
 
 
@@ -736,6 +744,8 @@ true|false
 **direct super types :**
 |[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Quelle](shr5-model#quelle)|
 
+**all super types :**
+|[Identifiable](shr5-model#identifiable)| 
 
 
 
@@ -831,7 +841,7 @@ true|false
 |[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Quelle](shr5-model#quelle)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)| 
 
 
 
@@ -850,7 +860,7 @@ false|false
 |[MagischeMods](shr5-model#magischemods)|[Erlernbar](shr5-model#erlernbar)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Quelle](shr5-model#quelle)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)| 
 
 **attributes**
 
@@ -930,7 +940,7 @@ Modificators for ranged weapons.
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-smartgun|SmartgunType|0-1|true|
+smartgun|[SmartgunType](shr5-model#smartguntype)|0-1|true|
 rueckstoss|EInt|0-1|true|
 lasterPointer|EBoolean|0-1|true|
 schalldaempfer|EBoolean|0-1|true|
@@ -957,9 +967,9 @@ true|true
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-restlichtverstaerkung|ModifikatorType|0-1|true|
-infrarot|ModifikatorType|0-1|true|
-ultrasound|ModifikatorType|0-1|true|
+restlichtverstaerkung|[ModifikatorType](shr5-model#modifikatortype)|0-1|true|
+infrarot|[ModifikatorType](shr5-model#modifikatortype)|0-1|true|
+ultrasound|[ModifikatorType](shr5-model#modifikatortype)|0-1|true|
 
 
 
@@ -977,6 +987,8 @@ false|false
 **direct super types :**
 |[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Quelle](shr5-model#quelle)|
 
+**all super types :**
+|[Identifiable](shr5-model#identifiable)| 
 
 **attributes**
 
@@ -1084,7 +1096,7 @@ false|false
 |[AbstraktGegenstand](shr5-model#abstraktgegenstand)|
 
 **all super types :**
-|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)| 
+|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)| 
 
 **attributes**
 
@@ -1109,13 +1121,13 @@ false|false
 |[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Quelle](shr5-model#quelle)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)| 
 
 **attributes**
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-ep|FeuwerwaffenErweiterung|0-1|true|
+ep|[FeuwerwaffenErweiterung](shr5-model#feuwerwaffenerweiterung)|0-1|true|
 
 
 
@@ -1154,7 +1166,7 @@ false|false
 |[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)|[Erlernbar](shr5-model#erlernbar)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Quelle](shr5-model#quelle)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)| 
 
 **attributes**
 
@@ -1225,13 +1237,15 @@ true|true
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
 enzug|EInt|0-1|false|
-tradition|MagischeTradition|0-1|true|
+tradition|[MagischeTradition](shr5-model#magischetradition)|0-1|true|
 
 **references**
 
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
 zauber|[PersonaZauber](shr5-model#personazauber)|true|0-*|true|
+gebundeneGeister|[GebundenerGeist](shr5-model#gebundenergeist)|true|0-*|true|The bound spirits are hold here.
+ungebundenerGeist|[GebundenerGeist](shr5-model#gebundenergeist)|true|0-1|true|
 
 
 
@@ -1295,15 +1309,17 @@ false|false
 **direct super types :**
 |[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|
 
+**all super types :**
+|[Identifiable](shr5-model#identifiable)| 
 
 **attributes**
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-art|ZauberArt|0-1|true|
-reichweite|ZauberReichweite|0-1|true|
+art|[ZauberArt](shr5-model#zauberart)|0-1|true|
+reichweite|[ZauberReichweite](shr5-model#zauberreichweite)|0-1|true|
 schaden|EString|0-1|true|
-dauer|ZauberDauer|0-1|true|
+dauer|[ZauberDauer](shr5-model#zauberdauer)|0-1|true|
 entzug|EString|1-1|true|
 kategorie|EString|1-1|true|
 merkmale|EString|0-1|true|
@@ -1319,7 +1335,7 @@ abstract | interface
 ----|----
 true|true
 
-
+Defines the limits.
 
 
 
@@ -1421,7 +1437,7 @@ false|false
 |[MagischeMods](shr5-model#magischemods)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Quelle](shr5-model#quelle)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)| 
 
 **attributes**
 
@@ -1470,6 +1486,8 @@ false|false
 **direct super types :**
 |[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|
 
+**all super types :**
+|[Identifiable](shr5-model#identifiable)| 
 
 
 
@@ -1488,16 +1506,16 @@ false|false
 |[MagischeMods](shr5-model#magischemods)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Quelle](shr5-model#quelle)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)| 
 
 **attributes**
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-art|ZauberArt|0-1|true|
-handlung|CritterHandlung|0-1|true|
-reichweite|CritterReichweite|0-1|true|
-dauer|CritterDauer|0-1|true|
+art|[ZauberArt](shr5-model#zauberart)|0-1|true|
+handlung|[CritterHandlung](shr5-model#critterhandlung)|0-1|true|
+reichweite|[CritterReichweite](shr5-model#critterreichweite)|0-1|true|
+dauer|[CritterDauer](shr5-model#critterdauer)|0-1|true|
 
 
 
@@ -1515,6 +1533,8 @@ true|false
 **direct super types :**
 |[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Anwendbar](shr5-model#anwendbar)|
 
+**all super types :**
+|[Identifiable](shr5-model#identifiable)| 
 
 **attributes**
 
@@ -1550,7 +1570,7 @@ false|false
 |[PassagierFahrzeug](shr5-model#passagierfahrzeug)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Anwendbar](shr5-model#anwendbar)|[Fahrzeug](shr5-model#fahrzeug)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Anwendbar](shr5-model#anwendbar)|[Fahrzeug](shr5-model#fahrzeug)| 
 
 **attributes**
 
@@ -1576,7 +1596,7 @@ false|false
 |[Fahrzeug](shr5-model#fahrzeug)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Anwendbar](shr5-model#anwendbar)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Anwendbar](shr5-model#anwendbar)| 
 
 **attributes**
 
@@ -1601,7 +1621,7 @@ false|false
 |[Fahrzeug](shr5-model#fahrzeug)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Anwendbar](shr5-model#anwendbar)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Anwendbar](shr5-model#anwendbar)| 
 
 
 
@@ -1619,6 +1639,8 @@ false|false
 **direct super types :**
 |[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|
 
+**all super types :**
+|[Identifiable](shr5-model#identifiable)| 
 
 **references**
 
@@ -1693,13 +1715,15 @@ false|false
 **direct super types :**
 |[Quelle](shr5-model#quelle)|[Beschreibbar](shr5-model#beschreibbar)|
 
+**all super types :**
+|[Identifiable](shr5-model#identifiable)| 
 
 **attributes**
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-ziel|ResonanzZiel|0-1|true|
-dauer|ZauberDauer|0-1|true|
+ziel|[ResonanzZiel](shr5-model#resonanzziel)|0-1|true|
+dauer|[ZauberDauer](shr5-model#zauberdauer)|0-1|true|
 schwund|EString|0-1|true|
 
 
@@ -1746,6 +1770,8 @@ false|false
 **direct super types :**
 |[ResonanzPersona](shr5-model#resonanzpersona)|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|
 
+**all super types :**
+|[Identifiable](shr5-model#identifiable)| 
 
 **attributes**
 
@@ -1775,7 +1801,7 @@ false|false
 |[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Quelle](shr5-model#quelle)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)| 
 
 
 
@@ -1793,6 +1819,8 @@ false|false
 **direct super types :**
 |[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|
 
+**all super types :**
+|[Identifiable](shr5-model#identifiable)| 
 
 
 
@@ -1811,7 +1839,7 @@ false|false
 |[IntervallVertrag](shr5-model#intervallvertrag)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Vertrag](shr5-model#vertrag)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Vertrag](shr5-model#vertrag)| 
 
 
 
@@ -1830,7 +1858,7 @@ false|false
 |[Fertigkeit](shr5-model#fertigkeit)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)| 
 
 
 
@@ -1849,7 +1877,7 @@ false|false
 |[Wissensfertigkeit](shr5-model#wissensfertigkeit)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[Fertigkeit](shr5-model#fertigkeit)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[Fertigkeit](shr5-model#fertigkeit)| 
 
 
 
@@ -1891,13 +1919,13 @@ false|false
 |[Spezies](shr5-model#spezies)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Quelle](shr5-model#quelle)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)| 
 
 **references**
 
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
-kraefte|[CritterKraft](shr5-model#critterkraft)|true|0-*|true|
+powers|[CritterKraft](shr5-model#critterkraft)|true|0-*|true|
 
 
 
@@ -1915,7 +1943,7 @@ true|false
 |[Vertrag](shr5-model#vertrag)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)| 
 
 **attributes**
 
@@ -1940,7 +1968,7 @@ false|false
 |[Fakeable](shr5-model#fakeable)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Vertrag](shr5-model#vertrag)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Vertrag](shr5-model#vertrag)| 
 
 
 
@@ -1959,7 +1987,7 @@ false|false
 |[Fakeable](shr5-model#fakeable)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Vertrag](shr5-model#vertrag)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Vertrag](shr5-model#vertrag)| 
 
 **attributes**
 
@@ -1989,7 +2017,7 @@ true|false
 |[Vertrag](shr5-model#vertrag)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)| 
 
 **attributes**
 
@@ -2047,21 +2075,26 @@ abstract | interface
 ----|----
 false|false
 
-
+A credstick can hold money and has a transactions log.
 
 **direct super types :**
 |[AbstraktGegenstand](shr5-model#abstraktgegenstand)|
 
 **all super types :**
-|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)| 
+|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)| 
 
 **attributes**
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-currenValue|EInt|0-1|true|
-maxValue|EInt|0-1|true|
+maxValue|EInt|1-1|true|
+currentValue|EBigDecimal|0-1|false|
 
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+transactionlog|[CredstickTransaction](shr5-model#credsticktransaction)|true|0-*|true|The sum of the entries is the current wertValue.
 
 
 
@@ -2101,13 +2134,13 @@ false|false
 |[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[Menge](shr5-model#menge)|
 
 **all super types :**
-|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)| 
+|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)| 
 
 **attributes**
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-damageType|SchadensTyp|0-1|true|
+damageType|[SchadensTyp](shr5-model#schadenstyp)|0-1|true|
 damageMod|EInt|0-1|true|
 armorMod|EInt|0-1|true|
 
@@ -2135,5 +2168,355 @@ Modificator attributes are used to define additional aspects.
 
 
 [_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## GebundenerGeist
+
+abstract | interface 
+----|----
+false|false
+
+
+
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+dienste|EInt|0-1|true|
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+geist|[Geist](shr5-model#geist)|true|1-1|true|
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## StufenPersona
+
+abstract | interface 
+----|----
+true|true
+
+The rating defines the attribute values.
+
+**direct super types :**
+|[Quelle](shr5-model#quelle)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[Beschreibbar](shr5-model#beschreibbar)|[ChrakterLimits](shr5-model#chrakterlimits)|[Panzerung](shr5-model#panzerung)|
+
+**all super types :**
+|[Identifiable](shr5-model#identifiable)|[ModifikatorAttribute](shr5-model#modifikatorattribute)| 
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+stufe|EInt|1-1|true|
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+skillGroups|[FertigkeitsGruppe](shr5-model#fertigkeitsgruppe)|false|0-*|true|
+skills|[Fertigkeit](shr5-model#fertigkeit)|false|0-*|true|
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## Geist
+
+abstract | interface 
+----|----
+false|false
+
+This defines a spirit.
+
+**direct super types :**
+|[StufenPersona](shr5-model#stufenpersona)|[AstraleProjektion](shr5-model#astraleprojektion)|
+
+**all super types :**
+|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[Beschreibbar](shr5-model#beschreibbar)|[ChrakterLimits](shr5-model#chrakterlimits)|[Panzerung](shr5-model#panzerung)| 
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+konstitutionBasis|EInt|0-1|true|
+geschicklichkeitBasis|EInt|0-1|true|
+reaktionBasis|EInt|0-1|true|
+staerkeBasis|EInt|0-1|true|
+charismaBasis|EInt|0-1|true|
+willenskraftBasis|EInt|0-1|true|
+intuitionBasis|EInt|0-1|true|
+logikBasis|EInt|0-1|true|
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+powers|[CritterKraft](shr5-model#critterkraft)|true|0-*|true|
+optionalPowers|[CritterKraft](shr5-model#critterkraft)|true|0-*|true|
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## Identifiable
+
+abstract | interface 
+----|----
+true|true
+
+
+
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+parentId|EString|0-1|true|
+
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## CredstickTransaction
+
+abstract | interface 
+----|----
+false|false
+
+This is an entry in the log.
+
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+amount|EBigDecimal|1-1|true|
+date|[ShrDate](shr5-model#shrdate)|1-1|true|
+description|EString|1-1|true|
+
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+# all enums
+
+The complete list of all EEnums in this package.
+
+|[FeuerModus](shr5-model#feuermodus)|[SchadensTyp](shr5-model#schadenstyp)|[MagazinTyp](shr5-model#magazintyp)|[FeuwerwaffenErweiterung](shr5-model#feuwerwaffenerweiterung)|[ModifikatorType](shr5-model#modifikatortype)|[SmartgunType](shr5-model#smartguntype)|[ZauberArt](shr5-model#zauberart)|[ZauberReichweite](shr5-model#zauberreichweite)|[ZauberDauer](shr5-model#zauberdauer)|[MagischeTradition](shr5-model#magischetradition)|[CritterHandlung](shr5-model#critterhandlung)|[CritterReichweite](shr5-model#critterreichweite)|[CritterDauer](shr5-model#critterdauer)|[ResonanzZiel](shr5-model#resonanzziel)| 
+
+
+## FeuerModus
+
+
+
+name | literal | value | doc
+----|----|---|---
+EM|EM|0|
+HM|HM|1|
+SM|SM|2|
+AM|AM|3|
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## SchadensTyp
+
+
+
+name | literal | value | doc
+----|----|---|---
+koerperlich|koerperlich|0|
+geistig|geistig|1|
+speziell|speziell|2|
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## MagazinTyp
+
+
+
+name | literal | value | doc
+----|----|---|---
+Clip|Clip|0|
+Trommel|Trommel|1|
+Gurt|Gurt|2|
+Streifen|Streifen|3|
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## FeuwerwaffenErweiterung
+
+
+
+name | literal | value | doc
+----|----|---|---
+Lauf|Lauf|0|
+Unten|Unten|1|
+Oben|Oben|2|
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## ModifikatorType
+
+
+
+name | literal | value | doc
+----|----|---|---
+Natural|Natural|0|
+Cyber|Cyber|1|
+Bio|Bio|2|
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## SmartgunType
+
+
+
+name | literal | value | doc
+----|----|---|---
+SmartBrille|SmartBrille|0|
+SmartGun|SmartGun|1|
+SmatgunII|SmatgunII|2|
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## ZauberArt
+
+
+
+name | literal | value | doc
+----|----|---|---
+Mana|Mana|0|
+Physisch|Physisch|1|
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## ZauberReichweite
+
+
+
+name | literal | value | doc
+----|----|---|---
+Blickfeld|Blickfeld|0|
+Begrenzt|Begrenzt|1|
+Selbst|Selbst|2|
+Beruehrung|Beruehrung|3|
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## ZauberDauer
+
+
+
+name | literal | value | doc
+----|----|---|---
+Sofort|Sofort|0|
+Aufrechterhalten|Aufrechterhalten|1|
+Permanent|Permanent|2|
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## MagischeTradition
+
+
+
+name | literal | value | doc
+----|----|---|---
+Hermetisch|Hermetisch|0|
+Schamanisch|Schamanisch|1|
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## CritterHandlung
+
+
+
+name | literal | value | doc
+----|----|---|---
+komplex|komplex|0|
+auto|auto|1|
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## CritterReichweite
+
+
+
+name | literal | value | doc
+----|----|---|---
+blickfeld|blickfeld|0|
+beruehrung|beruehrung|1|
+selbst|selbst|2|
+speziell|speziell|3|
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## CritterDauer
+
+
+
+name | literal | value | doc
+----|----|---|---
+immer|immer|0|
+sofort|sofort|1|
+aufrechterhalten|aufrechterhalten|2|
+permanent|permanent|3|
+speziell|speziell|4|
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## ResonanzZiel
+
+
+
+name | literal | value | doc
+----|----|---|---
+datei|datei|0|
+geraet|geraet|1|
+selbst|selbst|2|
+persona|persona|3|
+sprite|sprite|4|
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+
+# all edatatypes
+
+The complete list of all EDataTypes in this package.
+
+|[ShrDate](shr5-model#shrdate)|[ModificationManager](shr5-model#modificationmanager)| 
+
+
+## ShrDate
+
+
+
+instanceTypeName | instanceClassName | serializable | doc
+----|----|---|---
+java.util.Date|java.util.Date|true|
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## ModificationManager
+
+
+
+instanceTypeName | instanceClassName | serializable | doc
+----|----|---|---
+de.urszeidler.eclipse.shr5.ModSetter|de.urszeidler.eclipse.shr5.ModSetter|false|
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+
+
 
 

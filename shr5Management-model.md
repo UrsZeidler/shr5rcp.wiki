@@ -44,7 +44,7 @@ The character generators.
 
 The complete list of all EClasses in this package.
 
-|[ManagedCharacter](shr5management-model#managedcharacter)|[CharacterGeneratorSystem](shr5management-model#charactergeneratorsystem)|[PrioritySystem](shr5management-model#prioritysystem)|[NonPlayerCharacter](shr5management-model#nonplayercharacter)|[Changes](shr5management-model#changes)|[KarmaGaint](shr5management-model#karmagaint)|[FreeStyle](shr5management-model#freestyle)|[PriorityCategorie](shr5management-model#prioritycategorie)|[Shr5System](shr5management-model#shr5system)|[MetaType](shr5management-model#metatype)|[Attributes](shr5management-model#attributes)|[Skill](shr5management-model#skill)|[Resourcen](shr5management-model#resourcen)|[SpecialType](shr5management-model#specialtype)|[Technomancer](shr5management-model#technomancer)|[Spellcaster](shr5management-model#spellcaster)|[Adept](shr5management-model#adept)|[CharacterGenerator](shr5management-model#charactergenerator)|[FreeStyleGenerator](shr5management-model#freestylegenerator)|[Shr5Generator](shr5management-model#shr5generator)|[AttributeChange](shr5management-model#attributechange)|[PlayerCharacter](shr5management-model#playercharacter)|[Mudan](shr5management-model#mudan)|[CharacterGroup](shr5management-model#charactergroup)|[Connection](shr5management-model#connection)|[PersonaChange](shr5management-model#personachange)|[PersonaValueChange](shr5management-model#personavaluechange)|[GeneratorStateToEStringMapEntry](shr5management-model#generatorstatetoestringmapentry)|[Advancement](shr5management-model#advancement)|[IncreaseCharacterPart](shr5management-model#increasecharacterpart)|[LifestyleToStartMoney](shr5management-model#lifestyletostartmoney)|[ShrMgmtList](shr5management-model#shrmgmtlist)|[GruntGroup](shr5management-model#gruntgroup)|[GruntMembers](shr5management-model#gruntmembers)|[PlayerManagement](shr5management-model#playermanagement)|[GamemasterManagement](shr5management-model#gamemastermanagement)|[CharacterAdvancementSystem](shr5management-model#characteradvancementsystem)|[Shr5RuleGenerator](shr5management-model#shr5rulegenerator)|[Shr5KarmaGenerator](shr5management-model#shr5karmagenerator)| 
+|[ManagedCharacter](shr5management-model#managedcharacter)|[CharacterGeneratorSystem](shr5management-model#charactergeneratorsystem)|[PrioritySystem](shr5management-model#prioritysystem)|[NonPlayerCharacter](shr5management-model#nonplayercharacter)|[Changes](shr5management-model#changes)|[KarmaGaint](shr5management-model#karmagaint)|[FreeStyle](shr5management-model#freestyle)|[PriorityCategorie](shr5management-model#prioritycategorie)|[Shr5System](shr5management-model#shr5system)|[MetaType](shr5management-model#metatype)|[Attributes](shr5management-model#attributes)|[Skill](shr5management-model#skill)|[Resourcen](shr5management-model#resourcen)|[SpecialType](shr5management-model#specialtype)|[Technomancer](shr5management-model#technomancer)|[Spellcaster](shr5management-model#spellcaster)|[Adept](shr5management-model#adept)|[CharacterGenerator](shr5management-model#charactergenerator)|[FreeStyleGenerator](shr5management-model#freestylegenerator)|[Shr5Generator](shr5management-model#shr5generator)|[AttributeChange](shr5management-model#attributechange)|[PlayerCharacter](shr5management-model#playercharacter)|[Mudan](shr5management-model#mudan)|[CharacterGroup](shr5management-model#charactergroup)|[Connection](shr5management-model#connection)|[PersonaChange](shr5management-model#personachange)|[PersonaValueChange](shr5management-model#personavaluechange)|[GeneratorStateToEStringMapEntry](shr5management-model#generatorstatetoestringmapentry)|[Advancement](shr5management-model#advancement)|[IncreaseCharacterPart](shr5management-model#increasecharacterpart)|[LifestyleToStartMoney](shr5management-model#lifestyletostartmoney)|[GruntGroup](shr5management-model#gruntgroup)|[GruntMembers](shr5management-model#gruntmembers)|[PlayerManagement](shr5management-model#playermanagement)|[GamemasterManagement](shr5management-model#gamemastermanagement)|[CharacterAdvancementSystem](shr5management-model#characteradvancementsystem)|[Shr5RuleGenerator](shr5management-model#shr5rulegenerator)|[Shr5KarmaGenerator](shr5management-model#shr5karmagenerator)| 
 
 
 
@@ -62,7 +62,7 @@ the managed chracter contains the mudan parts of a character.
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-sex|Sex|1-1|true|
+sex|[Sex](shr5management-model#sex)|1-1|true|
 streetCred|EInt|0-1|false|
 notoriety|EInt|0-1|false|
 notorietyBasic|EInt|0-1|true|
@@ -100,6 +100,8 @@ The basic character generator system defines the advacements system.
 **direct super types :**
 |[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|
 
+**all super types :**
+|[Identifiable](shr5-model#identifiable)| 
 
 **references**
 
@@ -125,7 +127,7 @@ The priority system collects a set of generation options.
 |[CharacterGeneratorSystem](shr5management-model#charactergeneratorsystem)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)| 
 
 **attributes**
 
@@ -174,10 +176,10 @@ Keeps track of the changes the character does.
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-date|ShrDate|0-1|true|
+date|[ShrDate](shr5-model#shrdate)|0-1|true|
 karmaCost|EInt|0-1|false|
 changeApplied|EBoolean|0-1|true|
-dateApplied|ShrDate|0-1|true|
+dateApplied|[ShrDate](shr5-model#shrdate)|0-1|true|
 
 **references**
 
@@ -229,7 +231,7 @@ The freestyle system has not values, as the generator has no constrains.
 |[CharacterGeneratorSystem](shr5management-model#charactergeneratorsystem)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)| 
 
 
 
@@ -272,7 +274,7 @@ This system defenition is also used for the karma generator.
 |[PrioritySystem](shr5management-model#prioritysystem)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[CharacterGeneratorSystem](shr5management-model#charactergeneratorsystem)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[CharacterGeneratorSystem](shr5management-model#charactergeneratorsystem)| 
 
 **attributes**
 
@@ -289,6 +291,7 @@ maxKarmaToKeep|EInt|0-1|true|The maximum of karma can be keep at committing the 
 skillMax|EInt|0-1|true|The max value a skill can have. Is used by the rule hasNoSkillsOverMax.
 numberOfSpecalism|EInt|0-1|true|The number of specalicies a character can have. Is used by the hasNotMoreSpecalism rule.
 karmaToConnectionFactor|EInt|0-1|true|The factor of Karma for a connection point. Used by the Shr5KarmaGenerator.
+boundSprititServiceCost|EInt|0-1|true|THis is the cost for a service of a bound spirit at chracter creation.
 
 
 
@@ -557,7 +560,7 @@ This is the basic character generator.
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-state|GeneratorState|0-1|true|
+state|[GeneratorState](shr5management-model#generatorstate)|0-1|true|
 characterName|EString|1-1|true|
 currentInstruction|EString|0-1|false|
 
@@ -833,7 +836,7 @@ false|false
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-key|GeneratorState|1-1|true|
+key|[GeneratorState](shr5management-model#generatorstate)|1-1|true|
 value|EString|1-1|true|
 
 
@@ -906,28 +909,6 @@ moneyFactor|EInt|0-1|true|
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
 lifeStyles|[Lifestyle](shr5-model#lifestyle)|false|0-*|true|
-
-
-
-[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
-
-## ShrMgmtList
-
-abstract | interface 
-----|----
-false|false
-
-
-
-**direct super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|
-
-
-**references**
-
-name | type | containment | cardinality | changeable | doc
-----|---|---|---|---|---
-entries|[EObject](ecore-model#eobject)|true|0-*|true|
 
 
 
@@ -1128,5 +1109,49 @@ name | doc
 hasSpendAllKarmaPoints|Checks if all karma points are spended.
 
 [_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+# all enums
+
+The complete list of all EEnums in this package.
+
+|[GeneratorState](shr5management-model#generatorstate)|[Sex](shr5management-model#sex)| 
+
+
+## GeneratorState
+
+
+
+name | literal | value | doc
+----|----|---|---
+new|new|0|
+readyForCreation|readyForCreation|1|
+commited|commited|3|
+personaCreated|personaCreated|2|
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## Sex
+
+
+
+name | literal | value | doc
+----|----|---|---
+female|female|0|
+male|male|1|
+undefinde|undefinde|2|
+none|none|3|
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+
+# all edatatypes
+
+The complete list of all EDataTypes in this package.
+
+| 
+
+
+
+
 
 
