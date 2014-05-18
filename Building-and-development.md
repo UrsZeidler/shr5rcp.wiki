@@ -80,6 +80,7 @@ To provide examples you simply need to export the resource, you can open an issu
 ### providing model resources
 
 The model resources can be handled in quite the same way, just export and send it to us.
+![export-simple](wiki-images/images/simple-export.png) See the [export](editing#importing-exporting-resources) section for details.
 
 ## contributing code
 
@@ -138,7 +139,12 @@ There are a lot of interesting technologies available around the eclipse platfor
 
 The localization of the software falls in three different parts
 
-1. The resources, as the resources manage their names them self, they need to be in the specific language.
+1. The resources, all source [Quelle](shr5-model#quelle) objects can store different names and pages. They can be attached via conext menu on the object ![create-loc](wiki-images/images/localize-object-1.png) 
+
+A localization object is defined by it language code, the name and the page. 
+![create-loc1](wiki-images/images/localization-2.png) 
+See the [Identifiable](shr5-model#identifiable) contract.
+
 2. The application, there are some files where all the strings are stored in a simple name=value format. The model part uses the default resource bundle implementation. 
 3. The workbench and the eclipse stuff. These are managed by the [babel project](https://www.eclipse.org/babel/) 
 
