@@ -37,10 +37,12 @@ Check out the code with git, simplest to do so is with the eGit plugin in eclips
 If you are not familiar working with git or egit : [EGit-user-guide](http://wiki.eclipse.org/EGit/User_Guide)
 I would recommend [cloning the repository](http://wiki.eclipse.org/EGit/User_Guide#Cloning_Remote_Repositories).
 
+After the initial import of the code you need to set up the target platform this provides you with the dependencies necessary to compile. 
 
-In **build/targetplatform/** you will find the [targetplatform](http://help.eclipse.org/kepler/index.jsp?topic=%2Forg.eclipse.pde.doc.user%2Fconcepts%2Ftarget.htm) for development. 
-There is one flaw in this target platform as it references the bable repository on my computer. There is no offical update site by now. 
+In **build/targetplatform/** you will find the [targetplatform](http://help.eclipse.org/kepler/index.jsp?topic=%2Forg.eclipse.pde.doc.user%2Fconcepts%2Ftarget.htm) for development. You simply open the file in the eclipse targetplatform editor. If you are not familiar with the target platform concept [this vogella tutorial](http://www.vogella.com/tutorials/EclipseTargetPlatform/article.html) is a good overview.
+There is one flaw in this target platform as it references the bable repository on my computer. There is no offical update site by now. So you would need to change or remove first entry.
 
+After the target platform has collected all plugins you set it as the targetplatform, finally you will need to set an [api base line](http://wiki.eclipse.org/PDE/API_Tools/User_Guide), and all the compile issues should be solved.
 
 
 ## building
