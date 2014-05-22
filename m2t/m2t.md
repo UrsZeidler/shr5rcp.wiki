@@ -16,7 +16,15 @@ For a Shr5Generator :
 
 For a managed character
 * phpB report
-* svg
+* svg2pdf simple
+* svg2pdf
+* svg2pdf vehicle
+
+The model to text export action is available at the following object pages  
+
+* shrList 
+* managed character 
+
 
 ## provide new templates
 
