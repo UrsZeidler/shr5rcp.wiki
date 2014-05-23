@@ -55,15 +55,7 @@ target directory where the files will generated in.
 ![export dialog](wiki-images/images/exportToTextDialog.png) 
 Here you select the export target suitable for the selected object.
 
-For a Shr5Generator :
-* phpB report
-
-For a managed character
-* phpB report
-* svg
-
-On groups the export option is also available and for each applicable object the export is done.
-
+You will find further infos on the [[m2t]] page.
 
 ### using your own images
 

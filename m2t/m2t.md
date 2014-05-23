@@ -24,6 +24,7 @@ The model to text export action is available at the following object pages
 
 * shrList 
 * managed character 
+* shr5 generator
 
 
 ## provide new templates
