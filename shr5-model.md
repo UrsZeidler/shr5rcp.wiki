@@ -22,6 +22,9 @@ These are all the character types you can create.
 * [Initation](shr5-model#initation)
 * [PersonaKomplexForm](shr5-model#personakomplexform)
 * [Spezialisierung](shr5-model#spezialisierung)
+* [QiFokus](shr5-model#qifokus)
+* [WaffenFokus](shr5-model#waffenfokus)
+* [MagieFokus](shr5-model#magiefokus)
 
 
 All the things a character can learn.
@@ -58,6 +61,9 @@ All the things a character can learn.
 * [WeaponMount](shr5-model#weaponmount)
 * [LifestyleOption](shr5-model#lifestyleoption)
 * [PercentLifestyleOption](shr5-model#percentlifestyleoption)
+* [QiFokus](shr5-model#qifokus)
+* [WaffenFokus](shr5-model#waffenfokus)
+* [MagieFokus](shr5-model#magiefokus)
 
 
 All you can buy.
@@ -93,15 +99,15 @@ All the software.
 
 The complete list of all EClasses in this package.
 
-|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[SourceBook](shr5-model#sourcebook)|[AbstraktPersona](shr5-model#abstraktpersona)|[Gegenstand](shr5-model#gegenstand)|[GeldWert](shr5-model#geldwert)|[Reichweite](shr5-model#reichweite)|[AttributModifikatorWert](shr5-model#attributmodifikatorwert)|[Modifizierbar](shr5-model#modifizierbar)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[AbstaktFernKampfwaffe](shr5-model#abstaktfernkampfwaffe)|[AbstaktWaffe](shr5-model#abstaktwaffe)|[Nahkampfwaffe](shr5-model#nahkampfwaffe)|[Feuerwaffe](shr5-model#feuerwaffe)|[Wurfwaffe](shr5-model#wurfwaffe)|[ShrList](shr5-model#shrlist)|[Projektilwaffe](shr5-model#projektilwaffe)|[FertigkeitsGruppe](shr5-model#fertigkeitsgruppe)|[Fertigkeit](shr5-model#fertigkeit)|[PersonaFertigkeit](shr5-model#personafertigkeit)|[PersonaFertigkeitsGruppe](shr5-model#personafertigkeitsgruppe)|[Cyberware](shr5-model#cyberware)|[BioWare](shr5-model#bioware)|[Koerpermods](shr5-model#koerpermods)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)|[GeistigeAttribute](shr5-model#geistigeattribute)|[MudanPersona](shr5-model#mudanpersona)|[KoerperPersona](shr5-model#koerperpersona)|[MagischeMods](shr5-model#magischemods)|[KiKraft](shr5-model#kikraft)|[MagischePersona](shr5-model#magischepersona)|[BaseMagischePersona](shr5-model#basemagischepersona)|[FernkampfwaffenModifikatoren](shr5-model#fernkampfwaffenmodifikatoren)|[Sichtverhaeltnisse](shr5-model#sichtverhaeltnisse)|[Spezies](shr5-model#spezies)|[GegenstandStufen](shr5-model#gegenstandstufen)|[KiAdept](shr5-model#kiadept)|[Kleidung](shr5-model#kleidung)|[FernkampfwaffeModifikator](shr5-model#fernkampfwaffemodifikator)|[Anwendbar](shr5-model#anwendbar)|[PersonaEigenschaft](shr5-model#personaeigenschaft)|[ProbenModifikatoren](shr5-model#probenmodifikatoren)|[Magier](shr5-model#magier)|[Zauberer](shr5-model#zauberer)|[MysticAdept](shr5-model#mysticadept)|[PersonaZauber](shr5-model#personazauber)|[Zauber](shr5-model#zauber)|[ChrakterLimits](shr5-model#chrakterlimits)|[Panzerung](shr5-model#panzerung)|[AspektMagier](shr5-model#aspektmagier)|[AstraleProjektion](shr5-model#astraleprojektion)|[Schutzgeist](shr5-model#schutzgeist)|[Initation](shr5-model#initation)|[MetaMagie](shr5-model#metamagie)|[CritterKraft](shr5-model#critterkraft)|[Fahrzeug](shr5-model#fahrzeug)|[Bodenfahrzeug](shr5-model#bodenfahrzeug)|[PassagierFahrzeug](shr5-model#passagierfahrzeug)|[Drohne](shr5-model#drohne)|[FahrzeugModifikation](shr5-model#fahrzeugmodifikation)|[Technomancer](shr5-model#technomancer)|[ResonanzPersona](shr5-model#resonanzpersona)|[KomplexeForm](shr5-model#komplexeform)|[PersonaKomplexForm](shr5-model#personakomplexform)|[Sprite](shr5-model#sprite)|[Echo](shr5-model#echo)|[Vertrag](shr5-model#vertrag)|[Lifestyle](shr5-model#lifestyle)|[Wissensfertigkeit](shr5-model#wissensfertigkeit)|[Sprachfertigkeit](shr5-model#sprachfertigkeit)|[PersonaZustand](shr5-model#personazustand)|[Critter](shr5-model#critter)|[IntervallVertrag](shr5-model#intervallvertrag)|[Sin](shr5-model#sin)|[Lizenz](shr5-model#lizenz)|[Fakeable](shr5-model#fakeable)|[Steigerbar](shr5-model#steigerbar)|[Erlernbar](shr5-model#erlernbar)|[Credstick](shr5-model#credstick)|[Menge](shr5-model#menge)|[Munition](shr5-model#munition)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[GebundenerGeist](shr5-model#gebundenergeist)|[StufenPersona](shr5-model#stufenpersona)|[Geist](shr5-model#geist)|[Identifiable](shr5-model#identifiable)|[CredstickTransaction](shr5-model#credsticktransaction)|[Spezialisierung](shr5-model#spezialisierung)|[MatrixAttributes](shr5-model#matrixattributes)|[ActiveMatixDevice](shr5-model#activematixdevice)|[Commlink](shr5-model#commlink)|[MatixConditionMonitor](shr5-model#matixconditionmonitor)|[Cyberdeck](shr5-model#cyberdeck)|[SoftwareAgent](shr5-model#softwareagent)|[Host](shr5-model#host)|[CyberwareModifikatioren](shr5-model#cyberwaremodifikatioren)|[RiggerCommandConsole](shr5-model#riggercommandconsole)|[AutoSoft](shr5-model#autosoft)|[Software](shr5-model#software)|[MatrixProgram](shr5-model#matrixprogram)|[Tutorsoft](shr5-model#tutorsoft)|[SkillSoft](shr5-model#skillsoft)|[FahrzeugZustand](shr5-model#fahrzeugzustand)|[PersonalAreaNetwork](shr5-model#personalareanetwork)|[BasicProgram](shr5-model#basicprogram)|[Datasoft](shr5-model#datasoft)|[AbstractMatrixDevice](shr5-model#abstractmatrixdevice)|[ConsumerSoft](shr5-model#consumersoft)|[RiggerProgram](shr5-model#riggerprogram)|[MatrixDevice](shr5-model#matrixdevice)|[CommonProgram](shr5-model#commonprogram)|[WeaponMount](shr5-model#weaponmount)|[LifestyleOption](shr5-model#lifestyleoption)|[PercentLifestyleOption](shr5-model#percentlifestyleoption)|[Localization](shr5-model#localization)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[SourceBook](shr5-model#sourcebook)|[AbstraktPersona](shr5-model#abstraktpersona)|[Gegenstand](shr5-model#gegenstand)|[GeldWert](shr5-model#geldwert)|[Reichweite](shr5-model#reichweite)|[AttributModifikatorWert](shr5-model#attributmodifikatorwert)|[Modifizierbar](shr5-model#modifizierbar)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[AbstaktFernKampfwaffe](shr5-model#abstaktfernkampfwaffe)|[AbstaktWaffe](shr5-model#abstaktwaffe)|[Nahkampfwaffe](shr5-model#nahkampfwaffe)|[Feuerwaffe](shr5-model#feuerwaffe)|[Wurfwaffe](shr5-model#wurfwaffe)|[ShrList](shr5-model#shrlist)|[Projektilwaffe](shr5-model#projektilwaffe)|[FertigkeitsGruppe](shr5-model#fertigkeitsgruppe)|[Fertigkeit](shr5-model#fertigkeit)|[PersonaFertigkeit](shr5-model#personafertigkeit)|[PersonaFertigkeitsGruppe](shr5-model#personafertigkeitsgruppe)|[Cyberware](shr5-model#cyberware)|[BioWare](shr5-model#bioware)|[Koerpermods](shr5-model#koerpermods)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)|[GeistigeAttribute](shr5-model#geistigeattribute)|[MudanPersona](shr5-model#mudanpersona)|[KoerperPersona](shr5-model#koerperpersona)|[MagischeMods](shr5-model#magischemods)|[KiKraft](shr5-model#kikraft)|[MagischePersona](shr5-model#magischepersona)|[BaseMagischePersona](shr5-model#basemagischepersona)|[FernkampfwaffenModifikatoren](shr5-model#fernkampfwaffenmodifikatoren)|[Sichtverhaeltnisse](shr5-model#sichtverhaeltnisse)|[Spezies](shr5-model#spezies)|[GegenstandStufen](shr5-model#gegenstandstufen)|[KiAdept](shr5-model#kiadept)|[Kleidung](shr5-model#kleidung)|[FernkampfwaffeModifikator](shr5-model#fernkampfwaffemodifikator)|[Anwendbar](shr5-model#anwendbar)|[PersonaEigenschaft](shr5-model#personaeigenschaft)|[ProbenModifikatoren](shr5-model#probenmodifikatoren)|[Magier](shr5-model#magier)|[Zauberer](shr5-model#zauberer)|[MysticAdept](shr5-model#mysticadept)|[PersonaZauber](shr5-model#personazauber)|[Zauber](shr5-model#zauber)|[ChrakterLimits](shr5-model#chrakterlimits)|[Panzerung](shr5-model#panzerung)|[AspektMagier](shr5-model#aspektmagier)|[AstraleProjektion](shr5-model#astraleprojektion)|[Schutzgeist](shr5-model#schutzgeist)|[Initation](shr5-model#initation)|[MetaMagie](shr5-model#metamagie)|[CritterKraft](shr5-model#critterkraft)|[Fahrzeug](shr5-model#fahrzeug)|[Bodenfahrzeug](shr5-model#bodenfahrzeug)|[PassagierFahrzeug](shr5-model#passagierfahrzeug)|[Drohne](shr5-model#drohne)|[FahrzeugModifikation](shr5-model#fahrzeugmodifikation)|[Technomancer](shr5-model#technomancer)|[ResonanzPersona](shr5-model#resonanzpersona)|[KomplexeForm](shr5-model#komplexeform)|[PersonaKomplexForm](shr5-model#personakomplexform)|[Sprite](shr5-model#sprite)|[Echo](shr5-model#echo)|[Vertrag](shr5-model#vertrag)|[Lifestyle](shr5-model#lifestyle)|[Wissensfertigkeit](shr5-model#wissensfertigkeit)|[Sprachfertigkeit](shr5-model#sprachfertigkeit)|[PersonaZustand](shr5-model#personazustand)|[Critter](shr5-model#critter)|[IntervallVertrag](shr5-model#intervallvertrag)|[Sin](shr5-model#sin)|[Lizenz](shr5-model#lizenz)|[Fakeable](shr5-model#fakeable)|[Steigerbar](shr5-model#steigerbar)|[Erlernbar](shr5-model#erlernbar)|[Credstick](shr5-model#credstick)|[Menge](shr5-model#menge)|[Munition](shr5-model#munition)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[GebundenerGeist](shr5-model#gebundenergeist)|[StufenPersona](shr5-model#stufenpersona)|[Geist](shr5-model#geist)|[Identifiable](shr5-model#identifiable)|[CredstickTransaction](shr5-model#credsticktransaction)|[Spezialisierung](shr5-model#spezialisierung)|[MatrixAttributes](shr5-model#matrixattributes)|[ActiveMatixDevice](shr5-model#activematixdevice)|[Commlink](shr5-model#commlink)|[MatixConditionMonitor](shr5-model#matixconditionmonitor)|[Cyberdeck](shr5-model#cyberdeck)|[SoftwareAgent](shr5-model#softwareagent)|[Host](shr5-model#host)|[CyberwareModifikatioren](shr5-model#cyberwaremodifikatioren)|[RiggerCommandConsole](shr5-model#riggercommandconsole)|[AutoSoft](shr5-model#autosoft)|[Software](shr5-model#software)|[MatrixProgram](shr5-model#matrixprogram)|[Tutorsoft](shr5-model#tutorsoft)|[SkillSoft](shr5-model#skillsoft)|[FahrzeugZustand](shr5-model#fahrzeugzustand)|[PersonalAreaNetwork](shr5-model#personalareanetwork)|[BasicProgram](shr5-model#basicprogram)|[Datasoft](shr5-model#datasoft)|[AbstractMatrixDevice](shr5-model#abstractmatrixdevice)|[ConsumerSoft](shr5-model#consumersoft)|[RiggerProgram](shr5-model#riggerprogram)|[MatrixDevice](shr5-model#matrixdevice)|[CommonProgram](shr5-model#commonprogram)|[WeaponMount](shr5-model#weaponmount)|[LifestyleOption](shr5-model#lifestyleoption)|[PercentLifestyleOption](shr5-model#percentlifestyleoption)|[Localization](shr5-model#localization)|[BerechneteAttribute](shr5-model#berechneteattribute)|[MagischeStufe](shr5-model#magischestufe)|[Fokus](shr5-model#fokus)|[AbstraktFokus](shr5-model#abstraktfokus)|[QiFokus](shr5-model#qifokus)|[WaffenFokus](shr5-model#waffenfokus)|[MagieFokus](shr5-model#magiefokus)|[FokusBinding](shr5-model#fokusbinding)| 
 
 
 
 ## Beschreibbar
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![Beschreibbar](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Beschreibbar.gif)|true|true
 
 
 
@@ -122,9 +128,9 @@ name|EString|1-1|true|
 
 ## Quelle
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![Quelle](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Quelle.gif)|true|true
 
 
 
@@ -150,9 +156,9 @@ srcBook|[SourceBook](shr5-model#sourcebook)|false|0-1|true|
 
 ## SourceBook
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![SourceBook](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/SourceBook.gif)|false|false
 
 
 
@@ -174,9 +180,9 @@ endShrTime|[ShrDate](shr5-model#shrdate)|0-1|true|
 
 ## AbstraktPersona
 
-abstract | interface 
-----|----
-true|false
+icon|abstract | interface 
+---|----|----
+![AbstraktPersona](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/AbstraktPersona.gif)|true|false
 
 
 
@@ -214,9 +220,9 @@ spezies|[Spezies](shr5-model#spezies)|false|1-1|true|Refers the metatyp or speci
 
 ## Gegenstand
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Gegenstand](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Gegenstand.gif)|false|false
 
 
 
@@ -240,9 +246,9 @@ stufe|EInt|0-1|true|
 
 ## GeldWert
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![GeldWert](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/GeldWert.gif)|true|true
 
 This defines any object having a money value.
 
@@ -263,9 +269,9 @@ wertValue|EBigDecimal|0-1|true|This is the setable value, it is used to calculat
 
 ## Reichweite
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Reichweite](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Reichweite.gif)|false|false
 
 
 
@@ -290,9 +296,9 @@ extrem|EInt|1-1|true|
 
 ## AttributModifikatorWert
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![AttributModifikatorWert](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/AttributModifikatorWert.gif)|false|false
 
 die Modifikation
 
@@ -317,9 +323,9 @@ modifiziertes|[Modifizierbar](shr5-model#modifizierbar)|false|0-1|true|
 
 ## Modifizierbar
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![Modifizierbar](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Modifizierbar.gif)|true|true
 
 
 
@@ -337,9 +343,9 @@ mods|[AttributModifikatorWert](shr5-model#attributmodifikatorwert)|true|0-*|true
 
 ## KoerperlicheAttribute
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![KoerperlicheAttribute](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/KoerperlicheAttribute.gif)|true|true
 
 
 
@@ -363,9 +369,9 @@ staerke|EInt|0-1|false|
 
 ## SpezielleAttribute
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![SpezielleAttribute](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/SpezielleAttribute.gif)|true|true
 
 
 
@@ -391,9 +397,9 @@ edge|EInt|0-1|false|
 
 ## AbstraktGegenstand
 
-abstract | interface 
-----|----
-true|false
+icon|abstract | interface 
+---|----|----
+![AbstraktGegenstand](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/AbstraktGegenstand.gif)|true|false
 
 
 
@@ -410,9 +416,9 @@ true|false
 
 ## AbstaktFernKampfwaffe
 
-abstract | interface 
-----|----
-true|false
+icon|abstract | interface 
+---|----|----
+![AbstaktFernKampfwaffe](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/AbstaktFernKampfwaffe.gif)|true|false
 
 
 
@@ -434,9 +440,9 @@ reichweite|[Reichweite](shr5-model#reichweite)|false|1-1|true|
 
 ## AbstaktWaffe
 
-abstract | interface 
-----|----
-true|false
+icon|abstract | interface 
+---|----|----
+![AbstaktWaffe](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/AbstaktWaffe.gif)|true|false
 
 
 
@@ -462,9 +468,9 @@ durchschlagsKraft|EInt|0-1|true|
 
 ## Nahkampfwaffe
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Nahkampfwaffe](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Nahkampfwaffe.gif)|false|false
 
 
 
@@ -487,9 +493,9 @@ reichweite|EInt|0-1|true|
 
 ## Feuerwaffe
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Feuerwaffe](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Feuerwaffe.gif)|false|false
 
 
 
@@ -522,9 +528,9 @@ magazin|[Munition](shr5-model#munition)|false|0-*|true|This reference holds the 
 
 ## Wurfwaffe
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Wurfwaffe](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Wurfwaffe.gif)|false|false
 
 
 
@@ -541,9 +547,9 @@ false|false
 
 ## ShrList
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![ShrList](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/ShrList.gif)|false|false
 
 
 
@@ -563,9 +569,9 @@ entries|[EObject](ecore-model#eobject)|true|0-*|true|
 
 ## Projektilwaffe
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Projektilwaffe](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Projektilwaffe.gif)|false|false
 
 
 
@@ -582,9 +588,9 @@ false|false
 
 ## FertigkeitsGruppe
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![FertigkeitsGruppe](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/FertigkeitsGruppe.gif)|false|false
 
 
 
@@ -606,9 +612,9 @@ fertigkeiten|[Fertigkeit](shr5-model#fertigkeit)|true|0-*|true|
 
 ## Fertigkeit
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Fertigkeit](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Fertigkeit.gif)|false|false
 
 
 
@@ -638,9 +644,9 @@ spezialisierungen|[Spezialisierung](shr5-model#spezialisierung)|true|0-*|true|
 
 ## PersonaFertigkeit
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![PersonaFertigkeit](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/PersonaFertigkeit.gif)|false|false
 
 
 
@@ -663,9 +669,9 @@ spezialisierungen|[Spezialisierung](shr5-model#spezialisierung)|false|0-*|true|
 
 ## PersonaFertigkeitsGruppe
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![PersonaFertigkeitsGruppe](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/PersonaFertigkeitsGruppe.gif)|false|false
 
 
 
@@ -687,9 +693,9 @@ gruppe|[FertigkeitsGruppe](shr5-model#fertigkeitsgruppe)|false|0-1|true|
 
 ## Cyberware
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Cyberware](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Cyberware.gif)|false|false
 
 
 
@@ -712,9 +718,9 @@ einbau|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|true|0-*|true|
 
 ## BioWare
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![BioWare](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/BioWare.gif)|false|false
 
 
 
@@ -736,9 +742,9 @@ persona|[AbstraktPersona](shr5-model#abstraktpersona)|false|0-1|true|
 
 ## Koerpermods
 
-abstract | interface 
-----|----
-true|false
+icon|abstract | interface 
+---|----|----
+![Koerpermods](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Koerpermods.gif)|true|false
 
 
 
@@ -755,9 +761,9 @@ true|false
 
 ## AbstraktModifikatoren
 
-abstract | interface 
-----|----
-true|false
+icon|abstract | interface 
+---|----|----
+![AbstraktModifikatoren](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/AbstraktModifikatoren.gif)|true|false
 
 
 
@@ -774,9 +780,9 @@ true|false
 
 ## GeistigeAttribute
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![GeistigeAttribute](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/GeistigeAttribute.gif)|true|true
 
 
 
@@ -800,9 +806,9 @@ logik|EInt|0-1|false|
 
 ## MudanPersona
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![MudanPersona](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/MudanPersona.gif)|false|false
 
 
 
@@ -810,7 +816,7 @@ false|false
 |[KoerperPersona](shr5-model#koerperpersona)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[BerechneteAttribute](shr5-model#berechneteattribute)| 
 
 
 
@@ -819,14 +825,14 @@ false|false
 
 ## KoerperPersona
 
-abstract | interface 
-----|----
-true|false
+icon|abstract | interface 
+---|----|----
+![KoerperPersona](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/KoerperPersona.gif)|true|false
 
 
 
 **direct super types :**
-|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|
+|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[BerechneteAttribute](shr5-model#berechneteattribute)|
 
 **all super types :**
 |[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)| 
@@ -851,9 +857,9 @@ eigenschaften|[PersonaEigenschaft](shr5-model#personaeigenschaft)|true|0-*|true|
 
 ## MagischeMods
 
-abstract | interface 
-----|----
-true|false
+icon|abstract | interface 
+---|----|----
+![MagischeMods](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/MagischeMods.gif)|true|false
 
 
 
@@ -870,9 +876,9 @@ true|false
 
 ## KiKraft
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![KiKraft](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/KiKraft.gif)|false|false
 
 
 
@@ -895,9 +901,9 @@ kraftpunkte|EInt|0-1|true|
 
 ## MagischePersona
 
-abstract | interface 
-----|----
-true|false
+icon|abstract | interface 
+---|----|----
+![MagischePersona](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/MagischePersona.gif)|true|false
 
 
 
@@ -905,7 +911,7 @@ true|false
 |[KoerperPersona](shr5-model#koerperpersona)|[BaseMagischePersona](shr5-model#basemagischepersona)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[BerechneteAttribute](shr5-model#berechneteattribute)| 
 
 **references**
 
@@ -919,9 +925,9 @@ mentor|[Schutzgeist](shr5-model#schutzgeist)|false|0-1|true|
 
 ## BaseMagischePersona
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![BaseMagischePersona](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/BaseMagischePersona.gif)|true|true
 
 
 
@@ -939,6 +945,7 @@ magieBasis|EInt|1-1|true|
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
 initationen|[Initation](shr5-model#initation)|true|0-*|true|
+boundFoki|[FokusBinding](shr5-model#fokusbinding)|true|1-*|true|
 
 
 
@@ -946,9 +953,9 @@ initationen|[Initation](shr5-model#initation)|true|0-*|true|
 
 ## FernkampfwaffenModifikatoren
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![FernkampfwaffenModifikatoren](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/FernkampfwaffenModifikatoren.gif)|true|true
 
 Modificators for ranged weapons.
 
@@ -974,9 +981,9 @@ sichtverbesserung|EInt|0-1|true|
 
 ## Sichtverhaeltnisse
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![Sichtverhaeltnisse](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Sichtverhaeltnisse.gif)|true|true
 
 
 
@@ -999,9 +1006,9 @@ ultrasound|[ModifikatorType](shr5-model#modifikatortype)|0-1|true|
 
 ## Spezies
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Spezies](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Spezies.gif)|false|false
 
 
 
@@ -1055,9 +1062,9 @@ angriff|[Nahkampfwaffe](shr5-model#nahkampfwaffe)|true|1-1|true|
 
 ## GegenstandStufen
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![GegenstandStufen](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/GegenstandStufen.gif)|true|true
 
 
 
@@ -1083,9 +1090,9 @@ antiProtection|EInt|0-1|true|
 
 ## KiAdept
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![KiAdept](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/KiAdept.gif)|false|false
 
 
 
@@ -1093,7 +1100,7 @@ false|false
 |[MagischePersona](shr5-model#magischepersona)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[KoerperPersona](shr5-model#koerperpersona)|[BaseMagischePersona](shr5-model#basemagischepersona)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[BerechneteAttribute](shr5-model#berechneteattribute)|[KoerperPersona](shr5-model#koerperpersona)|[BaseMagischePersona](shr5-model#basemagischepersona)| 
 
 **references**
 
@@ -1107,9 +1114,9 @@ kikraft|[KiKraft](shr5-model#kikraft)|true|0-*|true|
 
 ## Kleidung
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Kleidung](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Kleidung.gif)|false|false
 
 
 
@@ -1132,9 +1139,9 @@ ruestung|EInt|0-1|true|
 
 ## FernkampfwaffeModifikator
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![FernkampfwaffeModifikator](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/FernkampfwaffeModifikator.gif)|false|false
 
 
 
@@ -1157,9 +1164,9 @@ ep|[FeuwerwaffenErweiterung](shr5-model#feuwerwaffenerweiterung)|0-1|true|
 
 ## Anwendbar
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![Anwendbar](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Anwendbar.gif)|true|true
 
 
 
@@ -1177,9 +1184,9 @@ fertigkeit|[Fertigkeit](shr5-model#fertigkeit)|false|0-1|true|
 
 ## PersonaEigenschaft
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![PersonaEigenschaft](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/PersonaEigenschaft.gif)|false|false
 
 
 
@@ -1202,9 +1209,9 @@ karmaKosten|EInt|0-1|true|
 
 ## ProbenModifikatoren
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![ProbenModifikatoren](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/ProbenModifikatoren.gif)|true|true
 
 Modificators changing a test.
 
@@ -1226,9 +1233,9 @@ heilung|EInt|0-1|true|
 
 ## Magier
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Magier](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Magier.gif)|false|false
 
 
 
@@ -1236,7 +1243,7 @@ false|false
 |[MagischePersona](shr5-model#magischepersona)|[Zauberer](shr5-model#zauberer)|[AstraleProjektion](shr5-model#astraleprojektion)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[KoerperPersona](shr5-model#koerperpersona)|[BaseMagischePersona](shr5-model#basemagischepersona)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[BerechneteAttribute](shr5-model#berechneteattribute)|[KoerperPersona](shr5-model#koerperpersona)|[BaseMagischePersona](shr5-model#basemagischepersona)| 
 
 
 
@@ -1245,9 +1252,9 @@ false|false
 
 ## Zauberer
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![Zauberer](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Zauberer.gif)|true|true
 
 
 
@@ -1274,9 +1281,9 @@ ungebundenerGeist|[GebundenerGeist](shr5-model#gebundenergeist)|true|0-1|true|
 
 ## MysticAdept
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![MysticAdept](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/MysticAdept.gif)|false|false
 
 
 
@@ -1284,7 +1291,7 @@ false|false
 |[KiAdept](shr5-model#kiadept)|[Zauberer](shr5-model#zauberer)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[KoerperPersona](shr5-model#koerperpersona)|[BaseMagischePersona](shr5-model#basemagischepersona)|[MagischePersona](shr5-model#magischepersona)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[BerechneteAttribute](shr5-model#berechneteattribute)|[KoerperPersona](shr5-model#koerperpersona)|[BaseMagischePersona](shr5-model#basemagischepersona)|[MagischePersona](shr5-model#magischepersona)| 
 
 
 
@@ -1293,9 +1300,9 @@ false|false
 
 ## PersonaZauber
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![PersonaZauber](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/PersonaZauber.gif)|false|false
 
 
 
@@ -1321,9 +1328,9 @@ formel|[Zauber](shr5-model#zauber)|false|1-1|true|
 
 ## Zauber
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Zauber](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Zauber.gif)|false|false
 
 
 
@@ -1352,9 +1359,9 @@ merkmale|EString|0-1|true|
 
 ## ChrakterLimits
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![ChrakterLimits](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/ChrakterLimits.gif)|true|true
 
 Defines the limits.
 
@@ -1375,9 +1382,9 @@ sozial|EInt|1-1|false|
 
 ## Panzerung
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![Panzerung](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Panzerung.gif)|true|true
 
 
 
@@ -1396,9 +1403,9 @@ panzer|EInt|0-1|false|
 
 ## AspektMagier
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![AspektMagier](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/AspektMagier.gif)|false|false
 
 
 
@@ -1406,7 +1413,7 @@ false|false
 |[MagischePersona](shr5-model#magischepersona)|[Zauberer](shr5-model#zauberer)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[KoerperPersona](shr5-model#koerperpersona)|[BaseMagischePersona](shr5-model#basemagischepersona)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[BerechneteAttribute](shr5-model#berechneteattribute)|[KoerperPersona](shr5-model#koerperpersona)|[BaseMagischePersona](shr5-model#basemagischepersona)| 
 
 **references**
 
@@ -1420,9 +1427,9 @@ aspekt|[FertigkeitsGruppe](shr5-model#fertigkeitsgruppe)|false|1-1|true|
 
 ## AstraleProjektion
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![AstraleProjektion](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/AstraleProjektion.gif)|true|true
 
 
 
@@ -1448,9 +1455,9 @@ astralePanzerung|EInt|0-1|false|
 
 ## Schutzgeist
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Schutzgeist](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Schutzgeist.gif)|false|false
 
 
 
@@ -1474,9 +1481,9 @@ nachteile|EString|0-1|true|
 
 ## Initation
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Initation](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Initation.gif)|false|false
 
 
 
@@ -1498,9 +1505,9 @@ erlernt|[MetaMagie](shr5-model#metamagie)|false|0-1|true|
 
 ## MetaMagie
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![MetaMagie](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/MetaMagie.gif)|false|false
 
 
 
@@ -1517,9 +1524,9 @@ false|false
 
 ## CritterKraft
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![CritterKraft](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/CritterKraft.gif)|false|false
 
 
 
@@ -1545,9 +1552,9 @@ dauer|[CritterDauer](shr5-model#critterdauer)|0-1|true|
 
 ## Fahrzeug
 
-abstract | interface 
-----|----
-true|false
+icon|abstract | interface 
+---|----|----
+![Fahrzeug](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Fahrzeug.gif)|true|false
 
 
 
@@ -1583,9 +1590,9 @@ modifizierungen|[FahrzeugModifikation](shr5-model#fahrzeugmodifikation)|true|0-*
 
 ## Bodenfahrzeug
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Bodenfahrzeug](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Bodenfahrzeug.gif)|false|false
 
 
 
@@ -1609,9 +1616,9 @@ geschwindigkeitGelaende|EInt|0-1|true|
 
 ## PassagierFahrzeug
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![PassagierFahrzeug](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/PassagierFahrzeug.gif)|false|false
 
 
 
@@ -1634,9 +1641,9 @@ sitze|EInt|0-1|true|
 
 ## Drohne
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Drohne](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Drohne.gif)|false|false
 
 
 
@@ -1665,9 +1672,9 @@ storedPrograms|[RiggerProgram](shr5-model#riggerprogram)|true|0-*|true|The store
 
 ## FahrzeugModifikation
 
-abstract | interface 
-----|----
-true|false
+icon|abstract | interface 
+---|----|----
+![FahrzeugModifikation](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/FahrzeugModifikation.gif)|true|false
 
 
 
@@ -1684,9 +1691,9 @@ true|false
 
 ## Technomancer
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Technomancer](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Technomancer.gif)|false|false
 
 
 
@@ -1694,7 +1701,7 @@ false|false
 |[KoerperPersona](shr5-model#koerperpersona)|[ResonanzPersona](shr5-model#resonanzpersona)|
 
 **all super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[MatixConditionMonitor](shr5-model#matixconditionmonitor)|[MatrixAttributes](shr5-model#matrixattributes)|[ActiveMatixDevice](shr5-model#activematixdevice)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[GeistigeAttribute](shr5-model#geistigeattribute)|[ChrakterLimits](shr5-model#chrakterlimits)|[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[BerechneteAttribute](shr5-model#berechneteattribute)|[MatixConditionMonitor](shr5-model#matixconditionmonitor)|[MatrixAttributes](shr5-model#matrixattributes)|[ActiveMatixDevice](shr5-model#activematixdevice)| 
 
 **references**
 
@@ -1709,9 +1716,9 @@ echos|[Echo](shr5-model#echo)|true|0-*|true|
 
 ## ResonanzPersona
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![ResonanzPersona](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/ResonanzPersona.gif)|true|true
 
 
 
@@ -1735,9 +1742,9 @@ resonanzBasis|EInt|0-1|true|
 
 ## KomplexeForm
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![KomplexeForm](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/KomplexeForm.gif)|false|false
 
 
 
@@ -1762,9 +1769,9 @@ schwund|EString|0-1|true|
 
 ## PersonaKomplexForm
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![PersonaKomplexForm](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/PersonaKomplexForm.gif)|false|false
 
 
 
@@ -1790,9 +1797,9 @@ form|[KomplexeForm](shr5-model#komplexeform)|false|1-1|true|
 
 ## Sprite
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Sprite](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Sprite.gif)|false|false
 
 
 
@@ -1820,9 +1827,9 @@ initativeMod|EInt|0-1|true|
 
 ## Echo
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Echo](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Echo.gif)|false|false
 
 
 
@@ -1839,9 +1846,9 @@ false|false
 
 ## Vertrag
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Vertrag](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Vertrag.gif)|false|false
 
 
 
@@ -1858,9 +1865,9 @@ false|false
 
 ## Lifestyle
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Lifestyle](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Lifestyle.gif)|false|false
 
 
 
@@ -1888,9 +1895,9 @@ options|[LifestyleOption](shr5-model#lifestyleoption)|true|0-*|true|
 
 ## Wissensfertigkeit
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Wissensfertigkeit](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Wissensfertigkeit.gif)|false|false
 
 
 
@@ -1907,9 +1914,9 @@ false|false
 
 ## Sprachfertigkeit
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Sprachfertigkeit](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Sprachfertigkeit.gif)|false|false
 
 
 
@@ -1926,9 +1933,9 @@ false|false
 
 ## PersonaZustand
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![PersonaZustand](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/PersonaZustand.gif)|true|true
 
 
 
@@ -1949,9 +1956,9 @@ zustandGrenze|EInt|0-1|false|
 
 ## Critter
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Critter](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Critter.gif)|false|false
 
 
 
@@ -1973,9 +1980,9 @@ powers|[CritterKraft](shr5-model#critterkraft)|true|0-*|true|
 
 ## IntervallVertrag
 
-abstract | interface 
-----|----
-true|false
+icon|abstract | interface 
+---|----|----
+![IntervallVertrag](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/IntervallVertrag.gif)|true|false
 
 
 
@@ -1998,9 +2005,9 @@ faelligkeitsIntervall|EInt|0-1|true|
 
 ## Sin
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Sin](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Sin.gif)|false|false
 
 
 
@@ -2017,9 +2024,9 @@ false|false
 
 ## Lizenz
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Lizenz](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Lizenz.gif)|false|false
 
 
 
@@ -2047,9 +2054,9 @@ lizenzTraeger|[Sin](shr5-model#sin)|false|1-1|true|
 
 ## Fakeable
 
-abstract | interface 
-----|----
-true|false
+icon|abstract | interface 
+---|----|----
+![Fakeable](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Fakeable.gif)|true|false
 
 
 
@@ -2073,9 +2080,9 @@ gefaelscht|EBoolean|0-1|true|
 
 ## Steigerbar
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![Steigerbar](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Steigerbar.gif)|true|true
 
 
 
@@ -2096,9 +2103,9 @@ stufe|EInt|0-1|true|
 
 ## Erlernbar
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![Erlernbar](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Erlernbar.gif)|true|true
 
 A Tagging interface for all elements part of character advacements.
 
@@ -2111,9 +2118,9 @@ A Tagging interface for all elements part of character advacements.
 
 ## Credstick
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Credstick](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Credstick.gif)|false|false
 
 A credstick can hold money and has a transactions log.
 
@@ -2142,9 +2149,9 @@ transactionlog|[CredstickTransaction](shr5-model#credsticktransaction)|true|0-*|
 
 ## Menge
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![Menge](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Menge.gif)|true|true
 
 This interface is used to define items coming in great numbers like amunition and others.
 
@@ -2164,9 +2171,9 @@ proAnzahl|EInt|0-1|true|Defines the number of items for the cost, if the element
 
 ## Munition
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Munition](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Munition.gif)|false|false
 
 
 
@@ -2196,9 +2203,9 @@ type|[Reichweite](shr5-model#reichweite)|false|1-1|true|
 
 ## ModifikatorAttribute
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![ModifikatorAttribute](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/ModifikatorAttribute.gif)|true|true
 
 Modificator attributes are used to define additional aspects.
 
@@ -2211,9 +2218,9 @@ Modificator attributes are used to define additional aspects.
 
 ## GebundenerGeist
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![GebundenerGeist](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/GebundenerGeist.gif)|false|false
 
 
 
@@ -2237,9 +2244,9 @@ geist|[Geist](shr5-model#geist)|true|1-1|true|
 
 ## StufenPersona
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![StufenPersona](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/StufenPersona.gif)|true|true
 
 The rating defines the attribute values.
 
@@ -2268,9 +2275,9 @@ skills|[Fertigkeit](shr5-model#fertigkeit)|false|0-*|true|
 
 ## Geist
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Geist](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Geist.gif)|false|false
 
 This defines a spirit.
 
@@ -2306,9 +2313,9 @@ optionalPowers|[CritterKraft](shr5-model#critterkraft)|true|0-*|true|
 
 ## Identifiable
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![Identifiable](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Identifiable.gif)|true|true
 
 
 
@@ -2332,9 +2339,9 @@ localizations|[Localization](shr5-model#localization)|true|0-*|true|
 
 ## CredstickTransaction
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![CredstickTransaction](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/CredstickTransaction.gif)|false|false
 
 This is an entry in the log.
 
@@ -2355,9 +2362,9 @@ description|EString|1-1|true|
 
 ## Spezialisierung
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Spezialisierung](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Spezialisierung.gif)|false|false
 
 
 
@@ -2374,9 +2381,9 @@ false|false
 
 ## MatrixAttributes
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![MatrixAttributes](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/MatrixAttributes.gif)|true|true
 
 Defines the interface for all passive matix devices.
 
@@ -2400,9 +2407,9 @@ currentModus|[InterfaceModus](shr5-model#interfacemodus)|0-1|true|
 
 ## ActiveMatixDevice
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![ActiveMatixDevice](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/ActiveMatixDevice.gif)|true|true
 
 All active Matrix defice are defined thou this interface.
 
@@ -2426,9 +2433,9 @@ schleicher|EInt|0-1|false|
 
 ## Commlink
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Commlink](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Commlink.gif)|false|false
 
 This defines the complink.
 
@@ -2450,9 +2457,9 @@ storedPrograms|[BasicProgram](shr5-model#basicprogram)|true|0-*|true|The stored 
 
 ## MatixConditionMonitor
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![MatixConditionMonitor](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/MatixConditionMonitor.gif)|true|true
 
 
 
@@ -2471,9 +2478,9 @@ matrixZustandMax|EInt|0-1|false|
 
 ## Cyberdeck
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Cyberdeck](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Cyberdeck.gif)|false|false
 
 This defines the cyberdeck.
 
@@ -2507,9 +2514,9 @@ runningPrograms|[MatrixProgram](shr5-model#matrixprogram)|false|0-*|true|
 
 ## SoftwareAgent
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![SoftwareAgent](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/SoftwareAgent.gif)|false|false
 
 
 
@@ -2532,9 +2539,9 @@ rating|EInt|1-1|true|
 
 ## Host
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Host](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Host.gif)|false|false
 
 This defines a host.
 
@@ -2551,9 +2558,9 @@ This defines a host.
 
 ## CyberwareModifikatioren
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![CyberwareModifikatioren](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/CyberwareModifikatioren.gif)|true|true
 
 Collects the cyberware related modificators.
 
@@ -2578,9 +2585,9 @@ riggerInterface|EBoolean|0-1|true|
 
 ## RiggerCommandConsole
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![RiggerCommandConsole](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/RiggerCommandConsole.gif)|false|false
 
 
 
@@ -2613,9 +2620,9 @@ runningPrograms|[RiggerProgram](shr5-model#riggerprogram)|false|0-*|true|
 
 ## AutoSoft
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![AutoSoft](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/AutoSoft.gif)|false|false
 
 Defines the software for drones.
 
@@ -2645,9 +2652,9 @@ model|[Drohne](shr5-model#drohne)|false|0-1|true|
 
 ## Software
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![Software](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Software.gif)|true|true
 
 
 
@@ -2664,9 +2671,9 @@ true|true
 
 ## MatrixProgram
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![MatrixProgram](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/MatrixProgram.gif)|true|true
 
 
 
@@ -2683,9 +2690,9 @@ true|true
 
 ## Tutorsoft
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Tutorsoft](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Tutorsoft.gif)|false|false
 
 
 
@@ -2713,9 +2720,9 @@ skill|[Fertigkeit](shr5-model#fertigkeit)|false|1-1|true|
 
 ## SkillSoft
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![SkillSoft](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/SkillSoft.gif)|false|false
 
 
 
@@ -2743,9 +2750,9 @@ skill|[Fertigkeit](shr5-model#fertigkeit)|false|1-1|true|
 
 ## FahrzeugZustand
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![FahrzeugZustand](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/FahrzeugZustand.gif)|true|true
 
 
 
@@ -2764,9 +2771,9 @@ zustandMax|EInt|0-1|false|
 
 ## PersonalAreaNetwork
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![PersonalAreaNetwork](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/PersonalAreaNetwork.gif)|false|false
 
 
 
@@ -2791,9 +2798,9 @@ master|[MatrixDevice](shr5-model#matrixdevice)|false|1-1|true|
 
 ## BasicProgram
 
-abstract | interface 
-----|----
-true|false
+icon|abstract | interface 
+---|----|----
+![BasicProgram](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/BasicProgram.gif)|true|false
 
 
 
@@ -2810,9 +2817,9 @@ true|false
 
 ## Datasoft
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Datasoft](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Datasoft.gif)|false|false
 
 
 
@@ -2834,9 +2841,9 @@ skill|[Wissensfertigkeit](shr5-model#wissensfertigkeit)|false|1-1|true|
 
 ## AbstractMatrixDevice
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![AbstractMatrixDevice](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/AbstractMatrixDevice.gif)|true|true
 
 
 
@@ -2859,9 +2866,9 @@ deviceRating|EInt|1-1|true|
 
 ## ConsumerSoft
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![ConsumerSoft](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/ConsumerSoft.gif)|false|false
 
 
 
@@ -2884,9 +2891,9 @@ type|[ProgramType](shr5-model#programtype)|0-1|true|
 
 ## RiggerProgram
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![RiggerProgram](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/RiggerProgram.gif)|true|true
 
 
 
@@ -2903,9 +2910,9 @@ true|true
 
 ## MatrixDevice
 
-abstract | interface 
-----|----
-true|true
+icon|abstract | interface 
+---|----|----
+![MatrixDevice](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/MatrixDevice.gif)|true|true
 
 
 
@@ -2927,9 +2934,9 @@ pan|[PersonalAreaNetwork](shr5-model#personalareanetwork)|true|0-1|true|
 
 ## CommonProgram
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![CommonProgram](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/CommonProgram.gif)|false|false
 
 
 
@@ -2952,9 +2959,9 @@ programType|[MatrixProgramType](shr5-model#matrixprogramtype)|0-1|true|
 
 ## WeaponMount
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![WeaponMount](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/WeaponMount.gif)|false|false
 
 
 
@@ -2976,9 +2983,9 @@ weapon|[AbstaktWaffe](shr5-model#abstaktwaffe)|true|1-1|true|
 
 ## LifestyleOption
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![LifestyleOption](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/LifestyleOption.gif)|false|false
 
 
 
@@ -2995,9 +3002,9 @@ false|false
 
 ## PercentLifestyleOption
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![PercentLifestyleOption](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/PercentLifestyleOption.gif)|false|false
 
 The werValue ist interpreted as percent value so the wert is wertContainer * wertValue/100.
 
@@ -3014,9 +3021,9 @@ The werValue ist interpreted as percent value so the wert is wertContainer * wer
 
 ## Localization
 
-abstract | interface 
-----|----
-false|false
+icon|abstract | interface 
+---|----|----
+![Localization](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Localization.gif)|false|false
 
 
 
@@ -3030,6 +3037,186 @@ local|EString|1-1|true|
 name|EString|1-1|true|
 page|EInt|0-1|true|
 
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## BerechneteAttribute
+
+icon|abstract | interface 
+---|----|----
+![BerechneteAttribute](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/BerechneteAttribute.gif)|true|true
+
+Contains the calculatetd derived attributes like composure. Attribute only testst for example.
+
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+errinerungsvermoegen|EInt|1-1|false|The memory.
+menschenkenntnis|EInt|1-1|false|The Judge Intentions.
+selbstbeherrschung|EInt|1-1|false|The Composure.
+
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## MagischeStufe
+
+icon|abstract | interface 
+---|----|----
+![MagischeStufe](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/MagischeStufe.gif)|true|true
+
+This is the basic magical rating class.
+
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+stufe|EInt|0-1|true|
+
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## Fokus
+
+icon|abstract | interface 
+---|----|----
+![Fokus](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Fokus.gif)|true|true
+
+The fokus has binding costs.
+
+**direct super types :**
+|[MagischeStufe](shr5-model#magischestufe)|[Erlernbar](shr5-model#erlernbar)|
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+bindungskosten|EInt|1-1|false|The memory.
+
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## AbstraktFokus
+
+icon|abstract | interface 
+---|----|----
+![AbstraktFokus](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/AbstraktFokus.gif)|true|false
+
+
+
+**direct super types :**
+|[Fokus](shr5-model#fokus)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|
+
+**all super types :**
+|[MagischeStufe](shr5-model#magischestufe)|[Erlernbar](shr5-model#erlernbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)| 
+
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## QiFokus
+
+icon|abstract | interface 
+---|----|----
+![QiFokus](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/QiFokus.gif)|false|false
+
+
+
+**direct super types :**
+|[AbstraktFokus](shr5-model#abstraktfokus)|
+
+**all super types :**
+|[MagischeStufe](shr5-model#magischestufe)|[Erlernbar](shr5-model#erlernbar)|[Fokus](shr5-model#fokus)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)| 
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+power|[KiKraft](shr5-model#kikraft)|true|1-1|true|
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## WaffenFokus
+
+icon|abstract | interface 
+---|----|----
+![WaffenFokus](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/WaffenFokus.gif)|false|false
+
+
+
+**direct super types :**
+|[Nahkampfwaffe](shr5-model#nahkampfwaffe)|[Fokus](shr5-model#fokus)|
+
+**all super types :**
+|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[AbstaktWaffe](shr5-model#abstaktwaffe)|[MagischeStufe](shr5-model#magischestufe)|[Erlernbar](shr5-model#erlernbar)| 
+
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## MagieFokus
+
+icon|abstract | interface 
+---|----|----
+![MagieFokus](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/MagieFokus.gif)|false|false
+
+
+
+**direct super types :**
+|[AbstraktFokus](shr5-model#abstraktfokus)|
+
+**all super types :**
+|[MagischeStufe](shr5-model#magischestufe)|[Erlernbar](shr5-model#erlernbar)|[Fokus](shr5-model#fokus)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)| 
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+bindungsFaktor|EInt|1-1|true|
+
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## FokusBinding
+
+icon|abstract | interface 
+---|----|----
+![FokusBinding](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/FokusBinding.gif)|false|false
+
+This represent an binding to a fokus.
+
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+active|EBoolean|0-1|true|
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+fokus|[Fokus](shr5-model#fokus)|false|1-1|true|
 
 
 
