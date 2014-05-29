@@ -50,9 +50,10 @@ The complete list of all EClasses in this package.
 
 ## ManagedCharacter
 
-abstract | interface 
-----|----
-true|false
+   |
+---|
+Abstract|	
+
 
 the managed chracter contains the mudan parts of a character.
 
@@ -91,9 +92,10 @@ generatorSrc|[CharacterGenerator](shr5management-model#charactergenerator)|true|
 
 ## CharacterGeneratorSystem
 
-abstract | interface 
-----|----
-true|false
+   |
+---|
+Abstract|	
+
 
 The basic character generator system defines the advacements system.
 
@@ -118,9 +120,10 @@ additionalConstrains|[QuellenConstrain](shr5management-model#quellenconstrain)|t
 
 ## PrioritySystem
 
-abstract | interface 
-----|----
-true|false
+   |
+---|
+Abstract|	
+
 
 The priority system collects a set of generation options.
 
@@ -148,9 +151,10 @@ priorities|[PriorityCategorie](shr5management-model#prioritycategorie)|true|0-*|
 
 ## NonPlayerCharacter
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![NonPlayerCharacter](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/NonPlayerCharacter.gif)Concrete|
+
 
 Is used to define npcs.
 
@@ -165,9 +169,10 @@ Is used to define npcs.
 
 ## Changes
 
-abstract | interface 
-----|----
-true|false
+   |
+---|
+Abstract|	
+
 
 Keeps track of the changes the character does.
 
@@ -199,9 +204,10 @@ applyChanges|
 
 ## KarmaGaint
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![KarmaGaint](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/KarmaGaint.gif)Concrete|
+
 
 Simply collects the karma gaint by the character.
 
@@ -222,9 +228,10 @@ karma|EInt|1-1|true|
 
 ## FreeStyle
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![FreeStyle](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/FreeStyle.gif)Concrete|
+
 
 The freestyle system has not values, as the generator has no constrains.
 
@@ -241,9 +248,10 @@ The freestyle system has not values, as the generator has no constrains.
 
 ## PriorityCategorie
 
-abstract | interface 
-----|----
-true|false
+   |
+---|
+Abstract|	
+
 
 This is the basic categories. They can be used to define a priotity or a cost for an option.
 
@@ -263,9 +271,10 @@ cost|EInt|0-1|true|
 
 ## Shr5System
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![Shr5System](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Shr5System.gif)Concrete|
+
 
 The shr5System describes the values of the different rule factors. 
 This is the main description of the character generator system for shr5.
@@ -301,9 +310,10 @@ boundSprititServiceCost|EInt|0-1|true|THis is the cost for a service of a bound 
 
 ## MetaType
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![MetaType](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/MetaType.gif)Concrete|
+
 
 The generator system option for  a species.
 
@@ -334,9 +344,10 @@ calcSpecialPointsSpend|
 
 ## Attributes
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![Attributes](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Attributes.gif)Concrete|
+
 
 
 
@@ -362,9 +373,10 @@ calcAttributesSpend|
 
 ## Skill
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![Skill](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Skill.gif)Concrete|
+
 
 
 
@@ -394,9 +406,10 @@ calcKnowledgeSkillPoints|
 
 ## Resourcen
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![Resourcen](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Resourcen.gif)Concrete|
+
 
 
 
@@ -422,9 +435,10 @@ calcResourceSpend|
 
 ## SpecialType
 
-abstract | interface 
-----|----
-true|false
+   |
+---|
+Abstract|	
+
 
 
 
@@ -458,9 +472,10 @@ calcSkillsSpend|
 
 ## Technomancer
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![Technomancer](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Technomancer.gif)Concrete|
+
 
 The generator system option for a Technomanager.
 
@@ -489,9 +504,10 @@ calcComplexFormsSpend|
 
 ## Spellcaster
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![Spellcaster](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Spellcaster.gif)Concrete|
+
 
 The generator system option for a spellcaster like magivcan or mystc adept.
 
@@ -519,9 +535,10 @@ calcSpellPointsSpend|
 
 ## Adept
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![Adept](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Adept.gif)Concrete|
+
 
 The generator system option for a ki adept.
 
@@ -549,9 +566,10 @@ calcPowerPointsSpend|
 
 ## CharacterGenerator
 
-abstract | interface 
-----|----
-true|false
+   |
+---|
+Abstract|	
+
 
 This is the basic character generator.
 
@@ -579,9 +597,10 @@ selectedGroup|[CharacterGroup](shr5management-model#charactergroup)|false|1-1|tr
 
 ## FreeStyleGenerator
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![FreeStyleGenerator](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/FreeStyleGenerator.gif)Concrete|
+
 
 
 
@@ -604,9 +623,10 @@ selectedType|[EClass](ecore-model#eclass)|false|0-1|true|
 
 ## Shr5Generator
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![Shr5Generator](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Shr5Generator.gif)Concrete|
+
 
 This is the core rule generator.
 
@@ -668,9 +688,10 @@ hasSpendAllPowerPoints|
 
 ## AttributeChange
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![AttributeChange](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/AttributeChange.gif)Concrete|
+
 
 This change defines an attribute change.
 
@@ -692,9 +713,10 @@ attibute|[EAttribute](ecore-model#eattribute)|false|0-1|true|
 
 ## PlayerCharacter
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![PlayerCharacter](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/PlayerCharacter.gif)Concrete|
+
 
 
 
@@ -709,9 +731,10 @@ false|false
 
 ## Mudan
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![Mudan](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Mudan.gif)Concrete|
+
 
 The generator system option for a simple mudan character.
 
@@ -728,9 +751,10 @@ The generator system option for a simple mudan character.
 
 ## CharacterGroup
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![CharacterGroup](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/CharacterGroup.gif)Concrete|
+
 
 The character group us used to contains the characters.
 
@@ -750,9 +774,10 @@ members|[ManagedCharacter](shr5management-model#managedcharacter)|true|0-*|true|
 
 ## Connection
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![Connection](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Connection.gif)Concrete|
+
 
 A connection refers to a managed character and has the loy and influence value.
 
@@ -777,9 +802,10 @@ character|[ManagedCharacter](shr5management-model#managedcharacter)|false|1-1|tr
 
 ## PersonaChange
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![PersonaChange](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/PersonaChange.gif)Concrete|
+
 
 
 
@@ -801,9 +827,10 @@ changeable|[Erlernbar](shr5-model#erlernbar)|false|1-1|true|
 
 ## PersonaValueChange
 
-abstract | interface 
-----|----
-true|false
+   |
+---|
+Abstract|	
+
 
 
 
@@ -825,9 +852,10 @@ to|EInt|1-1|true|
 
 ## GeneratorStateToEStringMapEntry
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![GeneratorStateToEStringMapEntry](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/GeneratorStateToEStringMapEntry.gif)Concrete|
+
 
 
 
@@ -847,9 +875,10 @@ value|EString|1-1|true|
 
 ## Advancement
 
-abstract | interface 
-----|----
-true|false
+   |
+---|
+Abstract|	
+
 
 
 
@@ -868,9 +897,10 @@ karmaFactor|EInt|1-1|true|
 
 ## IncreaseCharacterPart
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![IncreaseCharacterPart](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/IncreaseCharacterPart.gif)Concrete|
+
 
 The type is defined by the eclass of the persona part and need to be a Erlernbar or an attribute.
 
@@ -890,9 +920,10 @@ type|[EClass](ecore-model#eclass)|false|1-1|true|
 
 ## LifestyleToStartMoney
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![LifestyleToStartMoney](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/LifestyleToStartMoney.gif)Concrete|
+
 
 
 
@@ -917,9 +948,10 @@ lifeStyles|[Lifestyle](shr5-model#lifestyle)|false|0-*|true|
 
 ## GruntGroup
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![GruntGroup](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/GruntGroup.gif)Concrete|
+
 
 This is a grunt group.
 
@@ -946,9 +978,10 @@ leader|[GruntMembers](shr5management-model#gruntmembers)|true|1-1|true|
 
 ## GruntMembers
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![GruntMembers](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/GruntMembers.gif)Concrete|
+
 
 This decribes the members of a grunt group. So this defines a group of simular characters.
 
@@ -972,9 +1005,10 @@ nsc|[NonPlayerCharacter](shr5management-model#nonplayercharacter)|false|1-1|true
 
 ## PlayerManagement
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![PlayerManagement](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/PlayerManagement.gif)Concrete|
+
 
 The player management comtaints character groups and generators.
 
@@ -996,9 +1030,10 @@ entries|[PlayerManagement](shr5management-model#playermanagement)|true|0-*|true|
 
 ## GamemasterManagement
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![GamemasterManagement](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/GamemasterManagement.gif)Concrete|
+
 
 The gemmaster manager contains more stuff only interessting for gamemaster.
 
@@ -1020,9 +1055,10 @@ grunts|[GruntGroup](shr5management-model#gruntgroup)|true|0-*|true|
 
 ## CharacterAdvancementSystem
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![CharacterAdvancementSystem](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/CharacterAdvancementSystem.gif)Concrete|
+
 
 
 
@@ -1042,9 +1078,10 @@ characterAdvancements|[Advancement](shr5management-model#advancement)|true|0-*|t
 
 ## Shr5RuleGenerator
 
-abstract | interface 
-----|----
-true|false
+   |
+---|
+Abstract|	
+
 
 The shr5 rule generator collects the main rules for all character generation.
 
@@ -1074,9 +1111,10 @@ hasNoConstrainVoilation|No attribute over the defined species max value. There c
 
 ## Shr5KarmaGenerator
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![Shr5KarmaGenerator](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Shr5KarmaGenerator.gif)Concrete|
+
 
 The karma generator supports only two choises, one for the meta type and another for the persona type. All other changes are direcly handled throu karama.
 
@@ -1114,9 +1152,10 @@ hasSpendAllKarmaPoints|Checks if all karma points are spended.
 
 ## QuellenConstrain
 
-abstract | interface 
-----|----
-false|false
+   |
+---|
+![QuellenConstrain](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/QuellenConstrain.gif)Concrete|
+
 
 Defines a constrain for the source element by holding a list of other elements and an constrain type.
 
