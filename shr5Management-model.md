@@ -50,7 +50,7 @@ The complete list of all EClasses in this package.
 
 ## ManagedCharacter
 
-   |
+ kind  |
 ---|
 Abstract|	
 
@@ -92,7 +92,7 @@ generatorSrc|[CharacterGenerator](shr5management-model#charactergenerator)|true|
 
 ## CharacterGeneratorSystem
 
-   |
+ kind  |
 ---|
 Abstract|	
 
@@ -120,7 +120,7 @@ additionalConstrains|[QuellenConstrain](shr5management-model#quellenconstrain)|t
 
 ## PrioritySystem
 
-   |
+ kind  |
 ---|
 Abstract|	
 
@@ -151,9 +151,9 @@ priorities|[PriorityCategorie](shr5management-model#prioritycategorie)|true|0-*|
 
 ## NonPlayerCharacter
 
-   |
+ kind  |
 ---|
-![NonPlayerCharacter](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/NonPlayerCharacter.gif)Concrete|
+![NonPlayerCharacter](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/NonPlayerCharacter.gif) Concrete|
 
 
 Is used to define npcs.
@@ -169,7 +169,7 @@ Is used to define npcs.
 
 ## Changes
 
-   |
+ kind  |
 ---|
 Abstract|	
 
@@ -204,9 +204,9 @@ applyChanges|
 
 ## KarmaGaint
 
-   |
+ kind  |
 ---|
-![KarmaGaint](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/KarmaGaint.gif)Concrete|
+![KarmaGaint](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/KarmaGaint.gif) Concrete|
 
 
 Simply collects the karma gaint by the character.
@@ -228,9 +228,9 @@ karma|EInt|1-1|true|
 
 ## FreeStyle
 
-   |
+ kind  |
 ---|
-![FreeStyle](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/FreeStyle.gif)Concrete|
+![FreeStyle](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/FreeStyle.gif) Concrete|
 
 
 The freestyle system has not values, as the generator has no constrains.
@@ -248,7 +248,7 @@ The freestyle system has not values, as the generator has no constrains.
 
 ## PriorityCategorie
 
-   |
+ kind  |
 ---|
 Abstract|	
 
@@ -271,9 +271,9 @@ cost|EInt|0-1|true|
 
 ## Shr5System
 
-   |
+ kind  |
 ---|
-![Shr5System](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Shr5System.gif)Concrete|
+![Shr5System](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Shr5System.gif) Concrete|
 
 
 The shr5System describes the values of the different rule factors. 
@@ -310,9 +310,9 @@ boundSprititServiceCost|EInt|0-1|true|THis is the cost for a service of a bound 
 
 ## MetaType
 
-   |
+ kind  |
 ---|
-![MetaType](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/MetaType.gif)Concrete|
+![MetaType](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/MetaType.gif) Concrete|
 
 
 The generator system option for  a species.
@@ -344,9 +344,9 @@ calcSpecialPointsSpend|
 
 ## Attributes
 
-   |
+ kind  |
 ---|
-![Attributes](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Attributes.gif)Concrete|
+![Attributes](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Attributes.gif) Concrete|
 
 
 
@@ -373,9 +373,9 @@ calcAttributesSpend|
 
 ## Skill
 
-   |
+ kind  |
 ---|
-![Skill](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Skill.gif)Concrete|
+![Skill](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Skill.gif) Concrete|
 
 
 
@@ -406,9 +406,9 @@ calcKnowledgeSkillPoints|
 
 ## Resourcen
 
-   |
+ kind  |
 ---|
-![Resourcen](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Resourcen.gif)Concrete|
+![Resourcen](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Resourcen.gif) Concrete|
 
 
 
@@ -435,7 +435,7 @@ calcResourceSpend|
 
 ## SpecialType
 
-   |
+ kind  |
 ---|
 Abstract|	
 
@@ -472,9 +472,9 @@ calcSkillsSpend|
 
 ## Technomancer
 
-   |
+ kind  |
 ---|
-![Technomancer](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Technomancer.gif)Concrete|
+![Technomancer](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Technomancer.gif) Concrete|
 
 
 The generator system option for a Technomanager.
@@ -504,9 +504,9 @@ calcComplexFormsSpend|
 
 ## Spellcaster
 
-   |
+ kind  |
 ---|
-![Spellcaster](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Spellcaster.gif)Concrete|
+![Spellcaster](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Spellcaster.gif) Concrete|
 
 
 The generator system option for a spellcaster like magivcan or mystc adept.
@@ -535,9 +535,9 @@ calcSpellPointsSpend|
 
 ## Adept
 
-   |
+ kind  |
 ---|
-![Adept](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Adept.gif)Concrete|
+![Adept](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Adept.gif) Concrete|
 
 
 The generator system option for a ki adept.
@@ -566,7 +566,7 @@ calcPowerPointsSpend|
 
 ## CharacterGenerator
 
-   |
+ kind  |
 ---|
 Abstract|	
 
@@ -597,9 +597,9 @@ selectedGroup|[CharacterGroup](shr5management-model#charactergroup)|false|1-1|tr
 
 ## FreeStyleGenerator
 
-   |
+ kind  |
 ---|
-![FreeStyleGenerator](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/FreeStyleGenerator.gif)Concrete|
+![FreeStyleGenerator](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/FreeStyleGenerator.gif) Concrete|
 
 
 
@@ -623,9 +623,9 @@ selectedType|[EClass](ecore-model#eclass)|false|0-1|true|
 
 ## Shr5Generator
 
-   |
+ kind  |
 ---|
-![Shr5Generator](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Shr5Generator.gif)Concrete|
+![Shr5Generator](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Shr5Generator.gif) Concrete|
 
 
 This is the core rule generator.
@@ -688,9 +688,9 @@ hasSpendAllPowerPoints|
 
 ## AttributeChange
 
-   |
+ kind  |
 ---|
-![AttributeChange](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/AttributeChange.gif)Concrete|
+![AttributeChange](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/AttributeChange.gif) Concrete|
 
 
 This change defines an attribute change.
@@ -713,9 +713,9 @@ attibute|[EAttribute](ecore-model#eattribute)|false|0-1|true|
 
 ## PlayerCharacter
 
-   |
+ kind  |
 ---|
-![PlayerCharacter](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/PlayerCharacter.gif)Concrete|
+![PlayerCharacter](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/PlayerCharacter.gif) Concrete|
 
 
 
@@ -731,9 +731,9 @@ attibute|[EAttribute](ecore-model#eattribute)|false|0-1|true|
 
 ## Mudan
 
-   |
+ kind  |
 ---|
-![Mudan](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Mudan.gif)Concrete|
+![Mudan](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Mudan.gif) Concrete|
 
 
 The generator system option for a simple mudan character.
@@ -751,9 +751,9 @@ The generator system option for a simple mudan character.
 
 ## CharacterGroup
 
-   |
+ kind  |
 ---|
-![CharacterGroup](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/CharacterGroup.gif)Concrete|
+![CharacterGroup](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/CharacterGroup.gif) Concrete|
 
 
 The character group us used to contains the characters.
@@ -774,9 +774,9 @@ members|[ManagedCharacter](shr5management-model#managedcharacter)|true|0-*|true|
 
 ## Connection
 
-   |
+ kind  |
 ---|
-![Connection](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Connection.gif)Concrete|
+![Connection](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Connection.gif) Concrete|
 
 
 A connection refers to a managed character and has the loy and influence value.
@@ -802,9 +802,9 @@ character|[ManagedCharacter](shr5management-model#managedcharacter)|false|1-1|tr
 
 ## PersonaChange
 
-   |
+ kind  |
 ---|
-![PersonaChange](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/PersonaChange.gif)Concrete|
+![PersonaChange](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/PersonaChange.gif) Concrete|
 
 
 
@@ -827,7 +827,7 @@ changeable|[Erlernbar](shr5-model#erlernbar)|false|1-1|true|
 
 ## PersonaValueChange
 
-   |
+ kind  |
 ---|
 Abstract|	
 
@@ -852,9 +852,9 @@ to|EInt|1-1|true|
 
 ## GeneratorStateToEStringMapEntry
 
-   |
+ kind  |
 ---|
-![GeneratorStateToEStringMapEntry](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/GeneratorStateToEStringMapEntry.gif)Concrete|
+![GeneratorStateToEStringMapEntry](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/GeneratorStateToEStringMapEntry.gif) Concrete|
 
 
 
@@ -875,7 +875,7 @@ value|EString|1-1|true|
 
 ## Advancement
 
-   |
+ kind  |
 ---|
 Abstract|	
 
@@ -897,9 +897,9 @@ karmaFactor|EInt|1-1|true|
 
 ## IncreaseCharacterPart
 
-   |
+ kind  |
 ---|
-![IncreaseCharacterPart](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/IncreaseCharacterPart.gif)Concrete|
+![IncreaseCharacterPart](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/IncreaseCharacterPart.gif) Concrete|
 
 
 The type is defined by the eclass of the persona part and need to be a Erlernbar or an attribute.
@@ -920,9 +920,9 @@ type|[EClass](ecore-model#eclass)|false|1-1|true|
 
 ## LifestyleToStartMoney
 
-   |
+ kind  |
 ---|
-![LifestyleToStartMoney](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/LifestyleToStartMoney.gif)Concrete|
+![LifestyleToStartMoney](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/LifestyleToStartMoney.gif) Concrete|
 
 
 
@@ -948,9 +948,9 @@ lifeStyles|[Lifestyle](shr5-model#lifestyle)|false|0-*|true|
 
 ## GruntGroup
 
-   |
+ kind  |
 ---|
-![GruntGroup](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/GruntGroup.gif)Concrete|
+![GruntGroup](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/GruntGroup.gif) Concrete|
 
 
 This is a grunt group.
@@ -978,9 +978,9 @@ leader|[GruntMembers](shr5management-model#gruntmembers)|true|1-1|true|
 
 ## GruntMembers
 
-   |
+ kind  |
 ---|
-![GruntMembers](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/GruntMembers.gif)Concrete|
+![GruntMembers](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/GruntMembers.gif) Concrete|
 
 
 This decribes the members of a grunt group. So this defines a group of simular characters.
@@ -1005,9 +1005,9 @@ nsc|[NonPlayerCharacter](shr5management-model#nonplayercharacter)|false|1-1|true
 
 ## PlayerManagement
 
-   |
+ kind  |
 ---|
-![PlayerManagement](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/PlayerManagement.gif)Concrete|
+![PlayerManagement](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/PlayerManagement.gif) Concrete|
 
 
 The player management comtaints character groups and generators.
@@ -1030,9 +1030,9 @@ entries|[PlayerManagement](shr5management-model#playermanagement)|true|0-*|true|
 
 ## GamemasterManagement
 
-   |
+ kind  |
 ---|
-![GamemasterManagement](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/GamemasterManagement.gif)Concrete|
+![GamemasterManagement](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/GamemasterManagement.gif) Concrete|
 
 
 The gemmaster manager contains more stuff only interessting for gamemaster.
@@ -1055,9 +1055,9 @@ grunts|[GruntGroup](shr5management-model#gruntgroup)|true|0-*|true|
 
 ## CharacterAdvancementSystem
 
-   |
+ kind  |
 ---|
-![CharacterAdvancementSystem](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/CharacterAdvancementSystem.gif)Concrete|
+![CharacterAdvancementSystem](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/CharacterAdvancementSystem.gif) Concrete|
 
 
 
@@ -1078,7 +1078,7 @@ characterAdvancements|[Advancement](shr5management-model#advancement)|true|0-*|t
 
 ## Shr5RuleGenerator
 
-   |
+ kind  |
 ---|
 Abstract|	
 
@@ -1111,9 +1111,9 @@ hasNoConstrainVoilation|No attribute over the defined species max value. There c
 
 ## Shr5KarmaGenerator
 
-   |
+ kind  |
 ---|
-![Shr5KarmaGenerator](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Shr5KarmaGenerator.gif)Concrete|
+![Shr5KarmaGenerator](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Shr5KarmaGenerator.gif) Concrete|
 
 
 The karma generator supports only two choises, one for the meta type and another for the persona type. All other changes are direcly handled throu karama.
@@ -1152,9 +1152,9 @@ hasSpendAllKarmaPoints|Checks if all karma points are spended.
 
 ## QuellenConstrain
 
-   |
+ kind  |
 ---|
-![QuellenConstrain](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/QuellenConstrain.gif)Concrete|
+![QuellenConstrain](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/QuellenConstrain.gif) Concrete|
 
 
 Defines a constrain for the source element by holding a list of other elements and an constrain type.
