@@ -22,4 +22,5 @@ The [chummer](https://github.com/finsterdexter/chummer2) project seems to be dis
 ![client-gui1](wiki-images/images/character.png)
 There are several customized editors to edit the resources.
 ![client-gui1](wiki-images/images/fwgui.png)
+
 ![cyberdeck](wiki-images/images/cyberdeck-1.png)
