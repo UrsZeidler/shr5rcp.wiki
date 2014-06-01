@@ -7,7 +7,7 @@ For now it contains :
 * [editors](editing) for the resources objects
 * shadowrun 5 character generator after the core rule book 
 * a simple character sheet
-* grunt editor and sheet
+* [grunt editor](Using the application#grunts) and sheet
 * various [text exports](m2t) like svg or phpB
 
 A small german instruction : [kurz übersicht](kurz-übersicht)
