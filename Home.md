@@ -3,9 +3,9 @@
 Shr5rcp stand for shadowrun 5.0 rich client platform, it is client based software to created and manage shadowrun characters and all the resources describe in the sorcebooks. Shadowrun is a pen and paper rpg ([http://www.shadowruntabletop.com/](http://www.shadowruntabletop.com/))
 
 For now it contains :
-* karma based character generator
+* [karma based](Using the application#the-shr5-karma-based-generator) character generator
 * [editors](editing) for the resources objects
-* shadowrun 5 character generator after the core rule book 
+* [shadowrun 5 character generator](Using the application#shr5-core-rule-generator) after the core rule book 
 * a simple character sheet
 * [grunt editor](Using the application#grunts) and sheet
 * various [text exports](m2t) like svg or phpB
