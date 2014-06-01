@@ -12,6 +12,8 @@ For now it contains :
 
 A small german instruction : [kurz übersicht](kurz-übersicht)
 
+Also checkout the [constitution section](Building and development#contributing).
+
 see the upcoming and past changes : [changelog](https://github.com/UrsZeidler/shr5rcp/blob/master/build/etc/ChangeLog)
 
 [[wiki-images/images/editor-examples.png]]
