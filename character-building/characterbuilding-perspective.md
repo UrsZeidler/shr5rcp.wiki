@@ -8,6 +8,7 @@ The character building perspective has no model explorer and shows instead at th
 
 ![wizard](wiki-images/images/open-perspective.png)
   
+The default perspective with the model explorer is the **shadowrun resource** perspective.
 
 ## validation view
 
