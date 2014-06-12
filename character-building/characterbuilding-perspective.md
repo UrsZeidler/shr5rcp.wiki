@@ -1,6 +1,8 @@
 # character building perspective
 
-The character building perspective has no model explorer and shows instead at the bottom the validation view in which all rule violations for the active character generator editor. 
+The character building perspective has no model explorer and shows instead at the bottom the validation view in which all rule violations for the active character generator editor are displayed. 
+
+![wizard-finished](wiki-images/images/wizardGeneratorFinished.png)
 
  You can switch the perspectives as you like with the **show perspective** in the  **windows** menu.
 
@@ -11,7 +13,7 @@ The character building perspective has no model explorer and shows instead at th
 
 The validation view get updated when the character changes you can flip the editor pages to change the character as you like and see the actual rule violations. 
 
-
+![wizard](wiki-images/images/validation-view.png)
 
 # character generator wizard
 
