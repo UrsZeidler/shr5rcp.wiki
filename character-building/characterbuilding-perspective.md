@@ -12,7 +12,7 @@ The default perspective with the model explorer is the **shadowrun resource** pe
 
 ## validation view
 
-The validation view get updated when the character changes you can flip the editor pages to change the character as you like and see the actual rule violations. 
+The validation view get updated when the character changes you can flip the editor pages to change the character as you like and see the actual rule violations. It displays the generator name and the list of violations you need to satisfy.
 
 ![wizard](wiki-images/images/validation-view.png)
 
