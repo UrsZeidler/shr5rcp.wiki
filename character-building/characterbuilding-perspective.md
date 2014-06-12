@@ -27,5 +27,6 @@ After selecting the container, the group and the rule system you are ready to fi
  
 The new generator will be opened, if you not already in the character building perspective you will be ask for it unless set otherwise.
 
-![wizard](wiki-images/images/wizardGeneratorFinished.png)
+![wizard-finished](wiki-images/images/wizardGeneratorFinished.png)
+
 
