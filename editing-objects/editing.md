@@ -19,6 +19,8 @@ It's all about resources. The resources and the resource set are the main concep
 
 You save the resource set back to the disk by using the save button on the to of the explorer tree or the **save project** menu. ![model-explorer](wiki-images/images/model-explorer.png).
 
+To fast open a generator or character you can use the **Open generator object** and the **Open Managed Character** in the **Character** menu.
+
 
 ## editing objects
 
