@@ -1,6 +1,6 @@
 # Dependencies
 
-As the software is an eclipse product you need to download unpack the software for your system and start the application, you will need to have **java** installed.
+As the software is an eclipse product you need to download unpack the software for your system and start the application, you will need to have **java** installed on your machine not just as a browser addon. This can be found here: [Java JRE](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html).
 * supported are currently linux 32/64, win32/64 and macOS
 * zip to unpack
 * java at least 1.6
