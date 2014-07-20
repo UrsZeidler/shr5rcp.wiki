@@ -14,7 +14,10 @@ depending on your operating system you need to start the **run_shr** or **run_sh
 
 From here you can refer the [[Using the application]] document.
 
-If you want to change language of the application (currently supported are English and German) to be different from your system setting, you could change the setting by adding the -nl <local> start parameter to your program starter.
+If you want to change language of the application (currently supported are English and German) to be different from your system setting, you could change the setting by adding the -nl <local>(de|en) start parameter to your program starter or the __run_shr.ini__ 
+as 
+    -nl 
+    en
 
 
 
