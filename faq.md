@@ -20,6 +20,16 @@ displaying the installation details and
 You could also simply get the log file for your self it is located at **shr_workspace/.metadata/.plugins/org.eclipse.ui.workbench/log**.
 
 
+Q : The link to the updates site, http://urszeidler.github.io/shr5rcp/shr5updatesite/ gives me a 404.
+
+A : Yes, of course it does ;)
+It is a p2 update site. [Equinox_p2](http://wiki.eclipse.org/Equinox_p2) there is nothing you want except you are a p2.director.
+If you want to download the ziped update site it is available in the releases , if you want just update the software you can use the "check for updates" action which will query the update site.
+
+Or you can add new update sites with the "install new software" action. See [update-site](update-site) ..
+
+
+
 ## using the application
 
 Q: I am having trouble when it comes to cyberware. It doesn't seem to calculate essence reduction properly, and I can't find a way to change the grade of cyberware. I've looked through the wiki, but cannot find any help. Not sure whether it's a user issue or just something that is still being developed.
