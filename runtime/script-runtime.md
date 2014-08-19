@@ -14,7 +14,7 @@ In combat the time tracking is disabled but a combat turn counts as 3 seconds as
 
 ## combat view
 
-When it gets nasty and the combat starts the perspective changed a bit. After selecting the combatants the initiative roll is done and displayed as dialog, as play normally want to throw their own dices all ini result are changeable.
+When it gets nasty and the combat starts the perspective changed a bit. After selecting the combatants the initiative roll is done and displayed as dialog, as player normally want to throw their own dices all ini result are changeable. (seize)
 
 ![combat start](wiki-images/images/combat-start.png)
 
