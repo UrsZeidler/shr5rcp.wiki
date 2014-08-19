@@ -3,9 +3,19 @@
 You can play the script with you favored player characters.
 
 
-## runime view
+## runtime view
+
+The runtime view displays the current placement. All the notes, the time and the characters. As this is a gamemaster tool, in the action section you can probe a character, start a combat or switch to a next placement.
+You can also start the time tracking if you want to keep track of the game time. You can change the time factor, when a game minute is not like a real minute.
+
+![runtime-1](wiki-images/images/runtime-placement-1.png)
+
+In combat the time tracking is disabled but a combat turn counts as 3 seconds as defined in the crb.
 
 ## combat view
 
+When it gets nasty and the combat starts the perspective changed a bit. After selecting the combatants the initiative roll is done and displayed as dialog, as play normally want to throw their own dices all ini result are changeable.
 
+![combat start](wiki-images/images/combat-start.png)
 
+![combat start](wiki-images/images/combat-view-1.png)
