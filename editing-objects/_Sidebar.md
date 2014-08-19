@@ -15,6 +15,9 @@ using :
 	* [importing/exporting resources](editing#importing-exporting-resources)
 		* [exporting](editing#exporting)
 		* [importing](editing#importing)
+* [[script-editing]]
+* [[script-runtime]]
+* [[characterbuilding-perspective]]
 * [[faq]]
 
 development :

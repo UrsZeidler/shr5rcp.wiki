@@ -35,6 +35,8 @@ using :
 	* [importing/exporting resources](editing#importing-exporting-resources)
 		* [exporting](editing#exporting)
 		* [importing](editing#importing)
+* [[script-editing]]
+* [[script-runtime]]
 * [[characterbuilding-perspective]]
 	* [validation-view](characterbuilding-perspective#validation-view)
 	* [character generator wizard](characterbuilding-perspective#character-generator-wizard)
