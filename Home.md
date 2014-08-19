@@ -3,6 +3,7 @@
 Shr5rcp stand for shadowrun 5.0 rich client platform, it is client based software to created and manage shadowrun characters and all the resources describe in the sorcebooks. Shadowrun is a pen and paper rpg ([http://www.shadowruntabletop.com/](http://www.shadowruntabletop.com/))
 
 For now it contains :
+* [a runtime](script-runtime) a script and combat view let you use all stuff, making probes manages combat turns etc.
 * [karma based](Using the application#the-shr5-karma-based-generator) character generator
 * [editors](editing) for the resources objects
 * [shadowrun 5 character generator](Using the application#shr5-core-rule-generator) after the core rule book 
@@ -16,8 +17,11 @@ Also checkout the [contributing section](Building and development#contributing).
 
 see the upcoming and past changes : [changelog](https://github.com/UrsZeidler/shr5rcp/blob/master/build/etc/ChangeLog)
 
+editor examples :
 [[wiki-images/images/editor-examples.png]]
 
+runtime example
+![runtime view](wiki-images/images/combat-view-in-action.png)
 
 [[wiki-images/images/simpleOverview.png]]
 The [chummer](https://github.com/finsterdexter/chummer2) project seems to be discontinued but some of the resources are already ported the shr5 system, so I write a simple XSL transformation to store the chummer data in the format of the application.
