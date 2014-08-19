@@ -1,11 +1,16 @@
 # script editing
 
-A  script is the story it contains several placements, and all information like nsc. The placements are linked together and forms a net or graph.
+A  script is the story it contains several placements, and all information like nsc. The placements are linked together and forms a net or graph. The story net, as a rgp is not as linear as a book.
+
+![script model](wiki-images/model-images/scripting.png)
+
+You can open a script in the model viewer as it is an object like all other objects, you can also use the "open script" menu which open a selection dialog with all available scripts.
 
 
 ## script
 
-The script is a describable holding the name and and image. The script object also contains the history while playing.
+The script is a describable holding the name and and image. The script object also contains the history while playing. Also the script defines the entry point, the first placement. Normally a kind of instruction. "Let the games begin."
+![script editor](wiki-images/images/script-editing.png)
 
 ### player group
 
