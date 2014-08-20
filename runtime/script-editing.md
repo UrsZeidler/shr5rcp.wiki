@@ -29,10 +29,11 @@ The gamemaster container is used to store the characters you need for the groups
 
 ### placements
 
-A placement is an isolate scene in the story. Like in the rpg adventures it contains the sections "background", "inTheirFace" and "debugging" to describe the placement to the game master.
+A placement is an isolate scene in the story. Like in the rpg adventures it contains the sections __background__, 
+__inTheirFace__ and __debugging__ to describe the placement to the game master.
 You move to the story when you move thru the placmenets, each placement can be connected to other placements.
 
 ![placement editor](wiki-images/images/placement-editor.png)
 
-All possible placements are collected in the next placement feature. As the placement describes the Space/time of the rpg it has a time range where you can define the start and end date for this placement.
+All possible placements are collected in the __next placement__ feature. As the placement describes the Space/time of the rpg it has a time range where you can define the start and end date for this placement.
 
