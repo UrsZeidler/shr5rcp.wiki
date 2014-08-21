@@ -10,7 +10,19 @@ You can also start the time tracking if you want to keep track of the game time.
 
 ![runtime-1](wiki-images/images/runtime-placement-1.png)
 
+### action section
+
+The action section displays all characters, the player character and the characters of the groups in the placement.
+You can choose and execute probesd for the characters, start the time tracking, a combat or switch to the next placement.
+
+### time tracking section
+
 In combat the time tracking is disabled but a combat turn counts as 3 seconds as defined in the crb.
+
+
+### protocoll
+
+
 
 ## combat view
 
