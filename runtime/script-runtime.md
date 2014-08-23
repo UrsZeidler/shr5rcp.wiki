@@ -20,7 +20,7 @@ You can choose and execute probesd for the characters, start the time tracking, 
 In combat the time tracking is disabled but a combat turn counts as 3 seconds as defined in the crb.
 
 
-### protocoll
+### protocol
 
 
 

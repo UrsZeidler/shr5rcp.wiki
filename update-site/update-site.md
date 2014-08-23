@@ -6,7 +6,7 @@ can be used to fetch the offical updates.
 
 ![export](wiki-images/images/updatemenu.png)
 
-In the references you can schedule the update.
+In the preferences you can schedule the update.
 [Scheduling automatic updates](http://help.eclipse.org/juno/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Ftasks%2Ftasks-129.htm)
 
 ### install new software
@@ -22,3 +22,10 @@ For detail information see :
 [Uninstalling software (aka uninstalling features)](http://help.eclipse.org/juno/index.jsp?topic=%2Forg.eclipse.platform.doc.user%2Ftasks%2Ftasks-129.htm)
 
 
+### development stream
+
+Now the continuous integration system can provide snapshots between the official releases :
+https://urszeidler.ci.cloudbees.com/job/shr5-maven/
+ 
+
+getting closer to continuous delivery.
