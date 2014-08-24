@@ -66,5 +66,9 @@ The resolving of the action will will produce the series of tests like in the de
 
 #### probing sequence
 
+The probing sequence is interrupted by dialogs in which you able to set the necessary information or change it when for example the play has thrown is own dice.
+
+Each action will display a dialog at the start of the action, where you can change the input, and at the end, displaying the outcome.
+
 
 
