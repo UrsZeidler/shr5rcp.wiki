@@ -30,8 +30,7 @@ https://urszeidler.ci.cloudbees.com/job/shr5-maven/
 getting closer to continuous delivery.
 
 ![install-1](wiki-images/images/install-menu.png)
-Just like the _install new software_ case you provide the updatesite where to find the software (https://urszeidler.ci.cloudbees.com/job/shr5-maven/updatesite/),
-and need to restart.
+Just like the _install new software_ case you provide the updatesite where to find the software (https://urszeidler.ci.cloudbees.com/job/shr5-maven/updatesite/), check it and install after you need to restart.
 
 ![install-2](wiki-images/images/install-new-software.png)
 
