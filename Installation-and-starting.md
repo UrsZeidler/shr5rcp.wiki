@@ -8,7 +8,7 @@ This can be found here: [Java JRE](http://www.oracle.com/technetwork/java/javase
 * java at least 1.6
 
 With the 0.1.8 release we introduce the updatesite feature, so when you download the latest application you might 
-need to update the software as we update the feature not the application if not necessary. See [[update-site]].
+need to update the software as we update the feature not the application if not necessary. See [update-site](update-site#update-site).
 You might simply use the __Check for updates__ menu entry of the __update__ menu.
 
 
@@ -23,6 +23,8 @@ From here you can refer the [[Using the application]] document.
 
 If you want to change language of the application (currently supported are English and German) to be different from your system setting, you could change the setting by adding the -nl <local>(de|en) start parameter to your program starter or the __run_shr.ini__ 
 as 
+
+    
     -nl 
     en
 

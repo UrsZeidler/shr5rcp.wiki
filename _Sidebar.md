@@ -21,7 +21,7 @@ using :
 		* [define your own generator system](Using the application#define-your-own-generator-system)
 		* [export your resources](Using the application#export-your-resources)		
 	* [create own projects](Using the application#create-own-projects)		
-* [[update-site]]
+* [update-site](update-site#update-site)
 	* [install new software](update-site#install-new-software)
 * [[editing]]
 	* [browsing objects](editing#browsing-objects)
