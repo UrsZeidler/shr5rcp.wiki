@@ -10,7 +10,11 @@ When starting a new session, you need to select your player characters.
 
 ### runtime characters
 
-When you first add your player characters, the runtime repesetation is newly created so the character are like naked. Configure the character by adding stuff from it inventory and put some of the as armor, which is the clothes and if you want take some items in your hand, see more detail in the [combat view](script-runtime#combat-view) section. Here you also can see the current state of the character like the condition monitor or the current game play mods.
+When you first add your player characters, the runtime repesetation is newly created so the character are like naked. 
+
+Configure the character by adding stuff from it inventory and put some of the as armor, which is the clothes and if you want take some items in your hand, see more detail in the [combat view](script-runtime#combat-view) section. 
+
+Here you also can see the current state of the character like the condition monitor or the current game play mods.
 
 ## runtime view
 
@@ -35,6 +39,7 @@ The action section displays all characters, the player character and the charact
 ### time tracking section
 
 In combat the time tracking is disabled but a combat turn counts as 3 seconds as defined in the crb.
+
 When you start the time tracking the time moves on in the chosen factor, you may also change the time by hand, to keep track.
 
 
@@ -51,6 +56,15 @@ When it gets nasty and the combat starts the perspective changed a bit. After se
 
 After setting the initiative the combat view displays the list of initatives, the current active phase is at the top where the active character can choose it's actions, the right and left and are displayed, a character might choose using the object, dropping or change it.
 ![combat start](wiki-images/images/combat-view-1.png)
-When using, the appropriated action is created, for a meelewepon a complex action and so on. 
-After selection the comat turn actions executing will start the actions.
+
+When using, the appropriated action is created, for a meele weapon a complex action and so on. This is the "step 1. declare", of resolving combat.
+
+After selection the combat turn actions executing will start the actions. Which is "step 2. attack", where you select a target for the attack and the basic properties like the basic probe modifications.
+
+The resolving of the action will will produce the series of tests like in the defense section decribte. First the defending character can roll a defense test, when not defending making a damage test.
+
+
+#### probing sequence
+
+
 
