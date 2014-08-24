@@ -5,7 +5,7 @@ using :
 * [[Using the application]]
 * [[update-site]]
 	* [install new software](update-site#install-new-software)
-	* [install new software](update-site#development-stream)
+	* [development stream](update-site#development-stream)
 * [[editing]]
 * [[faq]]
 

@@ -13,7 +13,13 @@ You can also start the time tracking if you want to keep track of the game time.
 ### action section
 
 The action section displays all characters, the player character and the characters of the groups in the placement.
-You can choose and execute probesd for the characters, start the time tracking, a combat or switch to the next placement.
+
+* __start timetracking__ To let the game time pass you choose a real time to game time factor after that the clock will start moving.
+* __start combat turn__ Start a combat turn by selecting the combatants. See [combat view]() for more details.
+* __execute action__ By selecting a character and a test you let the selected character execute an action like a skill test.
+* __switch placements__ When the placement is done, the players decide to move on, change the scene. 
+
+
 
 ### time tracking section
 
