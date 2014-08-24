@@ -1,11 +1,20 @@
 # script runtime
 
-You can play the script with you favored player characters.
+The script runtime is meant for the game master as a management of the game play.
+
+You can play the script with you favored player characters. A script stores the information of the current game session so you can return to your game session on another day, simply save the data.
+
+To start a script you choose the __start script__ action and select the script ypu want to start. When this script is _in use_ you will be ask if you want to continue the script, or start a new session.
+
+When starting a new session, you need to select your player characters. 
 
 
 ## runtime view
 
-The runtime view displays the current placement. All the notes, the time and the characters. As this is a gamemaster tool, in the action section you can probe a character, start a combat or switch to a next placement.
+The runtime view displays the current placement/scene, all the notes, the time and the characters. 
+
+As this is a gamemaster tool, in the action section you can probe a character, start a combat or switch to a next placement.
+
 You can also start the time tracking if you want to keep track of the game time. You can change the time factor, when a game minute is not like a real minute.
 
 ![runtime-1](wiki-images/images/runtime-placement-1.png)
@@ -20,14 +29,15 @@ The action section displays all characters, the player character and the charact
 * __switch placements__ When the placement is done, the players decide to move on, change the scene. 
 
 
-
 ### time tracking section
 
 In combat the time tracking is disabled but a combat turn counts as 3 seconds as defined in the crb.
+When you start the time tracking the time moves on in the chosen factor, you may also change the time by hand, to keep track.
 
 
 ### protocol
 
+The protocol stores all the informations happening, when a character make a test, when the group moves on or a combat take place. The history will be available for the whole playing session, and could be exported before a new game would be started. So with the protocol you have a basic description of how and what happens in the game.  
 
 
 ## combat view
