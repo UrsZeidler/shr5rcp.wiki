@@ -83,16 +83,22 @@ Also are some commands contains in others, when shooting at a target and having 
 
 Take an example, where Gunter attacks one of the  Thugs, he uses his Kata in the left hand to attack, in the prepare Dialog we choose the object of the attack, the Thug. The skill is defined by the Katana Gu uses so we don't need to choose it. We only need to define the dice pool modification the program is not are of.
 ![prepare-command-1](wiki-images/images/prepare-cmd-1.png)
+
 After these the attacking probe is done and the result is displayed, the number of net hit will be used in the following probes.
 ![prepare-command-1](wiki-images/images/beforeSub-cmd-1.png)
+
 As Gu has 6 net hits in this probe the Thug need to make at first a defense test. As it is also a probe the probing sequence start with the prepare dialog of the defense test. The number of attackers hit are filed from the attack probe.
 ![prepare-command-2](wiki-images/images/prepare-command-2.png)
+
 And the defense test is rolled, where the poor Thus has only one success.
 ![finished-defense-1](wiki-images/images/finished-defence-1.png)
+
 Which means a damage test need to be done. It is a new test, so in the prepare damage dialog the calculated values are filled in.
 ![prepare-command-3](wiki-images/images/prepare-command-3.png)
+
 After rolling the defense test, the damage is applied ad displayed. The probe is finished.
-![finished-defense-1](wiki-images/images/finished-defence-1.png)
+![finished-defense-1](wiki-images/images/finished-damage-1.png)
+
 Now the melee attack has ended and is displayed in the finished dialog.
 ![finished-defense-1](wiki-images/images/finished-meele-1.png)
 
