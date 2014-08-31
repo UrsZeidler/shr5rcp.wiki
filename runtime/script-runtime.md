@@ -4,7 +4,9 @@ The script runtime is meant for the game master as a management of the game play
 
 You can play the script with you favored player characters. A script stores the information of the current game session so you can return to your game session on another day, simply save the data.
 
+![start-script](wiki-images/images/start-script.png)
 To start a script you choose the __start script__ action and select the script you want to start. When this script is _in use_ you will be ask if you want to continue the script, or start a new session.
+
 
 When starting a new session, you need to select your player characters. 
 
@@ -35,6 +37,7 @@ The action section displays all characters, the player character and the charact
 * __execute action__ By selecting a character and a test you let the selected character execute an action like a skill test.
 * __switch placements__ When the placement is done, the players decide to move on, change the scene. 
 
+with a double click on a character you can open in and configure the character, 
 
 ### time tracking section
 
