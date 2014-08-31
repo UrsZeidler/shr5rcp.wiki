@@ -12,7 +12,7 @@ When starting a new session, you need to select your player characters.
 
 ### runtime characters
 
-When you first add your player characters, the runtime repesetation is newly created so the character are like naked with a double click on a character you can open in and configure it.
+When you first add your player characters, the runtime repesetation is newly created so the character are like naked with a double click on a character you can open and configure it.
 ![configure-runtime-character](wiki-images/images/configure-runtime-character.png)
 
 Configure the character by adding stuff from it inventory and put some of the as armor, which is the clothes and if you want take some items in your hand, see more detail in the [combat view](script-runtime#combat-view) section. 
@@ -45,7 +45,7 @@ The action section displays all characters, the player character and the charact
 In combat the time tracking is disabled but a combat turn counts as 3 seconds as defined in the crb.
 
 When you start the time tracking the time moves on in the chosen factor, you may also change the time by hand, to keep track.
-
+![time-tracking](wiki-images/images/time-tracking.png)
 
 ### protocol
 
@@ -72,7 +72,29 @@ The resolving of the action will will produce the series of tests like in the de
 
 The probing sequence is interrupted by dialogs in which you able to set the necessary information or change it when for example the play has thrown is own dice.
 
-Each action will display a dialog at the start of the action, where you can change the input, and at the end, displaying the outcome.
+There is a sequence of dialogs for one probe : 
+
+* prepare the probe
+* before execute
+* before subcommands
+* after execute
+
+Also are some commands contains in others, when shooting at a target and having success, the target need to execute a defense test which is a subcommand of the attacking command. The damage test would be also a contained in the attack.
+
+Take an example, where Gunter attacks one of the  Thugs, he uses his Kata in the left hand to attack, in the prepare Dialog we choose the object of the attack, the Thug. The skill is defined by the Katana Gu uses so we don't need to choose it. We only need to define the dice pool modification the program is not are of.
+![prepare-command-1](wiki-images/images/prepare-cmd-1.png)
+After these the attacking probe is done and the result is displayed, the number of net hit will be used in the following probes.
+![prepare-command-1](wiki-images/images/beforeSub-cmd-1.png)
+As Gu has 6 net hits in this probe the Thug need to make at first a defense test. As it is also a probe the probing sequence start with the prepare dialog of the defense test. The number of attackers hit are filed from the attack probe.
+![prepare-command-2](wiki-images/images/prepare-command-2.png)
+And the defense test is rolled, where the poor Thus has only one success.
+![finished-defense-1](wiki-images/images/finished-defence-1.png)
+Which means a damage test need to be done. It is a new test, so in the prepare damage dialog the calculated values are filled in.
+![prepare-command-3](wiki-images/images/prepare-command-3.png)
+After rolling the defense test, the damage is applied ad displayed. The probe is finished.
+![finished-defense-1](wiki-images/images/finished-defence-1.png)
+Now the melee attack has ended and is displayed in the finished dialog.
+![finished-defense-1](wiki-images/images/finished-meele-1.png)
 
 
 
