@@ -12,7 +12,8 @@ When starting a new session, you need to select your player characters.
 
 ### runtime characters
 
-When you first add your player characters, the runtime repesetation is newly created so the character are like naked. 
+When you first add your player characters, the runtime repesetation is newly created so the character are like naked with a double click on a character you can open in and configure it.
+![configure-runtime-character](wiki-images/images/configure-runtime-character.png)
 
 Configure the character by adding stuff from it inventory and put some of the as armor, which is the clothes and if you want take some items in your hand, see more detail in the [combat view](script-runtime#combat-view) section. 
 
@@ -20,7 +21,7 @@ Here you also can see the current state of the character like the condition moni
 
 ## runtime view
 
-The runtime view displays the current placement/scene, all the notes, the time and the characters. 
+The runtime view displays the current placement/scene, all the notes, the time and the characters and the available actions.
 
 As this is a gamemaster tool, in the action section you can probe a character, start a combat or switch to a next placement.
 
@@ -37,7 +38,7 @@ The action section displays all characters, the player character and the charact
 * __execute action__ By selecting a character and a test you let the selected character execute an action like a skill test.
 * __switch placements__ When the placement is done, the players decide to move on, change the scene. 
 
-with a double click on a character you can open in and configure the character, 
+
 
 ### time tracking section
 
