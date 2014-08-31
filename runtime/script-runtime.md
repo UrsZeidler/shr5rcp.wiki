@@ -59,11 +59,18 @@ When it gets nasty and the combat starts the perspective changed a bit. After se
 ![combat start](wiki-images/images/combat-start.png)
 
 After setting the initiative the combat view displays the list of initatives, the current active phase is at the top where the active character can choose it's actions, the right and left and are displayed, a character might choose using the object, dropping or change it.
+
 ![combat start](wiki-images/images/combat-view-1.png)
 
 When using, the appropriated action is created, for a meele weapon a complex action and so on. This is the "step 1. declare", of resolving combat.
 
+![combat detail](wiki-images/images/combat-view-2.png)
+The item in a hand can by also dropped or replaced with an other from the inventory.
+
 After selection the combat turn actions executing will start the actions. Which is "step 2. attack", where you select a target for the attack and the basic properties like the basic probe modifications.
+
+![combat detail 1](wiki-images/images/combat-view-3.png)
+The chosen combat turn actions are executed when pushing the execute action button on the actionbar.
 
 The resolving of the action will will produce the series of tests like in the defense section decribte. First the defending character can roll a defense test, when not defending making a damage test.
 
@@ -81,7 +88,7 @@ There is a sequence of dialogs for one probe :
 
 Also are some commands contains in others, when shooting at a target and having success, the target need to execute a defense test which is a subcommand of the attacking command. The damage test would be also a contained in the attack.
 
-Take an example, where Gunter attacks one of the  Thugs, he uses his Kata in the left hand to attack, in the prepare Dialog we choose the object of the attack, the Thug. The skill is defined by the Katana Gu uses so we don't need to choose it. We only need to define the dice pool modification the program is not are of.
+Take an example, where Gunter attacks one of the  Thugs, he uses his Kata in the left hand to attack, in the prepare Dialog we choose the object of the attack, the Thug. The skill is defined by the Katana Gu uses so we don't need to choose it. We only need to define the dice pool modification the program is not aware of.
 ![prepare-command-1](wiki-images/images/prepare-cmd-1.png)
 
 After these the attacking probe is done and the result is displayed, the number of net hit will be used in the following probes.
