@@ -88,7 +88,7 @@ There is a sequence of dialogs for one probe :
 
 Also are some commands contains in others, when shooting at a target and having success, the target need to execute a defense test which is a subcommand of the attacking command. The damage test would be also a contained in the attack.
 
-Take an example, where Gunter attacks one of the  Thugs, he uses his Kata in the left hand to attack, in the prepare Dialog we choose the object of the attack, the Thug. The skill is defined by the Katana Gu uses so we don't need to choose it. We only need to define the dice pool modification the program is not aware of.
+Take an example, where Gunter attacks one of the  Thugs, he uses his Katana in the left hand to attack, in the prepare dialog we choose the object of the attack, the Thug. The skill is defined by the Katana Gu uses so we don't need to choose it. We could define dice pool modifications the program is not aware of.
 ![prepare-command-1](wiki-images/images/prepare-cmd-1.png)
 
 After these the attacking probe is done and the result is displayed, the number of net hit will be used in the following probes.
@@ -109,5 +109,5 @@ After rolling the defense test, the damage is applied ad displayed. The probe is
 Now the melee attack has ended and is displayed in the finished dialog.
 ![finished-defense-1](wiki-images/images/finished-meele-1.png)
 
-
+With the dialogs popping up it should be possible to mix the probing between program based and real life based dice throwing. Where the gamemaster could throw the dices with the program and the players throws real dices.
 

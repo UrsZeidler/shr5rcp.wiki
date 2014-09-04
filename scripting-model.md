@@ -14,7 +14,7 @@ The complete list of all EClasses in this package.
 
  kind  |
 ---|
-![Script](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Script.gif) Concrete|
+![Script](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.scripting.edit/icons/full/obj16/Script.gif) Concrete|
 
 
 The script is made of a set of placements.
@@ -43,7 +43,7 @@ history|[ScriptHistory](scripting-model#scripthistory)|true|0-1|true|The basic h
 
  kind  |
 ---|
-![Placement](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Placement.gif) Concrete|
+![Placement](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.scripting.edit/icons/full/obj16/Placement.gif) Concrete|
 
 
 A placement is a setting or scene.
@@ -102,7 +102,7 @@ actualDate|[ShrDate](shr5-model#shrdate)|0-1|true|
 
  kind  |
 ---|
-![ScriptHistory](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/ScriptHistory.gif) Concrete|
+![ScriptHistory](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.scripting.edit/icons/full/obj16/ScriptHistory.gif) Concrete|
 
 
 Contains the current state.

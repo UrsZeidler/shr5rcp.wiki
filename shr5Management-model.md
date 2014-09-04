@@ -303,6 +303,11 @@ numberOfSpecalism|EInt|0-1|true|The number of specalicies a character can have. 
 karmaToConnectionFactor|EInt|0-1|true|The factor of Karma for a connection point. Used by the Shr5KarmaGenerator.
 boundSprititServiceCost|EInt|0-1|true|THis is the cost for a service of a bound spirit at chracter creation.
 
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+applicableGenerators|[EClass](ecore-model#eclass)|false|0-*|true|
 
 
 
@@ -1106,6 +1111,7 @@ hasNoSkillsOverMax|No skills over the shr5System.skillMax.
 hasNotMoreSpecalism|Not more that shr5System.numberSpecalism for one skill.
 hasNoAttributesOverSpeciesAtt|No attribute over the defined species max value. There could be an exception defined by a modificator with the species max attributes.
 hasNoConstrainVoilation|No attribute over the defined species max value. There could be an exception defined by a modificator with the species max attributes.
+hasLifestyleChoosen|No attribute over the defined species max value. There could be an exception defined by a modificator with the species max attributes.
 
 [_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 

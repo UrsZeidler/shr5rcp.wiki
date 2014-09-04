@@ -1,12 +1,26 @@
 # concret classes in the model gameplay
 
 
+## all Probe
+
+* [DamageTest](gameplay-model#damagetest)
+* [SkillTestCmd](gameplay-model#skilltestcmd)
+* [OpposedSkillTestCmd](gameplay-model#opposedskilltestcmd)
+* [ExtendetSkillTestCmd](gameplay-model#extendetskilltestcmd)
+* [DefensTestCmd](gameplay-model#defenstestcmd)
+* [SuccesTestCmd](gameplay-model#succestestcmd)
+* [MeeleAttackCmd](gameplay-model#meeleattackcmd)
+* [RangedAttackCmd](gameplay-model#rangedattackcmd)
+
+
+These are all the Probes.
+
 
 # all classes
 
 The complete list of all EClasses in this package.
 
-|[ExecutionStack](gameplay-model#executionstack)|[DamageTest](gameplay-model#damagetest)|[Command](gameplay-model#command)|[SubjectCommand](gameplay-model#subjectcommand)|[SkillTestCmd](gameplay-model#skilltestcmd)|[OpposedSkillTestCmd](gameplay-model#opposedskilltestcmd)|[Initative](gameplay-model#initative)|[ExecutionProtocol](gameplay-model#executionprotocol)|[Probe](gameplay-model#probe)|[ProbeCommand](gameplay-model#probecommand)|[PhaseCmd](gameplay-model#phasecmd)|[CombatTurn](gameplay-model#combatturn)|[SuccesTest](gameplay-model#succestest)|[ExtendetSkillTestCmd](gameplay-model#extendetskilltestcmd)|[DefensTestCmd](gameplay-model#defenstestcmd)|[SuccesTestCmd](gameplay-model#succestestcmd)|[InitativePass](gameplay-model#initativepass)|[CommandWrapper](gameplay-model#commandwrapper)|[ComplexAction](gameplay-model#complexaction)|[SimpleAction](gameplay-model#simpleaction)|[SimpleActions](gameplay-model#simpleactions)|[FreeAction](gameplay-model#freeaction)|[InterruptAction](gameplay-model#interruptaction)|[SetFeatureCommand](gameplay-model#setfeaturecommand)|[MeeleAttackCmd](gameplay-model#meeleattackcmd)|[RangedAttackCmd](gameplay-model#rangedattackcmd)|[Intervall](gameplay-model#intervall)| 
+|[ExecutionStack](gameplay-model#executionstack)|[DamageTest](gameplay-model#damagetest)|[Command](gameplay-model#command)|[SubjectCommand](gameplay-model#subjectcommand)|[SkillTestCmd](gameplay-model#skilltestcmd)|[OpposedSkillTestCmd](gameplay-model#opposedskilltestcmd)|[Initative](gameplay-model#initative)|[ExecutionProtocol](gameplay-model#executionprotocol)|[Probe](gameplay-model#probe)|[ProbeCommand](gameplay-model#probecommand)|[PhaseCmd](gameplay-model#phasecmd)|[CombatTurn](gameplay-model#combatturn)|[SuccesTest](gameplay-model#succestest)|[ExtendetSkillTestCmd](gameplay-model#extendetskilltestcmd)|[DefensTestCmd](gameplay-model#defenstestcmd)|[SuccesTestCmd](gameplay-model#succestestcmd)|[InitativePass](gameplay-model#initativepass)|[CommandWrapper](gameplay-model#commandwrapper)|[ComplexAction](gameplay-model#complexaction)|[SimpleAction](gameplay-model#simpleaction)|[SimpleActions](gameplay-model#simpleactions)|[FreeAction](gameplay-model#freeaction)|[InterruptAction](gameplay-model#interruptaction)|[SetFeatureCommand](gameplay-model#setfeaturecommand)|[MeeleAttackCmd](gameplay-model#meeleattackcmd)|[RangedAttackCmd](gameplay-model#rangedattackcmd)|[Intervall](gameplay-model#intervall)|[ProbeMod](gameplay-model#probemod)| 
 
 
 
@@ -14,7 +28,7 @@ The complete list of all EClasses in this package.
 
  kind  |
 ---|
-![ExecutionStack](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/ExecutionStack.gif) Concrete|
+![ExecutionStack](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/ExecutionStack.gif) Concrete|
 
 
 The execution stack holds the current command and the execution protokoll.
@@ -41,7 +55,7 @@ redo|Will execute the current command if there is any.
 
  kind  |
 ---|
-![DamageTest](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/DamageTest.gif) Concrete|
+![DamageTest](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/DamageTest.gif) Concrete|
 
 
 This is the damage test.
@@ -129,7 +143,7 @@ subject|[RuntimeCharacter](runtime-model#runtimecharacter)|false|1-1|true|
 
  kind  |
 ---|
-![SkillTestCmd](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/SkillTestCmd.gif) Concrete|
+![SkillTestCmd](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/SkillTestCmd.gif) Concrete|
 
 
 A skill test.
@@ -154,7 +168,7 @@ skill|[Fertigkeit](shr5-model#fertigkeit)|false|1-1|true|The skill beeing tested
 
  kind  |
 ---|
-![OpposedSkillTestCmd](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/OpposedSkillTestCmd.gif) Concrete|
+![OpposedSkillTestCmd](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/OpposedSkillTestCmd.gif) Concrete|
 
 
 An oppesd test where the object can use the same or another skill.
@@ -180,7 +194,7 @@ objectSkill|[Fertigkeit](shr5-model#fertigkeit)|false|0-1|true|
 
  kind  |
 ---|
-![Initative](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Initative.gif) Concrete|
+![Initative](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/Initative.gif) Concrete|
 
 
 This is the initive roll.
@@ -213,7 +227,7 @@ nextPass|
 
  kind  |
 ---|
-![ExecutionProtocol](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/ExecutionProtocol.gif) Concrete|
+![ExecutionProtocol](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/ExecutionProtocol.gif) Concrete|
 
 
 
@@ -250,7 +264,13 @@ successes|EInt|1-1|true|The successes.
 glitches|EInt|1-1|true|
 limit|EInt|0-1|true|The maximum hits counting for the probe.
 probeState|[ProbeState](gameplay-model#probestate)|1-1|false|
+skipTest|EBoolean|1-1|true|Skips the probe and uses the vaules raw.
 
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+probeMods|[ProbeMod](gameplay-model#probemod)|true|0-*|true|Collects the probe modifactions.
 
 
 
@@ -308,7 +328,7 @@ phase|EInt|0-1|true|
 
  kind  |
 ---|
-![CombatTurn](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/CombatTurn.gif) Concrete|
+![CombatTurn](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/CombatTurn.gif) Concrete|
 
 
 One combat turn.
@@ -370,7 +390,7 @@ testState|[SuccesTestState](gameplay-model#succesteststate)|0-1|false|
 
  kind  |
 ---|
-![ExtendetSkillTestCmd](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/ExtendetSkillTestCmd.gif) Concrete|
+![ExtendetSkillTestCmd](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/ExtendetSkillTestCmd.gif) Concrete|
 
 
 
@@ -401,7 +421,7 @@ intervall|[Intervall](gameplay-model#intervall)|true|1-1|true|
 
  kind  |
 ---|
-![DefensTestCmd](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/DefensTestCmd.gif) Concrete|
+![DefensTestCmd](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/DefensTestCmd.gif) Concrete|
 
 
 The defense test.
@@ -427,7 +447,7 @@ attackersHits|EInt|0-1|true|The hits to defend against.
 
  kind  |
 ---|
-![SuccesTestCmd](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/SuccesTestCmd.gif) Concrete|
+![SuccesTestCmd](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/SuccesTestCmd.gif) Concrete|
 
 
 A basic succes test.
@@ -453,7 +473,7 @@ dicePool|EInt|0-1|true|The dice pool.
 
  kind  |
 ---|
-![InitativePass](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/InitativePass.gif) Concrete|
+![InitativePass](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/InitativePass.gif) Concrete|
 
 
 
@@ -507,7 +527,7 @@ Abstract|
 
  kind  |
 ---|
-![ComplexAction](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/ComplexAction.gif) Concrete|
+![ComplexAction](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/ComplexAction.gif) Concrete|
 
 
 
@@ -527,7 +547,7 @@ Abstract|
 
  kind  |
 ---|
-![SimpleAction](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/SimpleAction.gif) Concrete|
+![SimpleAction](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/SimpleAction.gif) Concrete|
 
 
 
@@ -547,7 +567,7 @@ Abstract|
 
  kind  |
 ---|
-![SimpleActions](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/SimpleActions.gif) Concrete|
+![SimpleActions](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/SimpleActions.gif) Concrete|
 
 
 
@@ -573,7 +593,7 @@ action2|[SimpleAction](gameplay-model#simpleaction)|true|1-1|true|
 
  kind  |
 ---|
-![FreeAction](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/FreeAction.gif) Concrete|
+![FreeAction](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/FreeAction.gif) Concrete|
 
 
 
@@ -593,7 +613,7 @@ action2|[SimpleAction](gameplay-model#simpleaction)|true|1-1|true|
 
  kind  |
 ---|
-![InterruptAction](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/InterruptAction.gif) Concrete|
+![InterruptAction](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/InterruptAction.gif) Concrete|
 
 
 
@@ -620,7 +640,7 @@ interruptType|[InterruptType](gameplay-model#interrupttype)|0-1|true|
 
  kind  |
 ---|
-![SetFeatureCommand](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/SetFeatureCommand.gif) Concrete|
+![SetFeatureCommand](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/SetFeatureCommand.gif) Concrete|
 
 
 The the value to the ebject in the feature.
@@ -650,7 +670,7 @@ feature|[EStructuralFeature](ecore-model#estructuralfeature)|false|0-1|true|
 
  kind  |
 ---|
-![MeeleAttackCmd](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/MeeleAttackCmd.gif) Concrete|
+![MeeleAttackCmd](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/MeeleAttackCmd.gif) Concrete|
 
 
 The meele attack.
@@ -675,7 +695,7 @@ weapon|[Nahkampfwaffe](shr5-model#nahkampfwaffe)|false|1-1|true|
 
  kind  |
 ---|
-![RangedAttackCmd](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/RangedAttackCmd.gif) Concrete|
+![RangedAttackCmd](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/RangedAttackCmd.gif) Concrete|
 
 
 The ranged attack.
@@ -707,7 +727,7 @@ weapon|[AbstaktFernKampfwaffe](shr5-model#abstaktfernkampfwaffe)|false|0-1|true|
 
  kind  |
 ---|
-![Intervall](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Intervall.gif) Concrete|
+![Intervall](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/Intervall.gif) Concrete|
 
 
 
@@ -721,6 +741,33 @@ name | type | cardinality | changeable | doc
 quantities|EInt|1-1|true|
 units|[TimeUnits](gameplay-model#timeunits)|1-1|true|
 
+
+
+
+[_back to top_](gameplay-model#concret-classes-in-the-model-gameplay)
+
+## ProbeMod
+
+ kind  |
+---|
+![ProbeMod](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/ProbeMod.gif) Concrete|
+
+
+Defines a single probe modificator.
+
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+value|EInt|0-1|true|
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+type|[ExtendetData](runtime-model#extendetdata)|true|1-1|true|Defines the type of te modificator.
 
 
 
