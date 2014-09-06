@@ -48,9 +48,9 @@ Ein Generator ist mit einem Generator System verbunden das die Regeln, Faktoren 
 
 Und diese Generator Typen :
 
-* [shr5 generator](Using the application#shr5-core-rule-generator) Dieser Generator stellt das im Grundregelwerk definierte Prioritäten System dar.
-* [shr5 karma generator](Using the application#the-shr5-karma-based-generator) Ein Karma basiertes Erstellungssystem. 
-* [freestyle](Using the application#freestyle) Einen einfachen Generator zur Erstellung von Charakteren ohne Regeln, wie Schergen oder Connections etc..
+* [shr5 generator](generators#shr5-core-rule-generator) Dieser Generator stellt das im Grundregelwerk definierte Prioritäten System dar.
+* [shr5 karma generator](generators#the-shr5-karma-based-generator) Ein Karma basiertes Erstellungssystem. 
+* [freestyle](generators#freestyle) Einen einfachen Generator zur Erstellung von Charakteren ohne Regeln, wie Schergen oder Connections etc..
 
 Ein Generator befindet sich in einem der folgenden Zustände :
 
@@ -61,12 +61,12 @@ Ein Generator befindet sich in einem der folgenden Zustände :
 
 Alle Generatoren bieten verschiedenen in ihren Editoren unterschiedliche Seiten an, je nach dem in welchem Zustand sie sich befinden.
 
-* [the page generator](Using the application#the-page-generator)
-* [the page persona](Using the application#the-page-persona)
-* [the page character](Using the application#the-page-character)
-* [advancements](Using the application#advancements)
-* [character sheet](Using the application#character-sheet)
-* [generator sheet](Using the application#generator-sheet)
+* [the page generator](generators#the-page-generator)
+* [the page persona](generators#the-page-persona)
+* [the page character](generators#the-page-character)
+* [advancements](generators#advancements)
+* [character sheet](generators#character-sheet)
+* [generator sheet](generators#generator-sheet)
 
 
 Charaktere werden in der gewählten Gruppe erzeugt.
