@@ -15,6 +15,17 @@ using :
 	* [importing/exporting resources](editing#importing-exporting-resources)
 		* [exporting](editing#exporting)
 		* [importing](editing#importing)
+* [[generators]]
+	* [create characters by using the generators](generators#create-characters-by-using-the-generators)
+		* [shr5 core rule](generators#shr5-core-rule)
+			* [the page persona](generators#the-page-persona)
+			* [the page character](generators#the-page-character)
+			* [advancements](generators#advancements)
+			* [character sheet](generators#character-sheet)
+				* [editing the character](generators#editing-the-character)
+		* [freestyle](generators#freestyle)
+		* [grunts](generators#grunts)
+		* [define your own generator system](generators#define-your-own-generator-system)
 * [[script-editing]]
 * [[script-runtime]]
 * [[characterbuilding-perspective]]
