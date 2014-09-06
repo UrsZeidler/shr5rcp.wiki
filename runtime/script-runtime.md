@@ -42,7 +42,7 @@ The action section displays all characters, the player character and the charact
 
 ### time tracking section
 
-In combat the time tracking is disabled but a combat turn counts as 3 seconds as defined in the crb.
+In combat the time tracking is disabled but a combat turn counts as 3 seconds as defined in the "core rule book".
 
 When you start the time tracking the time moves on in the chosen factor, you may also change the time by hand, to keep track.
 ![time-tracking](wiki-images/images/time-tracking.png)
@@ -50,6 +50,13 @@ When you start the time tracking the time moves on in the chosen factor, you may
 ### protocol
 
 The protocol stores all the informations happening, when a character make a test, when the group moves on or a combat take place. The history will be available for the whole playing session, and could be exported before a new game would be started. So with the protocol you have a basic description of how and what happens in the game.  
+
+For every probe the state is printed in the protocol using the following code :
+
+* probe      [state](successes/limit|glitches)dicepool[roll]
+* succestest [state](successes/limit|glitches)(nethits/threshold)dicepool[roll]
+
+
 
 
 ## combat view
@@ -72,7 +79,7 @@ After selection the combat turn actions executing will start the actions. Which 
 ![combat detail 1](wiki-images/images/combat-view-3.png)
 The chosen combat turn actions are executed when pushing the execute action button on the actionbar.
 
-The resolving of the action will will produce the series of tests like in the defense section decribte. First the defending character can roll a defense test, when not defending making a damage test.
+The resolving of the action will will produce the series of tests like in the defense section decribte. First the defending character can roll a defense test, when not defending a damage test.
 
 
 #### probing sequence
