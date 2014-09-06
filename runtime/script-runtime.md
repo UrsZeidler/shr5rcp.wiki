@@ -53,8 +53,10 @@ The protocol stores all the informations happening, when a character make a test
 
 For every probe the state is printed in the protocol using the following code :
 
-* probe      [state](successes/limit|glitches)dicepool[roll]
-* succestest [state](successes/limit|glitches)(nethits/threshold)dicepool[roll]
+* probe     
+ ```[state](successes/limit|glitches)dicepool[roll]```
+* succestest
+```[state](successes/limit|glitches)(nethits/threshold)dicepool[roll]```
 
 
 
