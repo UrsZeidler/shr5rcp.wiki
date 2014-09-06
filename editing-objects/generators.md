@@ -21,6 +21,8 @@ As it would be possible to create a character "by hand" with the editors, it wou
 
 A **generator** is a builder to create one character, and is connected to a generator system, which describes the rules and options the user can choose. The **generator system** is a set of objects describing the rules and constrains for building a character. It defines the start end exchange values and the limit constrains when building a system conform character. 
 
+You can use a wizard to build a [generator](characterbuilding-perspective#character-generator-wizard).
+
 A generator has set of simple states, describing the generation phase it is in. 
 
 * **new** this is the first state 
