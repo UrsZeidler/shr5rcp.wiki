@@ -59,10 +59,13 @@ For every probe the state is printed in the protocol using the following code :
 * succestest :
 ```[state](successes/limit|glitches)(nethits/threshold)dicepool[roll]```
 
+
 examples :
 
 ```[success|noGlitch](1/1|1)(0/1)6[6, 3, 1, 2, 5, 4]```
+
 As the limit is 1 only 1 of the 2 successes counts, with a threshold of 1 there is no net hit.
+
 
 ## combat view
 
