@@ -8,6 +8,7 @@
 			* [advancements](generators#advancements)
 			* [character sheet](generators#character-sheet)
 				* [editing the character](generators#editing-the-character)
+		* [shr5 karma based](generators#the-shr5-karma-based-generator)
 		* [freestyle](generators#freestyle)
 		* [grunts](generators#grunts)
 		* [define your own generator system](generators#define-your-own-generator-system)
