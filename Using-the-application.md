@@ -92,44 +92,55 @@ If you don't have a copy of the project checked out because you are not a develo
 
 ## create characters by using the generators
 
+[create characters by using the generators](generators#create-characters-by-using-the-generators)
 
 ### the page generator
 
 
 ### the page persona
 
+[the page persona](generators#the-page-persona)
 
 
 ### the page character
 
+[the page character](generators#the-page-character)
 
 ### advancements
 
+[advancements](generators#advancements)
 
 ### character sheet
 
+[character sheet](generators#character-sheet)
 
 ### shr5 generator sheet page
 
 
 ### editing the character
 
+[editing the character](generators#editing-the-character)
 
 ## shr5 core rule generator
 
+[shr5 core rule](generators#shr5-core-rule)
 
 ### the page shr5 generator
 
+[shr5 core rule](generators#the-page-shr5-generator)
 
 ## the shr5 karma based generator
 
+[shr5 core rule](generators#the-shr5-karma-based-generator)
 
 ## freestyle
 
+[freestyle](generators#freestyle)
 
 ## grunts
 
+[grunts](generators#grunts)
 
 ## define your own generator system
 
-
+[define your own generator system](generators#define-your-own-generator-system)

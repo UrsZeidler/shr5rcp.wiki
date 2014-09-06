@@ -77,6 +77,9 @@ All changes will reflect in the generator ui.
 Your character is stored in the group you choose.
 ![karma generator1](wiki-images/images/character-groups.png)
 
+You find here also the extended character sheet option to export the character to an sheet :
+![export](wiki-images/images/m2tButton.png)
+You will find further infos on the [[m2t]] page.
 
 ### advancements
 
@@ -93,6 +96,7 @@ You can find the Character sheet as last page in the character and generator edi
 ![karma generator1](wiki-images/images/character_sheet.png)
 
 When you change  your character you need to refresh the printing.
+
 
 ### shr5 generator sheet page
 
