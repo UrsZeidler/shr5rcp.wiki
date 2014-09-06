@@ -1,6 +1,6 @@
 # generators and systems
 
-
+* table of content
 	* [create characters by using the generators](generators#create-characters-by-using-the-generators)
 		* [shr5 core rule](generators#shr5-core-rule)
 			* [the page persona](generators#the-page-persona)
@@ -30,18 +30,18 @@ A generator has set of simple states, describing the generation phase it is in.
 
 All generators have a set of different pages allowing to edit the different aspects of the character.
 
-* [the page generator](Using the application#the-page-generator)
-* [the page persona](Using the application#the-page-persona)
-* [the page character](Using the application#the-page-character)
-* [advancements](Using the application#advancements)
-* [character sheet](Using the application#character-sheet)
-* [generator sheet](Using the application#generator-sheet)
+* [the page generator](generators#the-page-generator)
+* [the page persona](generators#the-page-persona)
+* [the page character](generators#the-page-character)
+* [advancements](generators#advancements)
+* [character sheet](generators#character-sheet)
+* [generator sheet](generators#generator-sheet)
 
 currently we support three different kind of character generators :
 
-* [shr5 core rule generator](Using the application#shr5-core-rule-generator) This generator is the priority system defines by the core rule book.
-* [shr5 karma generator](Using the application#the-shr5-karma-based-generator) This is a karma based generator, no official refers exist for now.
-* [freestyle](Using the application#freestyle) A simple generator to create unconstrained character, like critter contact npc, grunts or so on.
+* [shr5 core rule generator](generators#shr5-core-rule-generator) This generator is the priority system defines by the core rule book.
+* [shr5 karma generator](generators#the-shr5-karma-based-generator) This is a karma based generator, no official refers exist for now.
+* [freestyle](generators#freestyle) A simple generator to create unconstrained character, like critter contact npc, grunts or so on.
 
 
 
@@ -51,17 +51,17 @@ When you double click a new generator it's editor open.
 For all generator object, it here you choose a **generator system** you like to use. 
 A character need a group to be associated with, as the group is the primary container for a managed character.
 
-[[wiki-images/images/shr5-generator-ready.png]]
+![karma generator1](wiki-images/images/shr5-generator-ready.png)
 
 When you create your character the _2. create_ section will be opened and the editor get some new pages to edit the created character.
-[[wiki-images/images/shr5-generator-created.png]]
+![karma generator1](wiki-images/images/shr5-generator-created.png)
 Here you can exchange karma for resources and check which points you need to spend.
 **With the reset command, you will destroy the managed character.** So be careful with that axe eugen.
 
 
 ### the page persona
 
-[[wiki-images/images/shr5-generator-addSkills.png]]
+![karma generator1](wiki-images/images/shr5-generator-addSkills.png)
 On this page of the editor you define the attributes, skills and other persona related stuff of your character. All skill defined in the resource set are displayed, you could simple add new skills by creating them. The column value hold the skill or group value and the column dice pool displays the corresponding attribute and the effective dice pool.
 Note that on this page you also manage the cyber and bioware also as the spells or ki powers, depending on your persona type.
 Please refer to [persona](The model#persona) in the model to get an overview over the types and properties a persona has.
@@ -69,63 +69,63 @@ Please refer to [persona](The model#persona) in the model to get an overview ove
 
 ### the page character
 
-[[wiki-images/images/shr5-generator-inventar.png]]
+![karma generator1](wiki-images/images/shr5-generator-inventar.png)
 All the gear and the contracts are managed on this page, you also define the native language and the main life style, also the sex of your character. This is mostly the managed character part of the object, look to [character](The model#character) in the model section.
 
 All changes will reflect in the generator ui.
-[[wiki-images/images/shr5-generator-ui.png]]
+![karma generator1](wiki-images/images/shr5-generator-ui.png)
 Your character is stored in the group you choose.
-[[wiki-images/images/character-groups.png]]
+![karma generator1](wiki-images/images/character-groups.png)
 
 
 ### advancements
 
 On the advancement page you can exchange karma. 
-[[wiki-images/images/character_advacements.png]]
+![karma generator1](wiki-images/images/character_advacements.png)
 
 You need to select an advancement type, like increase an attributes or learn a new spell, depending on your character. The software will track two dates associated with the change, the change when you did it in the real world, and a set able date in the shadowrun world.
-[[wiki-images/images/character_advacements-1.png]]
+![karma generator1](wiki-images/images/character_advacements-1.png)
 
 
 ### character sheet
 
 You can find the Character sheet as last page in the character and generator editor. For now you could print a basic character sheet containing  most information needed to play.
-[[wiki-images/images/character_sheet.png]]
+![karma generator1](wiki-images/images/character_sheet.png)
 
 When you change  your character you need to refresh the printing.
 
 ### shr5 generator sheet page
 
 The generator page contains all information to check the spended resources points and so on. It should be usable for a game master to check all the character data fast and verify it.
-[[wiki-images/images/shr5GeneratorSheet.png]]
+![karma generator1](wiki-images/images/shr5GeneratorSheet.png)
 
 
 
 ### editing the character
 
-[[wiki-images/images/CharacterTree-1.png]]
+![karma generator1](wiki-images/images/CharacterTree-1.png)
 Characters are stored in the group you choose in the generator page. As the imported resources are not cover every aspect, and also you might want to have other stuff or change properties of it you can simply open the editor and change it the way it need. You can take a look at the example characters Rob and Kyra or Gu. This is mostly true for the edges and flaw and the bio/cyberware which lacking most modificators. You can use the context menu to create the appropriated.  
-[[wiki-images/images/CharacterTree-2.png|float]]
+![karma generator1](wiki-images/images/CharacterTree-2.png)
 
 
 ## shr5 core rule generator
 
 The shr5 core rule system is described in the [shadowrun fifth edition core rulebook](http://www.shadowruntabletop.com/) and is a kind of priority system. Thanks to the chummer2 project the data can be imported. To create a character with the shr5 core rule system, you need a **shr5 generator** object
-[[wiki-images/images/create-shr5-generator.png]]
+![karma generator1](wiki-images/images/create-shr5-generator.png)
  linked with the rule system you like. Just double click it and the editor of the generator will open, this is a kind of wizard besides it doesn’t block and you could save the state of the generator whenever you want. In the validation section all violated rules are listed to give you hint what is missing before your character is ready to commit. 
-[[wiki-images/images/validation.png]]
+![karma generator1](wiki-images/images/validation.png)
 When you commit the character the generator object will be moved in the character as we want to keep the information of how the character was created. I have included the example characters from the core rule book as samples, the generator for Rob is ready to commit, as the character of Kyra is missing the option to spend the last karma on binding spirits for now, for James we miss the complex forms resources which we could not find in the chummer2 data.
 
 ### the page shr5 generator
 
 When you double click a new shr5 generator it's editor open and look  like this. This is the page for the generator object, it here you choose the the **shr5 generator system** you like to use and after select the different priority options provided by the **shr5 generator system**. 
-[[wiki-images/images/shr5-generator-new.png]]
+![karma generator1](wiki-images/images/shr5-generator-new.png)
 A character need a group to be associated with, as the group is the primary container for a managed character.
 
-[[wiki-images/images/shr5-generator-ready.png]]
+![karma generator1](wiki-images/images/shr5-generator-ready.png)
 
 When you create your character the _2. create_ section will be opened and the editor get some new pages to edit the created character.
-[[wiki-images/images/shr5-generator-created.png]]
+![karma generator1](wiki-images/images/shr5-generator-created.png)
 Here you can exchange karma for resources and check which points you need to spend.
 **With the reset command, you will destroy the managed character.** So be careful with that axe eugen.
 
