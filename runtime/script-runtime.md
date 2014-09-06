@@ -61,14 +61,6 @@ For every probe the state is printed in the protocol using the following code :
 
 
 
-examples :
-
-  ```[success|noGlitch](1/1|1)(0/1)6[6, 3, 1, 2, 5, 4]```
-
-  As the limit is 1 only 1 of the 2 successes counts, with a threshold of 1 there is no net hit.
-
-
-
 ## combat view
 
 When it gets nasty and the combat starts the perspective changed a bit. After selecting the combatants the initiative roll is done and displayed as dialog, as player normally want to throw their own dices all ini result are changeable. (the seize option is currently not implemented)
