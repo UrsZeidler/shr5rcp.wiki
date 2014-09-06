@@ -57,8 +57,8 @@ For every probe the state is printed in the protocol using the following code :
  ```[state](successes/limit|glitches)dicepool[roll]```
    
      
-* succestest :
-```[state](successes/limit|glitches)(nethits/threshold)dicepool[roll]```
+* succestest : ```[state](successes/limit|glitches)(nethits/threshold)dicepool[roll]```
+
 
 
 
