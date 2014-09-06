@@ -61,7 +61,6 @@ For every probe the state is printed in the protocol using the following code :
 
 
 
-
 ## combat view
 
 When it gets nasty and the combat starts the perspective changed a bit. After selecting the combatants the initiative roll is done and displayed as dialog, as player normally want to throw their own dices all ini result are changeable. (the seize option is currently not implemented)
