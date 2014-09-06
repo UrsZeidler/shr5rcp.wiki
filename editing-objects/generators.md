@@ -143,36 +143,36 @@ When you edit the character every change will be transformed in a character adva
 ## freestyle
 
 The freestyle generator has no rules. You need to choose between an already created persona or define the metype and the persona type to create. After that you could change the properties of the character and commit all time.
-[[wiki-images/images/freestyle-generator-1.png]]
-[[wiki-images/images/freestyle-generator-2.png]]
+![karma generator1](wiki-images/images/freestyle-generator-1.png)
+![karma generator1](wiki-images/images/freestyle-generator-2.png)
 
 
 ## grunts
 
 Grunts are described in the core rule book at page 378 as stated there are groups of npc.
 You can create grunt group as child of the **Gamemaster Management** object(see [management](The model#management)), the grunts stats it self are defined as non player character and simply referred.  
-[[wiki-images/images/create-grunt-group.png]]
+![karma generator1](wiki-images/images/create-grunt-group.png)
 In the grunt group editor you create the groups you need and link then to a **Non player character**, set the professional rating and so on.
-[[wiki-images/images/grunt-group-editor.png]]
+![karma generator1](wiki-images/images/grunt-group-editor.png)
 The sheet of the grunt group contains the data needed for using it in the game play.
-[[wiki-images/images/grunt-group-sheet.png]]
+![karma generator1](wiki-images/images/grunt-group-sheet.png)
 
 
 ## define your own generator system
 
 You can easily create you own set of rules for the shr5 generator.
-[[wiki-images/images/copy-shr5-generator.png]]
+![karma generator1](wiki-images/images/copy-shr5-generator.png)
 
 To copy an element simply drag and drop it in the **same** container.
 
-[[wiki-images/images/define-shr5-generator-1.png]]
+![karma generator1](wiki-images/images/define-shr5-generator-1.png)
 
 It is good to give a new name to the generator system be be able to distinguish them from another this one is called __My Own Theme Park With Blackjack and Hookers.__. You could change the basic properties like start karma or the karma to resources factor or disable some options by simply delete them from the system. If you do not use the technomacer, as you don't play with matrix you could simply remove the option, and it is no longer an option.  
 
-[[wiki-images/images/define-shr5-generator-2.png]]
+![karma generator1](wiki-images/images/define-shr5-generator-2.png)
 
 You can change the  building options by adding or removing skills for example, to dig deeper take a look at the [shr5 core rule generator model](The model#shr5-core-rule-generator).
 
-[[wiki-images/images/define-shr5-generator-3.png]]
+![karma generator1](wiki-images/images/define-shr5-generator-3.png)
 
 To use the newly created system you just select the system in the generator.
