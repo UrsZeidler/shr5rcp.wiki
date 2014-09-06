@@ -66,6 +66,8 @@ All the things a character can learn.
 * [MagieFokus](shr5-model#magiefokus)
 * [Toxin](shr5-model#toxin)
 * [Drug](shr5-model#drug)
+* [Magazin](shr5-model#magazin)
+* [DefaultWifi](shr5-model#defaultwifi)
 
 
 All you can buy.
@@ -84,6 +86,17 @@ All you can buy.
 
 All the things that can modify the character.
 
+## all MatrixDevice
+
+* [Commlink](shr5-model#commlink)
+* [Cyberdeck](shr5-model#cyberdeck)
+* [Host](shr5-model#host)
+* [RiggerCommandConsole](shr5-model#riggercommandconsole)
+* [DefaultWifi](shr5-model#defaultwifi)
+
+
+All the Matix devices.
+
 ## all Software
 
 * [SoftwareAgent](shr5-model#softwareagent)
@@ -97,11 +110,19 @@ All the things that can modify the character.
 
 All the software.
 
+## all Substance
+
+* [Toxin](shr5-model#toxin)
+* [Drug](shr5-model#drug)
+
+
+All the substances.
+
 # all classes
 
 The complete list of all EClasses in this package.
 
-|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[SourceBook](shr5-model#sourcebook)|[AbstraktPersona](shr5-model#abstraktpersona)|[Gegenstand](shr5-model#gegenstand)|[GeldWert](shr5-model#geldwert)|[Reichweite](shr5-model#reichweite)|[AttributModifikatorWert](shr5-model#attributmodifikatorwert)|[Modifizierbar](shr5-model#modifizierbar)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[AbstaktFernKampfwaffe](shr5-model#abstaktfernkampfwaffe)|[AbstaktWaffe](shr5-model#abstaktwaffe)|[Nahkampfwaffe](shr5-model#nahkampfwaffe)|[Feuerwaffe](shr5-model#feuerwaffe)|[Wurfwaffe](shr5-model#wurfwaffe)|[ShrList](shr5-model#shrlist)|[Projektilwaffe](shr5-model#projektilwaffe)|[FertigkeitsGruppe](shr5-model#fertigkeitsgruppe)|[Fertigkeit](shr5-model#fertigkeit)|[PersonaFertigkeit](shr5-model#personafertigkeit)|[PersonaFertigkeitsGruppe](shr5-model#personafertigkeitsgruppe)|[Cyberware](shr5-model#cyberware)|[BioWare](shr5-model#bioware)|[Koerpermods](shr5-model#koerpermods)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)|[GeistigeAttribute](shr5-model#geistigeattribute)|[MudanPersona](shr5-model#mudanpersona)|[KoerperPersona](shr5-model#koerperpersona)|[MagischeMods](shr5-model#magischemods)|[KiKraft](shr5-model#kikraft)|[MagischePersona](shr5-model#magischepersona)|[BaseMagischePersona](shr5-model#basemagischepersona)|[FernkampfwaffenModifikatoren](shr5-model#fernkampfwaffenmodifikatoren)|[Sichtverhaeltnisse](shr5-model#sichtverhaeltnisse)|[Spezies](shr5-model#spezies)|[GegenstandStufen](shr5-model#gegenstandstufen)|[KiAdept](shr5-model#kiadept)|[Kleidung](shr5-model#kleidung)|[FernkampfwaffeModifikator](shr5-model#fernkampfwaffemodifikator)|[Anwendbar](shr5-model#anwendbar)|[PersonaEigenschaft](shr5-model#personaeigenschaft)|[ProbenModifikatoren](shr5-model#probenmodifikatoren)|[Magier](shr5-model#magier)|[Zauberer](shr5-model#zauberer)|[MysticAdept](shr5-model#mysticadept)|[PersonaZauber](shr5-model#personazauber)|[Zauber](shr5-model#zauber)|[ChrakterLimits](shr5-model#chrakterlimits)|[Panzerung](shr5-model#panzerung)|[AspektMagier](shr5-model#aspektmagier)|[AstraleProjektion](shr5-model#astraleprojektion)|[Schutzgeist](shr5-model#schutzgeist)|[Initation](shr5-model#initation)|[MetaMagie](shr5-model#metamagie)|[CritterKraft](shr5-model#critterkraft)|[Fahrzeug](shr5-model#fahrzeug)|[Bodenfahrzeug](shr5-model#bodenfahrzeug)|[PassagierFahrzeug](shr5-model#passagierfahrzeug)|[Drohne](shr5-model#drohne)|[FahrzeugModifikation](shr5-model#fahrzeugmodifikation)|[Technomancer](shr5-model#technomancer)|[ResonanzPersona](shr5-model#resonanzpersona)|[KomplexeForm](shr5-model#komplexeform)|[PersonaKomplexForm](shr5-model#personakomplexform)|[Sprite](shr5-model#sprite)|[Echo](shr5-model#echo)|[Vertrag](shr5-model#vertrag)|[Lifestyle](shr5-model#lifestyle)|[Wissensfertigkeit](shr5-model#wissensfertigkeit)|[Sprachfertigkeit](shr5-model#sprachfertigkeit)|[PersonaZustand](shr5-model#personazustand)|[Critter](shr5-model#critter)|[IntervallVertrag](shr5-model#intervallvertrag)|[Sin](shr5-model#sin)|[Lizenz](shr5-model#lizenz)|[Fakeable](shr5-model#fakeable)|[Steigerbar](shr5-model#steigerbar)|[Erlernbar](shr5-model#erlernbar)|[Credstick](shr5-model#credstick)|[Menge](shr5-model#menge)|[Munition](shr5-model#munition)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[GebundenerGeist](shr5-model#gebundenergeist)|[StufenPersona](shr5-model#stufenpersona)|[Geist](shr5-model#geist)|[Identifiable](shr5-model#identifiable)|[CredstickTransaction](shr5-model#credsticktransaction)|[Spezialisierung](shr5-model#spezialisierung)|[MatrixAttributes](shr5-model#matrixattributes)|[ActiveMatixDevice](shr5-model#activematixdevice)|[Commlink](shr5-model#commlink)|[MatixConditionMonitor](shr5-model#matixconditionmonitor)|[Cyberdeck](shr5-model#cyberdeck)|[SoftwareAgent](shr5-model#softwareagent)|[Host](shr5-model#host)|[CyberwareModifikatioren](shr5-model#cyberwaremodifikatioren)|[RiggerCommandConsole](shr5-model#riggercommandconsole)|[AutoSoft](shr5-model#autosoft)|[Software](shr5-model#software)|[MatrixProgram](shr5-model#matrixprogram)|[Tutorsoft](shr5-model#tutorsoft)|[SkillSoft](shr5-model#skillsoft)|[FahrzeugZustand](shr5-model#fahrzeugzustand)|[PersonalAreaNetwork](shr5-model#personalareanetwork)|[BasicProgram](shr5-model#basicprogram)|[Datasoft](shr5-model#datasoft)|[AbstractMatrixDevice](shr5-model#abstractmatrixdevice)|[ConsumerSoft](shr5-model#consumersoft)|[RiggerProgram](shr5-model#riggerprogram)|[MatrixDevice](shr5-model#matrixdevice)|[CommonProgram](shr5-model#commonprogram)|[WeaponMount](shr5-model#weaponmount)|[LifestyleOption](shr5-model#lifestyleoption)|[PercentLifestyleOption](shr5-model#percentlifestyleoption)|[Localization](shr5-model#localization)|[BerechneteAttribute](shr5-model#berechneteattribute)|[MagischeStufe](shr5-model#magischestufe)|[Fokus](shr5-model#fokus)|[AbstraktFokus](shr5-model#abstraktfokus)|[QiFokus](shr5-model#qifokus)|[WaffenFokus](shr5-model#waffenfokus)|[MagieFokus](shr5-model#magiefokus)|[FokusBinding](shr5-model#fokusbinding)|[Substance](shr5-model#substance)|[Toxin](shr5-model#toxin)|[Drug](shr5-model#drug)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[SourceBook](shr5-model#sourcebook)|[AbstraktPersona](shr5-model#abstraktpersona)|[Gegenstand](shr5-model#gegenstand)|[GeldWert](shr5-model#geldwert)|[Reichweite](shr5-model#reichweite)|[AttributModifikatorWert](shr5-model#attributmodifikatorwert)|[Modifizierbar](shr5-model#modifizierbar)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[AbstaktFernKampfwaffe](shr5-model#abstaktfernkampfwaffe)|[AbstaktWaffe](shr5-model#abstaktwaffe)|[Nahkampfwaffe](shr5-model#nahkampfwaffe)|[Feuerwaffe](shr5-model#feuerwaffe)|[Wurfwaffe](shr5-model#wurfwaffe)|[ShrList](shr5-model#shrlist)|[Projektilwaffe](shr5-model#projektilwaffe)|[FertigkeitsGruppe](shr5-model#fertigkeitsgruppe)|[Fertigkeit](shr5-model#fertigkeit)|[PersonaFertigkeit](shr5-model#personafertigkeit)|[PersonaFertigkeitsGruppe](shr5-model#personafertigkeitsgruppe)|[Cyberware](shr5-model#cyberware)|[BioWare](shr5-model#bioware)|[Koerpermods](shr5-model#koerpermods)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)|[GeistigeAttribute](shr5-model#geistigeattribute)|[MudanPersona](shr5-model#mudanpersona)|[KoerperPersona](shr5-model#koerperpersona)|[MagischeMods](shr5-model#magischemods)|[KiKraft](shr5-model#kikraft)|[MagischePersona](shr5-model#magischepersona)|[BaseMagischePersona](shr5-model#basemagischepersona)|[FernkampfwaffenModifikatoren](shr5-model#fernkampfwaffenmodifikatoren)|[Sichtverhaeltnisse](shr5-model#sichtverhaeltnisse)|[Spezies](shr5-model#spezies)|[GegenstandStufen](shr5-model#gegenstandstufen)|[KiAdept](shr5-model#kiadept)|[Kleidung](shr5-model#kleidung)|[FernkampfwaffeModifikator](shr5-model#fernkampfwaffemodifikator)|[Anwendbar](shr5-model#anwendbar)|[PersonaEigenschaft](shr5-model#personaeigenschaft)|[ProbenModifikatoren](shr5-model#probenmodifikatoren)|[Magier](shr5-model#magier)|[Zauberer](shr5-model#zauberer)|[MysticAdept](shr5-model#mysticadept)|[PersonaZauber](shr5-model#personazauber)|[Zauber](shr5-model#zauber)|[ChrakterLimits](shr5-model#chrakterlimits)|[Panzerung](shr5-model#panzerung)|[AspektMagier](shr5-model#aspektmagier)|[AstraleProjektion](shr5-model#astraleprojektion)|[Schutzgeist](shr5-model#schutzgeist)|[Initation](shr5-model#initation)|[MetaMagie](shr5-model#metamagie)|[CritterKraft](shr5-model#critterkraft)|[Fahrzeug](shr5-model#fahrzeug)|[Bodenfahrzeug](shr5-model#bodenfahrzeug)|[PassagierFahrzeug](shr5-model#passagierfahrzeug)|[Drohne](shr5-model#drohne)|[FahrzeugModifikation](shr5-model#fahrzeugmodifikation)|[Technomancer](shr5-model#technomancer)|[ResonanzPersona](shr5-model#resonanzpersona)|[KomplexeForm](shr5-model#komplexeform)|[PersonaKomplexForm](shr5-model#personakomplexform)|[Sprite](shr5-model#sprite)|[Echo](shr5-model#echo)|[Vertrag](shr5-model#vertrag)|[Lifestyle](shr5-model#lifestyle)|[Wissensfertigkeit](shr5-model#wissensfertigkeit)|[Sprachfertigkeit](shr5-model#sprachfertigkeit)|[PersonaZustand](shr5-model#personazustand)|[Critter](shr5-model#critter)|[IntervallVertrag](shr5-model#intervallvertrag)|[Sin](shr5-model#sin)|[Lizenz](shr5-model#lizenz)|[Fakeable](shr5-model#fakeable)|[Steigerbar](shr5-model#steigerbar)|[Erlernbar](shr5-model#erlernbar)|[Credstick](shr5-model#credstick)|[Menge](shr5-model#menge)|[Munition](shr5-model#munition)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[GebundenerGeist](shr5-model#gebundenergeist)|[StufenPersona](shr5-model#stufenpersona)|[Geist](shr5-model#geist)|[Identifiable](shr5-model#identifiable)|[CredstickTransaction](shr5-model#credsticktransaction)|[Spezialisierung](shr5-model#spezialisierung)|[MatrixAttributes](shr5-model#matrixattributes)|[ActiveMatixDevice](shr5-model#activematixdevice)|[Commlink](shr5-model#commlink)|[MatixConditionMonitor](shr5-model#matixconditionmonitor)|[Cyberdeck](shr5-model#cyberdeck)|[SoftwareAgent](shr5-model#softwareagent)|[Host](shr5-model#host)|[CyberwareModifikatioren](shr5-model#cyberwaremodifikatioren)|[RiggerCommandConsole](shr5-model#riggercommandconsole)|[AutoSoft](shr5-model#autosoft)|[Software](shr5-model#software)|[MatrixProgram](shr5-model#matrixprogram)|[Tutorsoft](shr5-model#tutorsoft)|[SkillSoft](shr5-model#skillsoft)|[FahrzeugZustand](shr5-model#fahrzeugzustand)|[PersonalAreaNetwork](shr5-model#personalareanetwork)|[BasicProgram](shr5-model#basicprogram)|[Datasoft](shr5-model#datasoft)|[AbstractMatrixDevice](shr5-model#abstractmatrixdevice)|[ConsumerSoft](shr5-model#consumersoft)|[RiggerProgram](shr5-model#riggerprogram)|[MatrixDevice](shr5-model#matrixdevice)|[CommonProgram](shr5-model#commonprogram)|[WeaponMount](shr5-model#weaponmount)|[LifestyleOption](shr5-model#lifestyleoption)|[PercentLifestyleOption](shr5-model#percentlifestyleoption)|[Localization](shr5-model#localization)|[BerechneteAttribute](shr5-model#berechneteattribute)|[MagischeStufe](shr5-model#magischestufe)|[Fokus](shr5-model#fokus)|[AbstraktFokus](shr5-model#abstraktfokus)|[QiFokus](shr5-model#qifokus)|[WaffenFokus](shr5-model#waffenfokus)|[MagieFokus](shr5-model#magiefokus)|[FokusBinding](shr5-model#fokusbinding)|[Substance](shr5-model#substance)|[Toxin](shr5-model#toxin)|[Drug](shr5-model#drug)|[Magazin](shr5-model#magazin)|[DefaultWifi](shr5-model#defaultwifi)| 
 
 
 
@@ -231,7 +252,7 @@ spezies|[Spezies](shr5-model#spezies)|false|1-1|true|Refers the metatyp or speci
 ![Gegenstand](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Gegenstand.gif) Concrete|
 
 
-
+A basic item.
 
 **direct super types :**
 |[AbstraktGegenstand](shr5-model#abstraktgegenstand)|
@@ -282,7 +303,7 @@ wertValue|EBigDecimal|0-1|true|This is the setable value, it is used to calculat
 ![Reichweite](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Reichweite.gif) Concrete|
 
 
-
+The range.
 
 **direct super types :**
 |[Beschreibbar](shr5-model#beschreibbar)|[Identifiable](shr5-model#identifiable)|
@@ -415,7 +436,7 @@ edge|EInt|0-1|false|
 Abstract|	
 
 
-
+The basic item class.
 
 **direct super types :**
 |[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)|
@@ -423,6 +444,11 @@ Abstract|
 **all super types :**
 |[Identifiable](shr5-model#identifiable)| 
 
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+wifi|[MatrixDevice](shr5-model#matrixdevice)|true|0-1|true|The optional wifi component of the item.
 
 
 
@@ -538,7 +564,7 @@ rueckstoss|EInt|0-1|true|
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
 einbau|[FernkampfwaffeModifikator](shr5-model#fernkampfwaffemodifikator)|true|0-*|true|
-magazin|[Munition](shr5-model#munition)|false|0-*|true|This reference holds the current loaded amuntition, when used the first element should be removed.
+magazin|[Magazin](shr5-model#magazin)|false|0-1|true|This reference holds the current insert magazine.
 
 
 
@@ -861,7 +887,7 @@ logik|EInt|0-1|false|
 Abstract|	
 
 
-
+We will remove this and store the properties in the abstractPersona.
 
 **direct super types :**
 |[AbstraktPersona](shr5-model#abstraktpersona)|[Panzerung](shr5-model#panzerung)|[PersonaZustand](shr5-model#personazustand)|[BerechneteAttribute](shr5-model#berechneteattribute)|
@@ -1160,7 +1186,7 @@ kikraft|[KiKraft](shr5-model#kikraft)|true|0-*|true|
 ![Kleidung](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Kleidung.gif) Concrete|
 
 
-
+Defines the clothes and armor.
 
 **direct super types :**
 |[AbstraktGegenstand](shr5-model#abstraktgegenstand)|
@@ -1212,7 +1238,7 @@ ep|[FeuwerwaffenErweiterung](shr5-model#feuwerwaffenerweiterung)|0-1|true|
 Interface|
 
 
-
+Link the item with the skill when using.
 
 
 
@@ -1220,7 +1246,8 @@ Interface|
 
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
-fertigkeit|[Fertigkeit](shr5-model#fertigkeit)|false|0-1|true|
+fertigkeit|[Fertigkeit](shr5-model#fertigkeit)|false|0-1|true|Defines the skill.
+spezialisierung|[Spezialisierung](shr5-model#spezialisierung)|false|0-1|true|Defines a specalism of the skill, for examples for weapons.
 
 
 
@@ -1486,7 +1513,7 @@ aspekt|[FertigkeitsGruppe](shr5-model#fertigkeitsgruppe)|false|1-1|true|
 Interface|
 
 
-
+An astral projection.
 
 
 
@@ -1616,7 +1643,7 @@ dauer|[CritterDauer](shr5-model#critterdauer)|0-1|true|
 Abstract|	
 
 
-
+The basic vehicle type.
 
 **direct super types :**
 |[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Anwendbar](shr5-model#anwendbar)|[Modifizierbar](shr5-model#modifizierbar)|[FahrzeugZustand](shr5-model#fahrzeugzustand)|
@@ -1655,7 +1682,7 @@ modifizierungen|[FahrzeugModifikation](shr5-model#fahrzeugmodifikation)|true|0-*
 ![Bodenfahrzeug](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Bodenfahrzeug.gif) Concrete|
 
 
-
+A ground vehicle.
 
 **direct super types :**
 |[PassagierFahrzeug](shr5-model#passagierfahrzeug)|
@@ -1682,7 +1709,7 @@ geschwindigkeitGelaende|EInt|0-1|true|
 ![PassagierFahrzeug](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/PassagierFahrzeug.gif) Concrete|
 
 
-
+A vehicle that can carries passengers.
 
 **direct super types :**
 |[Fahrzeug](shr5-model#fahrzeug)|
@@ -2700,7 +2727,7 @@ riggerInterface|EBoolean|0-1|true|
 ![RiggerCommandConsole](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/RiggerCommandConsole.gif) Concrete|
 
 
-
+Defines rigger consoles.
 
 **direct super types :**
 |[AbstractMatrixDevice](shr5-model#abstractmatrixdevice)|
@@ -3435,6 +3462,52 @@ name | type | cardinality | changeable | doc
 ----|----|---|---|---
 duration|EString|0-1|true|
 addictionType|[AddictionType](shr5-model#addictiontype)|0-1|true|
+
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## Magazin
+
+ kind  |
+---|
+![Magazin](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/Magazin.gif) Concrete|
+
+
+This is the bullet container (clip) for a fw.
+
+**direct super types :**
+|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|
+
+**all super types :**
+|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)| 
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+type|[Feuerwaffe](shr5-model#feuerwaffe)|false|1-1|true|The type defines which weapon this magazin can be used with.
+bullets|[Munition](shr5-model#munition)|false|0-*|true|This reference holds the current loaded amuntition, when used the first element should be removed.
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## DefaultWifi
+
+ kind  |
+---|
+![DefaultWifi](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/DefaultWifi.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[AbstractMatrixDevice](shr5-model#abstractmatrixdevice)|
+
+**all super types :**
+|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[MatixConditionMonitor](shr5-model#matixconditionmonitor)|[MatrixAttributes](shr5-model#matrixattributes)|[MatrixDevice](shr5-model#matrixdevice)| 
 
 
 
