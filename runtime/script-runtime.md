@@ -1,6 +1,6 @@
 # script runtime
 
-The script runtime is meant for the game master as a management of the game play. With the included webapp it is possible for the player to manage the characters by them self.
+The script runtime is meant for the game master as a management of the game play. With the included [webapp](script-webapp) it is possible for the player to manage the characters by them self.
 
 You can play the script with you favored player characters. A script stores the information of the current game session so you can return to your game session on another day, simply save the data at the end of the day.
 
