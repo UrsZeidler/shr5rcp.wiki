@@ -18,6 +18,10 @@ The webserver can only be started after a script is started. Use the menu **star
 
 The server url is simply the ip address of the client running the shr5rcp application at the defined port (default 8089), and the entry is main.
 
+The main screen contains the player you can impersonate and the history of the script.
+
+![main app](wiki-images/images/main-app.png) 
+
 
 #### impersonate a player
 
