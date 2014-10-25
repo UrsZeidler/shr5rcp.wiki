@@ -6,6 +6,8 @@ You can start a webserver which provides a simple web app giving mobile clients 
 
 No external services is needed as we got all the infrastructure and can provide the services by our self. All you need is a LAN which is provided by your WLAN router for example. 
 
+![webapp overview](wiki-images/images/webapp-overview.png)
+
 The webserver provides a simple html based web application, so every client with a web browser should be able to use it. There are some jquery javascipt to do the polling, as http is not the protocol to host applications in general. 
 
 ## start the webserver
