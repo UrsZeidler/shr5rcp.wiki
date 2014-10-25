@@ -12,6 +12,11 @@ The webserver provides a simple html based web application, so every client with
 
 ## start the webserver
 
+The webserver can only be started after a script is started. Use the menu **start webserver** to start, and the menu **manage session** to see the server state, the url where the web app is accessible for the clients and which player are already connected.
+
+![manage session](wiki-images/images/manage-session.png) 
+
+The server url is simply the ip address of the client running the shr5rcp application at the defined port (default 8089), and the entry is main.
 
 
 #### impersonate a player
