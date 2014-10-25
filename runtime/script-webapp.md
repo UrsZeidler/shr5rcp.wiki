@@ -37,4 +37,4 @@ For examples the imitative, or an attack
 
 ![dialog2](wiki-images/images/web-app-dialog-2.png)
 
-
+Later on we could also providing actions to initiate probes and reduce the management of the gamemaster.
