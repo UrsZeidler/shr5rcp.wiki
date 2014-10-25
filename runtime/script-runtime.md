@@ -1,8 +1,8 @@
 # script runtime
 
-The script runtime is meant for the game master as a management of the game play.
+The script runtime is meant for the game master as a management of the game play. With the included webapp it is possible for the player to manage the characters by them self.
 
-You can play the script with you favored player characters. A script stores the information of the current game session so you can return to your game session on another day, simply save the data.
+You can play the script with you favored player characters. A script stores the information of the current game session so you can return to your game session on another day, simply save the data at the end of the day.
 
 ![start-script](wiki-images/images/start-script.png)
 To start a script you choose the __start script__ action and select the script you want to start. When this script is _in use_ you will be ask if you want to continue the script, or start a new session.
@@ -12,7 +12,7 @@ When starting a new session, you need to select your player characters.
 
 ### runtime characters
 
-When you first add your player characters, the runtime repesetation is newly created so the character are like naked with a double click on a character you can open and configure it.
+When you first add your player characters, the runtime representation is newly created so the character are like naked with a double click on a character you can open and configure it.
 ![configure-runtime-character](wiki-images/images/configure-runtime-character.png)
 
 Configure the character by adding stuff from it inventory and put some of the as armor, which is the clothes and if you want take some items in your hand, see more detail in the [combat view](script-runtime#combat-view) section. 
@@ -38,6 +38,17 @@ The action section displays all characters, the player character and the charact
 * __execute action__ By selecting a character and a test you let the selected character execute an action like a skill test.
 * __switch placements__ When the placement is done, the players decide to move on, change the scene. 
 
+Currently you can execute the following actions : 
+
+* Skill Test
+* Success Test
+* Extended Skill Test (not completely working)
+* Opposed Skill Test
+* Defense Test
+* Damage Test
+* Meele Attack
+* Ranged Attack
+* Drain Test  
 
 
 ### time tracking section
