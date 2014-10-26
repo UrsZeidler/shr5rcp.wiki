@@ -22,11 +22,11 @@ Since the 0.2.2-rc The players can login to a [webapp](script-webapp) and config
 
 #### configure ammo for your weapons
 
-Each fireweapon has a magazin you can choose in the runtime section, when a magazin is pluged in the weapon, 
+Each fireweapon has a magazine you can choose in the runtime section, when a magazine is plugged in the weapon, 
 ![configure-runtime-character](wiki-images/images/manage-muni-runtime.png)
 you can access the magazine as own page of the weapon, and there you can load you weapon with your ammo.
 ![configure-runtime-character](wiki-images/images/manage-muni-runtime-1.png)
-Which the manage button you can choose bullets from the ammo you have in you inventory. Only ammunition of the matching type can be used, also the ammunition is "post payed", when you use the ammo by firing your weapon the bullets will be removed from the magazin also as from the ammunition object (which keeps track of the number of bullets of this type).
+Which the manage button you can choose bullets from the ammo you have in you inventory. Only ammunition of the matching type can be used, also the ammunition is "post payed", when you use the ammo by firing your weapon the bullets will be removed from the magazine also as from the ammunition object (which keeps track of the number of bullets of this type).
 
 
 
@@ -57,7 +57,7 @@ Currently you can execute the following actions :
 * Opposed Skill Test
 * Defense Test
 * Damage Test
-* Meele Attack
+* Melee Attack
 * Ranged Attack
 * Drain Test  
 
@@ -92,7 +92,7 @@ After setting the initiative the combat view displays the list of initatives, th
 
 ![combat start](wiki-images/images/combat-view-1.png)
 
-When using, the appropriated action is created, for a meele weapon a complex action and so on. This is the "step 1. declare", of resolving combat.
+When using, the appropriated action is created, for a melee weapon a complex action and so on. This is the "step 1. declare", of resolving combat.
 
 ![combat detail](wiki-images/images/combat-view-2.png)
 The item in a hand can by also dropped or replaced with an other from the inventory.
