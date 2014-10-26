@@ -18,6 +18,7 @@ When you first add your player characters, the runtime representation is newly c
 Configure the character by adding stuff from it inventory and put some of the as armor, which is the clothes and if you want take some items in your hand, see more detail in the [combat view](script-runtime#combat-view) section. 
 
 Here you also can see the current state of the character like the condition monitor or the current game play mods.
+Since the 0.2.2-rc The players can login to a [webapp](script-webapp) and configure their runtime repesetation by them self. 
 
 #### configure ammo for your weapons
 
@@ -25,7 +26,7 @@ Each fireweapon has a magazin you can choose in the runtime section, when a maga
 ![configure-runtime-character](wiki-images/images/manage-muni-runtime.png)
 you can access the magazine as own page of the weapon, and there you can load you weapon with your ammo.
 ![configure-runtime-character](wiki-images/images/manage-muni-runtime-1.png)
-Which the manage button you can choose bullets from the ammo you have in you inventory.
+Which the manage button you can choose bullets from the ammo you have in you inventory. Only ammunition of the matching type can be used, also the ammunition is "post payed", when you use the ammo by firing your weapon the bullets will be removed from the magazin also as from the ammunition object (which keeps track of the number of bullets of this type).
 
 
 
