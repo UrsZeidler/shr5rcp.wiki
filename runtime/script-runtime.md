@@ -26,7 +26,7 @@ Each fireweapon has a magazine you can choose in the runtime section, when a mag
 ![configure-runtime-character](wiki-images/images/manage-muni-runtime.png)
 you can access the magazine as own page of the weapon, and there you can load you weapon with your ammo.
 ![configure-runtime-character](wiki-images/images/manage-muni-runtime-1.png)
-Which the manage button you can choose bullets from the ammo you have in you inventory. Only ammunition of the matching type can be used, also the ammunition is "post payed", when you use the ammo by firing your weapon the bullets will be removed from the magazine also as from the ammunition object (which keeps track of the number of bullets of this type).
+Which the manage button you can choose bullets from the ammo you have in you inventory. Only ammunition of the matching type can be used, also the ammunition is "post payed", when you use the ammo by firing your weapon the bullets will be removed from the magazine also as from the ammunition object (which keeps track of the number of bullets of this type). This is also true for the spare clip object it self, so you can fill the clip, and use it when necessary.
 
 
 
