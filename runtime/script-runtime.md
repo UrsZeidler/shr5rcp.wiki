@@ -19,6 +19,16 @@ Configure the character by adding stuff from it inventory and put some of the as
 
 Here you also can see the current state of the character like the condition monitor or the current game play mods.
 
+#### configure ammo for your weapons
+
+Each fireweapon has a magazin you can choose in the runtime section, when a magazin is pluged in the weapon, 
+![configure-runtime-character](wiki-images/images/manage-muni-runtime.png)
+you can access the magazine as own page of the weapon, and there you can load you weapon with your ammo.
+![configure-runtime-character](wiki-images/images/manage-muni-runtime-1.png)
+Which the manage button you can choose bullets from the ammo you have in you inventory.
+
+
+
 ## runtime view
 
 The runtime view displays the current placement/scene, all the notes, the time and the characters and the available actions.
