@@ -39,7 +39,7 @@ For examples the imitative, or an attack
 
 Later on we could also providing actions to initiate probes and reduce the management for the gamemaster.
 
-Currently the following use cases for a player are meet :
+Currently the following use cases for a player are supported :
 
 * manage inventory of the player
 * keep track of condition and edge
