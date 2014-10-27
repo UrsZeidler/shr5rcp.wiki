@@ -2,13 +2,12 @@
 
 The script runtime is meant for the game master as a management of the game play. With the included [webapp](script-webapp) it is possible for the player to manage the characters by them self.
 
-You can play the script with you favored player characters. A script stores the information of the current game session so you can return to your game session on another day, simply save the data at the end of the day. So you need created created characters of you players, they can [export](editing#exporting)  and you [import](editing#exporting) them as it is always good having a copy of your chummer. 
+You can play the script with you favored player characters. A script stores the information of the current game session so you can return to your game session on another day, simply save the data at the end of the day. So you need a created characters of your players, they can [export](editing#exporting) and you [import](editing#exporting) them as it is always good having a copy of your chummer. 
 
 ![start-script](wiki-images/images/start-script.png)
 To start a script you choose the __start script__ action and select the script you want to start. When this script is _in use_ you will be ask if you want to continue the script, or start a new session.
 
-
-When starting a new session, you need to select your player characters. 
+When starting a new session, you need to select your player characters. All committed characters can be selected.
 
 ### runtime characters
 
