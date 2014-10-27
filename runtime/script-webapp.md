@@ -11,6 +11,7 @@ No external services is needed as we got all the infrastructure and can provide 
 The webserver provides a simple html based web application, so every client with a web browser should be able to use it. There are some jquery javascipt to do the polling, as http is not the protocol to host applications in general. 
 For now this is kept simple as it is not really the kind of development stuff I like much. We always welcome contributions.
 
+
 ## start the webserver
 
 The webserver can only be started after a script is started. Use the menu **start webserver** to start, and the menu **manage session** to see the server state, the url where the web app is accessible for the clients and which player are already connected.
