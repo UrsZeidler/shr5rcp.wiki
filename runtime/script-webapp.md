@@ -51,6 +51,7 @@ Currently the following use cases for a player are supported :
 ## master all these connected chummers
 
 After you have started the script with your player and the webserver and player are connected, you have them on your strings when you let a character doing a probe you do this like in the [runtime](script-runtime#runtime-view) part explained, and the probe dialog will pop up in the chummers device, ordering him to throw dice or let the machine roll his fate. As shadowrun is a sequenced based game you will need to wait for the action of your chummer, and a dialog is displayed saying that we are waiting. 
+![waiting for player dialog](wiki-images/images/waiting-for-player.png)
 
 When you start a combat round you need to wait for all of them, all you have chosen in the start [combat](script-runtime#combat-view) turn dialog.
 After that the burden is on you to initiate the probes like described in the [probe runtime](script-runtime#probing-sequence), when probing a connected player you get the prepare probe dialog at first to define the basic parameters, after that the dialog pops up in the device of your chummer signal his turn.
