@@ -104,7 +104,7 @@ The chosen combat turn actions are executed when pushing the execute action butt
 The resolving of the action will will produce the series of tests like in the defense section decribte. First the defending character can roll a defense test, when not defending a damage test.
 
 
-#### probing sequence
+#### testing sequence
 
 The probing sequence is interrupted by dialogs in which you able to set the necessary information or change it when for example the play has thrown is own dice.
 
