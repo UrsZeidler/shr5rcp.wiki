@@ -18,7 +18,7 @@ The player group is a special group as it will be available in every placement. 
 
 ### groups
 
-The groups holding different characters together, groups can be part of placements, which means this characters plays a role in this placement. All managed characters will be wrapped to runtime Characters, a runtime Character has some related properties like right and left hand, inventory or armor. All these properties are used for example in the combat view to have the data for the most probes. The __in use__ is a subset of the character inventory and represent the items the character is currently carries. You can take the things of the inventory in the hand and use it.
+The groups holding different characters together, groups can be part of placements, which means this characters plays a role in this placement. All managed characters will be wrapped to runtime Characters, a runtime Character has some related properties like right and left hand, inventory or armor. All these properties are used for example in the combat view to have the data for the most tests. The __in use__ is a subset of the character inventory and represent the items the character is currently carries. You can take the things of the inventory in the hand and use it.
 
 ![runtime character editor](wiki-images/images/runtime-character.png)
 

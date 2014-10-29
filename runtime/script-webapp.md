@@ -29,8 +29,8 @@ The main screen contains the player you can impersonate and the history of the s
 
 To impersonate a player follow the link on the main screen.
 ![impersonate player](wiki-images/images/impersonate-character.png)
-On the character screen you can change the inventory of your character, see the history and state, and take part of the game flow as the webapp will display a dialog when it came to probes for your character.
-In this dialog you can enter the probe result if you want to throw then on your own(skip test), you could also let the program throw the dices.
+On the character screen you can change the inventory of your character, see the history and state, and take part of the game flow as the webapp will display a dialog when it came to tests for your character.
+In this dialog you can enter the test result if you want to throw then on your own(skip test), you could also let the program throw the dices.
 
 ![dialog1](wiki-images/images/web-app-dialog-1.png)
 
@@ -38,23 +38,23 @@ For examples the imitative, or an attack
 
 ![dialog2](wiki-images/images/web-app-dialog-2.png)
 
-Later on we could also providing actions to initiate probes and reduce the management for the gamemaster.
+Later on we could also providing actions to initiate tests and reduce the management for the gamemaster.
 
 Currently the following use cases for a player are supported :
 
 * manage inventory of the player
 * keep track of condition and edge
 * get initiative result
-* get probe result
+* get test result
 
 
 ## master all these connected chummers
 
-After you have started the script with your player and the webserver and player are connected, you have them on your strings when you let a character doing a probe you do this like in the [runtime](script-runtime#runtime-view) part explained, and the probe dialog will pop up in the chummers device, ordering him to throw dice or let the machine roll his fate. As shadowrun is a sequenced based game you will need to wait for the action of your chummer, and a dialog is displayed saying that we are waiting. 
+After you have started the script with your player and the webserver and player are connected, you have them on your strings when you let a character doing a test you do this like in the [runtime](script-runtime#runtime-view) part explained, and the test dialog will pop up in the chummers device, ordering him to throw dice or let the machine roll his fate. As shadowrun is a sequenced based game you will need to wait for the action of your chummer, and a dialog is displayed saying that we are waiting. 
 ![waiting for player dialog](wiki-images/images/waiting-for-player.png)
 
 When you start a combat round you need to wait for all of them, all you have chosen in the start [combat](script-runtime#combat-view) turn dialog.
-After that the burden is on you to initiate the probes like described in the [probe runtime](script-runtime#probing-sequence), when probing a connected player you get the prepare probe dialog at first to define the basic parameters, after that the dialog pops up in the device of your chummer signal his turn.
+After that the burden is on you to initiate the tests like described in the [test runtime](script-runtime#probing-sequence), when probing a connected player you get the prepare test dialog at first to define the basic parameters, after that the dialog pops up in the device of your chummer signal his turn.
 
 
 

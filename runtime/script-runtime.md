@@ -33,7 +33,7 @@ Which the manage button you can choose bullets from the ammo you have in you inv
 
 The runtime view displays the current placement/scene, all the notes, the time and the characters and the available actions.
 
-As this is a gamemaster tool, in the action section you can probe a character, start a combat or switch to a next placement.
+As this is a gamemaster tool, in the action section you can test a character, start a combat or switch to a next placement.
 
 You can also start the time tracking if you want to keep track of the game time. You can change the time factor, when a game minute is not like a real minute.
 
@@ -72,9 +72,9 @@ When you start the time tracking the time moves on in the chosen factor, you may
 
 The protocol stores all the informations happening, when a character make a test, when the group moves on or a combat take place. The history will be available for the whole playing session, and could be exported before a new game would be started. So with the protocol you have a basic description of how and what happens in the game.  
 
-For every probe the state is printed in the protocol using the following code :
+For every test the state is printed in the protocol using the following code :
 
-* probe : ```[state](successes/limit|glitches)dicepool[roll]```
+* test : ```[state](successes/limit|glitches)dicepool[roll]```
    
      
 * succestest : ```[state](successes/limit|glitches)(nethits/threshold)dicepool[roll]```
@@ -96,7 +96,7 @@ When using, the appropriated action is created, for a melee weapon a complex act
 ![combat detail](wiki-images/images/combat-view-2.png)
 The item in a hand can by also dropped or replaced with an other from the inventory.
 
-After selection the combat turn actions executing will start the actions. Which is "step 2. attack", where you select a target for the attack and the basic properties like the basic probe modifications.
+After selection the combat turn actions executing will start the actions. Which is "step 2. attack", where you select a target for the attack and the basic properties like the basic test modifications.
 
 ![combat detail 1](wiki-images/images/combat-view-3.png)
 The chosen combat turn actions are executed when pushing the execute action button on the actionbar.
@@ -108,9 +108,9 @@ The resolving of the action will will produce the series of tests like in the de
 
 The probing sequence is interrupted by dialogs in which you able to set the necessary information or change it when for example the play has thrown is own dice.
 
-There is a sequence of dialogs for one probe : 
+There is a sequence of dialogs for one test : 
 
-* prepare the probe
+* prepare the test
 * before execute
 * before subcommands
 * after execute
@@ -120,10 +120,10 @@ Also are some commands contains in others, when shooting at a target and having 
 Take an example, where Gunter attacks one of the  Thugs, he uses his Katana in the left hand to attack, in the prepare dialog we choose the object of the attack, the Thug. The skill is defined by the Katana Gu uses so we don't need to choose it. We could define dice pool modifications the program is not aware of.
 ![prepare-command-1](wiki-images/images/prepare-cmd-1.png)
 
-After these the attacking probe is done and the result is displayed, the number of net hit will be used in the following probes.
+After these the attacking test is done and the result is displayed, the number of net hit will be used in the following tests.
 ![prepare-command-1](wiki-images/images/beforeSub-cmd-1.png)
 
-As Gu has 6 net hits in this probe the Thug need to make at first a defense test. As it is also a probe the probing sequence start with the prepare dialog of the defense test. The number of attackers hit are filed from the attack probe.
+As Gu has 6 net hits in this test the Thug need to make at first a defense test. As it is also a test the probing sequence start with the prepare dialog of the defense test. The number of attackers hit are filed from the attack test.
 ![prepare-command-2](wiki-images/images/prepare-command-2.png)
 
 And the defense test is rolled, where the poor Thus has only one success.
@@ -132,7 +132,7 @@ And the defense test is rolled, where the poor Thus has only one success.
 Which means a damage test need to be done. It is a new test, so in the prepare damage dialog the calculated values are filled in.
 ![prepare-command-3](wiki-images/images/prepare-command-3.png)
 
-After rolling the defense test, the damage is applied ad displayed. The probe is finished.
+After rolling the defense test, the damage is applied ad displayed. The test is finished.
 ![finished-defense-1](wiki-images/images/finished-damage-1.png)
 
 Now the melee attack has ended and is displayed in the finished dialog.
