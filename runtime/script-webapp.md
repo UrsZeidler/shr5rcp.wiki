@@ -46,6 +46,7 @@ Currently the following use cases for a player are supported :
 * keep track of condition and edge
 * get initiative result
 * get test result
+* get a message from the master
 
 
 ## master all these connected chummers
@@ -56,5 +57,17 @@ After you have started the script with your player and the webserver and player 
 When you start a combat round you need to wait for all of them, all you have chosen in the start [combat](script-runtime#combat-view) turn dialog.
 After that the burden is on you to initiate the tests like described in the [test runtime](script-runtime#probing-sequence), when probing a connected player you get the prepare test dialog at first to define the basic parameters, after that the dialog pops up in the device of your chummer signal his turn.
 
+Currently the following use cases for a gamemaster are supported :
 
-
+* keep track of all characters
+* roll dices for npcs
+* roll hidden dice for player
+* send message to player
+* combat round (ini dice roller)
+* test for
+	* skill test
+	* damage test
+	* defence test
+	* melee attack
+	* ranged attack
+ 
