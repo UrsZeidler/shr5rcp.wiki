@@ -55,7 +55,7 @@ After you have started the script with your player and the webserver and player 
 ![waiting for player dialog](wiki-images/images/waiting-for-player.png)
 
 When you start a combat round you need to wait for all of them, all you have chosen in the start [combat](script-runtime#combat-view) turn dialog.
-After that the burden is on you to initiate the tests like described in the [test runtime](script-runtime#probing-sequence), when probing a connected player you get the prepare test dialog at first to define the basic parameters, after that the dialog pops up in the device of your chummer signal his turn.
+After that the burden is on you to initiate the tests like described in the [test runtime](script-runtime#testing-sequence), when probing a connected player you get the prepare test dialog at first to define the basic parameters, after that the dialog pops up in the device of your chummer signal his turn.
 
 Currently the following use cases for a gamemaster are supported :
 
@@ -65,6 +65,7 @@ Currently the following use cases for a gamemaster are supported :
 * send message to player
 * combat round (ini dice roller)
 * test for
+	* success test
 	* skill test
 	* damage test
 	* defence test
