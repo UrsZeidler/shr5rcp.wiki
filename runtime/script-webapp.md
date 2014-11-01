@@ -1,5 +1,7 @@
 ## runtime webapp
 
+Provides the runtime a game master aiding in several aspects of the gameplay, it was a gamemaster only thing, by adding a web server and app we add a way of collaboration to the application. Players can impersonate their characters and take part in the game flow by filling in their dice result, changing the inventory etc.. 
+
 ### Jo chummer, you can plug your comlink in the deck of your master's PAN.
 
 You can start a webserver which provides a simple web app giving mobile clients access to impersonate a single player character. As we are shadowrunners and don't trust the cooperations this is done with the local area network, LAN. 
