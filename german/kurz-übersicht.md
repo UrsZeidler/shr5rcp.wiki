@@ -1,4 +1,5 @@
 
+* [laufzeit Umgebung](kurz-übersicht#laufzeit-Umgebung)
 * [resourcen basiert](kurz-übersicht#resourcen-basiert)
 	* [Objekte bearbeiten](kurz-übersicht#objekte-bearbeiten)
 	* [Charakter erstellen](kurz-übersicht#charakter-erstellenn)
@@ -7,6 +8,10 @@
 
 
 Eine einfache und schnelle Übersicht über die Arbeitsweise und die Konzepte der Applikation.
+
+## laufzeit Umgebung
+
+Die Laufzeitumgbung simmuliert die Shadowrun Regeln, es ermöglich ein Skrip, das Shadowrun Abenteuer, zu verwalten. Es verwaltet die Spieler und nicht Spieler Charaktere und erfasst die Aktionen. Es ist möglich Proben für die Charaktere abzulegen, Kampfrunden auszuführen usw., per web app können Spieler ihren Charakter während der Spielrunden verwalten.
 
 ## resourcen basiert
 
