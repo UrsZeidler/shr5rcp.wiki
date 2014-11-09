@@ -51,7 +51,7 @@ Currently the following use cases for a player are supported :
 * get test result
 * get a message from the master
 * change the clip or fire mode of a fire weapon
-* change the ammo of fire weapon clip
+* change the ammo of fire weapon clips
 * make transactions on your credsticks
 
 

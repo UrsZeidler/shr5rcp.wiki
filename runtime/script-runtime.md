@@ -46,6 +46,7 @@ The action section displays all characters, the player character and the charact
 * __start timetracking__ To let the game time pass you choose a real time to game time factor after that the clock will start moving.
 * __start combat turn__ Start a combat turn by selecting the combatants. See [combat view](script-runtime#combat-view) for more details.
 * __execute action__ By selecting a character and a test you let the selected character execute an action like a skill test.
+* __send a message__ You can send a message the the selected characters device.
 * __switch placements__ When the placement is done, the players decide to move on, change the scene. 
 
 Currently you can execute the following actions : 
