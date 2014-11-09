@@ -7,7 +7,7 @@ When you want to connect to the current game session you need the bowser applica
 
 ![main app](wiki-images/images/main-app.png) 
 
-When the game session is first started you might want to upload your character to the running script, under the history list you find a form for uploading your character file.
+When the game session is first started you might want to upload your character to the running script, under the history list you find a form for uploading your character file. This you can call 'join the party'.
 
 After you have uploaded your character it is possible to impersonate it.
 

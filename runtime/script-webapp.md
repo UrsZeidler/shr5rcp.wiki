@@ -13,6 +13,7 @@ No external services is needed as we got all the infrastructure and can provide 
 The webserver provides a simple html based web application, so every client with a web browser should be able to use it. There are some jquery java script to do the polling, as http is not the protocol to host applications in general. 
 For now this is kept simple as it is not really the kind of development stuff I like much. We always welcome contributions.
 
+On the machine running the application you can always access the wep app by this url : http://localhost:8089/main , the port is changeable in the preferences. 
 
 ## start the webserver
 
