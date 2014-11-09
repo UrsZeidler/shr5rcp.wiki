@@ -29,7 +29,7 @@ The main screen contains the player you can impersonate and the history of the s
 
 #### impersonate a player
 
-To impersonate a player follow the link on the main screen.
+To impersonate a player follow the link on the main screen. You find detaild description for the player part [here](script-webapp-player).
 ![impersonate player](wiki-images/images/impersonate-character.png)
 On the character screen you can change the inventory of your character, see the history and state, and take part of the game flow as the webapp will display a dialog when it came to tests for your character.
 
