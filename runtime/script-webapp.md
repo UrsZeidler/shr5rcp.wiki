@@ -33,14 +33,6 @@ To impersonate a player follow the link on the main screen.
 ![impersonate player](wiki-images/images/impersonate-character.png)
 On the character screen you can change the inventory of your character, see the history and state, and take part of the game flow as the webapp will display a dialog when it came to tests for your character.
 
-currently as a player you can
-
-* manage the inventory
-* change the clip or fire mode of a fire weapon
-* change the ammo of fire weapon clip
-* make transactions on your credsticks
-
-
 In this dialog you can enter the test result if you want to throw then on your own(skip test), you could also let the program throw the dices.
 
 ![dialog1](wiki-images/images/web-app-dialog-1.png)
@@ -58,6 +50,10 @@ Currently the following use cases for a player are supported :
 * get initiative result
 * get test result
 * get a message from the master
+* change the clip or fire mode of a fire weapon
+* change the ammo of fire weapon clip
+* make transactions on your credsticks
+
 
 
 ## master all these connected chummers
