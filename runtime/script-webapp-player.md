@@ -15,7 +15,7 @@ After you have uploaded your character it is possible to impersonate it.
 
 ![impersonate player](wiki-images/images/impersonate-character.png)
 
-THe main screen contain all the available information, your character has three special slots, left hand right hand and armor, and the inventory, which is a subset of the characters inventory. Depending on the item type theses slots displays information, like the damage code or the number of bullets.
+The main screen contain all the available information, your character has three special slots, left hand right hand and armor, and the inventory, which is a subset of the characters inventory. Depending on the item type theses slots displays information, like the damage code or the number of bullets.
 
 The available credits are calculated by the credstick the character is carrying. 
 
@@ -26,9 +26,10 @@ The available credits are calculated by the credstick the character is carrying.
 When starting with a new and naked character you need to select the item you character is currently carrying from the inventory of your character. The slots for the left/right and armor are filled from the 'In Use' so there are empty the first time. To have an item with your character simple select it in the 'In use' box.
 
 
-### managing transactions
+### make a transaction
 
 Need to pay a beer and a soy burger? 
+
 ![manage-transaction](wiki-images/images/manage-transaction.png)
 
 With the manage transaction you can keep track of the monetary state of your character, choose the credstick and book the amount.
@@ -42,7 +43,7 @@ Some items have additional configure options, they normally have a 'manage' link
 ### firearms
 
 ![manage-firearm](wiki-images/images/manage-firearm.png)
-When you have a spare clip you could changed the magazine of your firearm. Also define the default mode of the firearm will be when in a combat turn. 
+When you have a spare clip you could changed the magazine of your firearm. Also define the default mode the firearm will be when in a combat turn. 
 
 ### magzine
 
