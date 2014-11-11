@@ -42,11 +42,17 @@ Currently you can execute the following actions :
 * Ranged Attack
 * Drain Test  
 
+Skill test example:
+We prepare the test.
 ![p-skill-test](wiki-images/images/prepare-Skill-test.png)
 
-* 
+As you execute an action for a character, the subjects is filled, the _test data_ group contains the properties for a test. When a character wants to use edge with the _push the limit_ option you could check this, the edge will be used. When using with the web app and you roll a hidden test for a connected character the test will not be displayed in the protocol or notified to the player when checking the _hide test_ checkbox.
+
+When you want to define the result of the test you check the _skip test_ and fill out the successes and glitches.
 
 ![p-skill-test-1](wiki-images/images/p-skill-test-1.png)
+
+When you select the skill for the test, 
 
 ### time tracking section
 
