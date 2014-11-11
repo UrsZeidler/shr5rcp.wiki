@@ -43,6 +43,7 @@ Currently you can execute the following actions :
 * Drain Test  
 
 #### Skill test example:
+
 We prepare the test.
 ![p-skill-test](wiki-images/images/prepare-Skill-test.png)
 
@@ -66,6 +67,9 @@ After the test, the result is displayed.
 
 #### Ranged Attacke example
 
+When a ranged attack is initiated in the combat sequence the weapon is defined. With the weapon the limit and if you have set the runtime properties of the item also the skill is defined and filled in by the software. You need to set the target and it's range, the software will calculate the range mod.
+
+![p-skill-test-2](wiki-images/images/p-range-attack-1.png) 
 
 
 ### time tracking section
