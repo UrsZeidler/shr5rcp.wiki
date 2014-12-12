@@ -18,13 +18,16 @@
 
 # dependencies
 
-The application is developed with eclipse http://eclipse.org/downloads/ currently in version 4.3 kepler, I recommend the [Eclipse Modeling Tools](http://eclipse.org/downloads/packages/eclipse-modeling-tools/keplersr1) as it contains most stuff needed. 
+The application is developed with eclipse http://eclipse.org/downloads/ currently in version 4.4 luna, I recommend the [Eclipse Modeling Tools](http://www.eclipse.org/downloads/packages/eclipse-modeling-tools/lunasr1) as it contains most stuff needed. 
+
 
 List of dependencies :
 * [EMF](http://www.eclipse.org/modeling/emf/) of course
 * [EcoreTools](http://eclipse.org/ecoretools/) to work with the ecore diagram files
-* [EMF Client Platform](http://www.eclipse.org/ecp/) 1.2.1
-* [EMFForms](http://eclipse.org/ecp/emfforms/) 1.2.1 
+* [EMF Client Platform](http://www.eclipse.org/ecp/) 
+* [EMFForms](http://eclipse.org/ecp/emfforms/) 
+* [eGit](http://eclipse.org/egit/) 
+* [acceleo](http://www.eclipse.org/acceleo/)
 * [nebular widgets](https://www.eclipse.org/nebula/) 
 	* CdateTime
 	* Paperclip
@@ -40,7 +43,7 @@ I would recommend [cloning the repository](http://wiki.eclipse.org/EGit/User_Gui
 After the initial import of the code you need to set up the target platform this provides you with the dependencies necessary to compile. 
 
 In **build/targetplatform/** you will find the [targetplatform](http://help.eclipse.org/kepler/index.jsp?topic=%2Forg.eclipse.pde.doc.user%2Fconcepts%2Ftarget.htm) for development. You simply open the file in the eclipse targetplatform editor. If you are not familiar with the target platform concept [this vogella tutorial](http://www.vogella.com/tutorials/EclipseTargetPlatform/article.html) is a good overview.
-There is one flaw in this target platform as it references the bable repository on my computer. There is no offical update site by now. So you would need to change or remove first entry.
+
 
 After the target platform has collected all plugins you set it as the targetplatform, finally you will need to set an [api base line](http://wiki.eclipse.org/PDE/API_Tools/User_Guide), and all the compile issues should be solved.
 
@@ -141,9 +144,9 @@ There are a lot of interesting technologies available around the eclipse platfor
 
 # localisation 
 
-The localization of the software falls in three different parts
+The localization of the software divided in three different parts
 
-* The resources, all source [Quelle](shr5-model#quelle) objects can store different names and pages. They can be attached via conext menu on the object ![create-loc](wiki-images/images/localize-object-1.png) 
+* The resources, all source [Quelle](shr5-model#quelle) objects can store different names and pages. They can be attached via context menu on the object ![create-loc](wiki-images/images/localize-object-1.png) 
 
 A localization object is defined by it language code, the name and the page. 
 ![create-loc1](wiki-images/images/localization-2.png) 
@@ -151,6 +154,9 @@ See the [Identifiable](shr5-model#identifiable) contract.
 
 * The application, there are some files where all the strings are stored in a simple name=value format. The model part uses the default resource bundle implementation. 
 * The workbench and the eclipse stuff. These are managed by the [babel project](https://www.eclipse.org/babel/) 
+
+To edit the properties files we use the [http://essiembre.github.io/eclipse-rbe/](https://github.com/essiembre/eclipse-rbe) editor.
+[update site](https://raw.githubusercontent.com/essiembre/eclipse-rbe/master/eclipse-rbe-update-site/site.xml)
 
 The project resources are located here :
 
