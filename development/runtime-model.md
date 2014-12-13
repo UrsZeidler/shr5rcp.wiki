@@ -6,7 +6,7 @@
 
 The complete list of all EClasses in this package.
 
-|[ExtendetData](runtime-model#extendetdata)|[Enviorment](runtime-model#enviorment)|[NahkampModifikationen](runtime-model#nahkampmodifikationen)|[ExtendetDataAware](runtime-model#extendetdataaware)|[PhyicalState](runtime-model#phyicalstate)|[RuntimeCharacter](runtime-model#runtimecharacter)|[Team](runtime-model#team)|[AbstractExtendetDataAware](runtime-model#abstractextendetdataaware)|[GruntTeam](runtime-model#gruntteam)|[GruntRuntimeCharacter](runtime-model#gruntruntimecharacter)| 
+|[ExtendetData](runtime-model#extendetdata)|[Enviorment](runtime-model#enviorment)|[NahkampModifikationen](runtime-model#nahkampmodifikationen)|[ExtendetDataAware](runtime-model#extendetdataaware)|[PhyicalState](runtime-model#phyicalstate)|[RuntimeCharacter](runtime-model#runtimecharacter)|[Team](runtime-model#team)|[AbstractExtendetDataAware](runtime-model#abstractextendetdataaware)|[GruntTeam](runtime-model#gruntteam)|[GruntRuntimeCharacter](runtime-model#gruntruntimecharacter)|[Vehicle](runtime-model#vehicle)|[Drone](runtime-model#drone)|[MatrixDevice](runtime-model#matrixdevice)|[RiggerConsole](runtime-model#riggerconsole)|[Cyberdeck](runtime-model#cyberdeck)| 
 
 
 
@@ -69,6 +69,8 @@ name | type | cardinality | changeable | doc
 ----|----|---|---|---
 chracterIsDown|EBoolean|0-1|true|
 enemyCloseCombat|EInt|0-1|true|
+characterRunning|EBoolean|0-1|true|
+characterProne|EBoolean|0-1|true|
 
 
 
@@ -149,6 +151,12 @@ overDead|EInt|0-1|false|
 **all super types :**
 |[ExtendetDataAware](runtime-model#extendetdataaware)| 
 
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+usedEdge|EInt|0-1|true|Counts the edge used.
+
 **references**
 
 name | type | containment | cardinality | changeable | doc
@@ -160,6 +168,11 @@ inUse|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|false|0-*|true|
 armor|[Kleidung](shr5-model#kleidung)|false|0-1|true|
 
 
+**methods**
+
+name | doc
+----|---|---|---|---|---
+canUseEdge|Simple method to decide if the character has edge left.
 
 [_back to top_](runtime-model#concret-classes-in-the-model-runtime)
 
@@ -248,6 +261,123 @@ buildMembers|
 
 **all super types :**
 |[ExtendetDataAware](runtime-model#extendetdataaware)|[AbstractExtendetDataAware](runtime-model#abstractextendetdataaware)|[PhyicalState](runtime-model#phyicalstate)| 
+
+
+
+
+[_back to top_](runtime-model#concret-classes-in-the-model-runtime)
+
+## Vehicle
+
+ kind  |
+---|
+Abstract|	
+
+
+
+
+**direct super types :**
+|[AbstractExtendetDataAware](runtime-model#abstractextendetdataaware)|
+
+**all super types :**
+|[ExtendetDataAware](runtime-model#extendetdataaware)| 
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+vehicleCondition|EInt|0-1|true|
+modus|[InterfaceModus](shr5-model#interfacemodus)|0-1|true|
+currentSpeed|EInt|0-1|true|
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+vehicle|[Fahrzeug](shr5-model#fahrzeug)|false|1-1|true|
+
+
+
+[_back to top_](runtime-model#concret-classes-in-the-model-runtime)
+
+## Drone
+
+ kind  |
+---|
+![Drone](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.runtime.edit/icons/full/obj16/Drone.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[Vehicle](runtime-model#vehicle)|
+
+**all super types :**
+|[ExtendetDataAware](runtime-model#extendetdataaware)|[AbstractExtendetDataAware](runtime-model#abstractextendetdataaware)| 
+
+
+
+
+[_back to top_](runtime-model#concret-classes-in-the-model-runtime)
+
+## MatrixDevice
+
+ kind  |
+---|
+![MatrixDevice](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.runtime.edit/icons/full/obj16/MatrixDevice.gif) Concrete|
+
+
+
+
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+matrixCondition|EInt|0-1|true|
+marks|EInt|0-1|true|
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+device|[MatrixDevice](shr5-model#matrixdevice)|false|1-1|true|
+
+
+
+[_back to top_](runtime-model#concret-classes-in-the-model-runtime)
+
+## RiggerConsole
+
+ kind  |
+---|
+![RiggerConsole](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.runtime.edit/icons/full/obj16/RiggerConsole.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[MatrixDevice](runtime-model#matrixdevice)|
+
+
+
+
+
+[_back to top_](runtime-model#concret-classes-in-the-model-runtime)
+
+## Cyberdeck
+
+ kind  |
+---|
+![Cyberdeck](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.runtime.edit/icons/full/obj16/Cyberdeck.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[MatrixDevice](runtime-model#matrixdevice)|
+
 
 
 

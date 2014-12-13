@@ -6,7 +6,7 @@
 
 The complete list of all EClasses in this package.
 
-|[Script](scripting-model#script)|[Placement](scripting-model#placement)|[TimeFrame](scripting-model#timeframe)|[ScriptHistory](scripting-model#scripthistory)| 
+|[Script](scripting-model#script)|[Placement](scripting-model#placement)|[TimeFrame](scripting-model#timeframe)|[ScriptHistory](scripting-model#scripthistory)|[Scripts](scripting-model#scripts)| 
 
 
 
@@ -122,6 +122,33 @@ name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
 commandStack|[ExecutionStack](gameplay-model#executionstack)|true|0-1|true|
 currentPlacement|[Placement](scripting-model#placement)|false|0-1|true|
+
+
+
+[_back to top_](scripting-model#concret-classes-in-the-model-scripting)
+
+## Scripts
+
+ kind  |
+---|
+![Scripts](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.scripting.edit/icons/full/obj16/Scripts.gif) Concrete|
+
+
+A container for the scripts.
+
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+name|EString|1-1|true|
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+stories|[Script](scripting-model#script)|true|0-*|true|
 
 
 

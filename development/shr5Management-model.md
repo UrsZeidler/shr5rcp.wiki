@@ -1099,6 +1099,7 @@ The shr5 rule generator collects the main rules for all character generation.
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
 shr5Generator|[Shr5System](shr5management-model#shr5system)|false|0-1|false|The shr5Generator connects to the system.
+allowedSources|[SourceBook](shr5-model#sourcebook)|false|0-*|true|
 
 
 **methods**
@@ -1112,6 +1113,7 @@ hasNotMoreSpecalism|Not more that shr5System.numberSpecalism for one skill.
 hasNoAttributesOverSpeciesAtt|No attribute over the defined species max value. There could be an exception defined by a modificator with the species max attributes.
 hasNoConstrainVoilation|No attribute over the defined species max value. There could be an exception defined by a modificator with the species max attributes.
 hasLifestyleChoosen|No attribute over the defined species max value. There could be an exception defined by a modificator with the species max attributes.
+hasOnlyAllowedSources|No attribute over the defined species max value. There could be an exception defined by a modificator with the species max attributes.
 
 [_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 

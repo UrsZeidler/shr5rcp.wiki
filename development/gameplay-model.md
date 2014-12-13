@@ -11,6 +11,8 @@
 * [SuccesTestCmd](gameplay-model#succestestcmd)
 * [MeeleAttackCmd](gameplay-model#meeleattackcmd)
 * [RangedAttackCmd](gameplay-model#rangedattackcmd)
+* [DrainCommand](gameplay-model#draincommand)
+* [CombatSpellCmd](gameplay-model#combatspellcmd)
 
 
 These are all the Probes.
@@ -20,7 +22,7 @@ These are all the Probes.
 
 The complete list of all EClasses in this package.
 
-|[ExecutionStack](gameplay-model#executionstack)|[DamageTest](gameplay-model#damagetest)|[Command](gameplay-model#command)|[SubjectCommand](gameplay-model#subjectcommand)|[SkillTestCmd](gameplay-model#skilltestcmd)|[OpposedSkillTestCmd](gameplay-model#opposedskilltestcmd)|[Initative](gameplay-model#initative)|[ExecutionProtocol](gameplay-model#executionprotocol)|[Probe](gameplay-model#probe)|[ProbeCommand](gameplay-model#probecommand)|[PhaseCmd](gameplay-model#phasecmd)|[CombatTurn](gameplay-model#combatturn)|[SuccesTest](gameplay-model#succestest)|[ExtendetSkillTestCmd](gameplay-model#extendetskilltestcmd)|[DefensTestCmd](gameplay-model#defenstestcmd)|[SuccesTestCmd](gameplay-model#succestestcmd)|[InitativePass](gameplay-model#initativepass)|[CommandWrapper](gameplay-model#commandwrapper)|[ComplexAction](gameplay-model#complexaction)|[SimpleAction](gameplay-model#simpleaction)|[SimpleActions](gameplay-model#simpleactions)|[FreeAction](gameplay-model#freeaction)|[InterruptAction](gameplay-model#interruptaction)|[SetFeatureCommand](gameplay-model#setfeaturecommand)|[MeeleAttackCmd](gameplay-model#meeleattackcmd)|[RangedAttackCmd](gameplay-model#rangedattackcmd)|[Intervall](gameplay-model#intervall)|[ProbeMod](gameplay-model#probemod)| 
+|[ExecutionStack](gameplay-model#executionstack)|[DamageTest](gameplay-model#damagetest)|[Command](gameplay-model#command)|[SubjectCommand](gameplay-model#subjectcommand)|[SkillTestCmd](gameplay-model#skilltestcmd)|[OpposedSkillTestCmd](gameplay-model#opposedskilltestcmd)|[Initative](gameplay-model#initative)|[ExecutionProtocol](gameplay-model#executionprotocol)|[Probe](gameplay-model#probe)|[ProbeCommand](gameplay-model#probecommand)|[PhaseCmd](gameplay-model#phasecmd)|[CombatTurn](gameplay-model#combatturn)|[SuccesTest](gameplay-model#succestest)|[ExtendetSkillTestCmd](gameplay-model#extendetskilltestcmd)|[DefensTestCmd](gameplay-model#defenstestcmd)|[SuccesTestCmd](gameplay-model#succestestcmd)|[InitativePass](gameplay-model#initativepass)|[CommandWrapper](gameplay-model#commandwrapper)|[ComplexAction](gameplay-model#complexaction)|[SimpleAction](gameplay-model#simpleaction)|[SimpleActions](gameplay-model#simpleactions)|[FreeAction](gameplay-model#freeaction)|[InterruptAction](gameplay-model#interruptaction)|[SetFeatureCommand](gameplay-model#setfeaturecommand)|[MeeleAttackCmd](gameplay-model#meeleattackcmd)|[RangedAttackCmd](gameplay-model#rangedattackcmd)|[Intervall](gameplay-model#intervall)|[ProbeMod](gameplay-model#probemod)|[SetExtendetData](gameplay-model#setextendetdata)|[SemanticAction](gameplay-model#semanticaction)|[DrainCommand](gameplay-model#draincommand)|[SpellCommand](gameplay-model#spellcommand)|[CombatSpellCmd](gameplay-model#combatspellcmd)| 
 
 
 
@@ -40,7 +42,7 @@ The execution stack holds the current command and the execution protokoll.
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
 currentCommand|[Command](gameplay-model#command)|false|0-1|true|
-protocol|[ExecutionProtocol](gameplay-model#executionprotocol)|true|1-1|true|
+protocol|[ExecutionProtocol](gameplay-model#executionprotocol)|true|1-1|true|Holds the instance of the protocol.
 
 
 **methods**
@@ -99,12 +101,13 @@ date|[ShrDate](shr5-model#shrdate)|0-1|true|The game date the command is execute
 cmdCallback|[CommandCallback](gameplay-model#commandcallback)|0-1|true|A callback interface for configuring the command.
 executing|EBoolean|1-1|true|This flag is true as long the command is executed.
 canExecute|EBoolean|1-1|false|A flag indication if the command is propper configured.
+hidden|EBoolean|0-1|true|Should the command not be notified and written in the history.
 
 **references**
 
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
-subCommands|[Command](gameplay-model#command)|true|0-*|true|
+subCommands|[Command](gameplay-model#command)|true|0-*|true|A command can contains many sub commands.
 
 
 **methods**
@@ -230,7 +233,7 @@ nextPass|
 ![ExecutionProtocol](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/ExecutionProtocol.gif) Concrete|
 
 
-
+Holds all the executed commands.
 
 
 
@@ -265,6 +268,9 @@ glitches|EInt|1-1|true|
 limit|EInt|0-1|true|The maximum hits counting for the probe.
 probeState|[ProbeState](gameplay-model#probestate)|1-1|false|
 skipTest|EBoolean|1-1|true|Skips the probe and uses the vaules raw.
+pushTheLimit|EBoolean|0-1|true|
+secondChance|EBoolean|0-1|true|
+closeCall|EBoolean|0-1|true|
 
 **references**
 
@@ -582,8 +588,8 @@ Abstract|
 
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
-action1|[SimpleAction](gameplay-model#simpleaction)|true|1-1|true|
-action2|[SimpleAction](gameplay-model#simpleaction)|true|1-1|true|
+action1|[SimpleAction](gameplay-model#simpleaction)|true|0-1|true|
+action2|[SimpleAction](gameplay-model#simpleaction)|true|0-1|true|
 
 
 
@@ -712,6 +718,7 @@ name | type | cardinality | changeable | doc
 ----|----|---|---|---
 modus|[FeuerModus](shr5-model#feuermodus)|0-1|true|
 range|EInt|0-1|true|
+numberOfShoots|EInt|0-1|true|The number of shoots beeing fired.
 
 **references**
 
@@ -739,7 +746,7 @@ weapon|[AbstaktFernKampfwaffe](shr5-model#abstaktfernkampfwaffe)|false|0-1|true|
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
 quantities|EInt|1-1|true|
-units|[TimeUnits](gameplay-model#timeunits)|1-1|true|
+units|[TimeUnits](shr5-model#timeunits)|1-1|true|
 
 
 
@@ -773,28 +780,141 @@ type|[ExtendetData](runtime-model#extendetdata)|true|1-1|true|Defines the type o
 
 [_back to top_](gameplay-model#concret-classes-in-the-model-gameplay)
 
+## SetExtendetData
+
+ kind  |
+---|
+![SetExtendetData](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/SetExtendetData.gif) Concrete|
+
+
+Is used to the the extendet data via command.
+
+**direct super types :**
+|[Command](gameplay-model#command)|
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+value|EJavaObject|0-1|true|
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+dataAware|[AbstractExtendetDataAware](runtime-model#abstractextendetdataaware)|false|1-1|true|The target to set the extendet data to.
+data|[ExtendetData](runtime-model#extendetdata)|true|1-1|true|
+
+
+
+[_back to top_](gameplay-model#concret-classes-in-the-model-gameplay)
+
+## SemanticAction
+
+ kind  |
+---|
+![SemanticAction](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/SemanticAction.gif) Concrete|
+
+
+Is used to define some informtion passing on in the gameplay.
+
+**direct super types :**
+|[SubjectCommand](gameplay-model#subjectcommand)|
+
+**all super types :**
+|[Command](gameplay-model#command)| 
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+type|[SemanticType](gameplay-model#semantictype)|0-1|true|
+message|EString|0-1|true|The message.
+
+
+
+
+[_back to top_](gameplay-model#concret-classes-in-the-model-gameplay)
+
+## DrainCommand
+
+ kind  |
+---|
+![DrainCommand](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/DrainCommand.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[ProbeCommand](gameplay-model#probecommand)|
+
+**all super types :**
+|[Command](gameplay-model#command)|[SubjectCommand](gameplay-model#subjectcommand)|[Probe](gameplay-model#probe)|[SuccesTest](gameplay-model#succestest)| 
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+damage|EInt|1-1|true|
+damageType|[SchadensTyp](shr5-model#schadenstyp)|0-1|true|
+
+
+
+
+[_back to top_](gameplay-model#concret-classes-in-the-model-gameplay)
+
+## SpellCommand
+
+ kind  |
+---|
+Abstract|	
+
+
+
+
+**direct super types :**
+|[ProbeCommand](gameplay-model#probecommand)|
+
+**all super types :**
+|[Command](gameplay-model#command)|[SubjectCommand](gameplay-model#subjectcommand)|[Probe](gameplay-model#probe)|[SuccesTest](gameplay-model#succestest)| 
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+spell|[Zauber](shr5-model#zauber)|false|1-1|true|
+
+
+
+[_back to top_](gameplay-model#concret-classes-in-the-model-gameplay)
+
+## CombatSpellCmd
+
+ kind  |
+---|
+![CombatSpellCmd](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.gameplay.model.edit/icons/full/obj16/CombatSpellCmd.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[SpellCommand](gameplay-model#spellcommand)|
+
+**all super types :**
+|[Command](gameplay-model#command)|[SubjectCommand](gameplay-model#subjectcommand)|[Probe](gameplay-model#probe)|[SuccesTest](gameplay-model#succestest)|[ProbeCommand](gameplay-model#probecommand)| 
+
+
+
+
+[_back to top_](gameplay-model#concret-classes-in-the-model-gameplay)
+
 # all enums
 
 The complete list of all EEnums in this package.
 
-|[TimeUnits](gameplay-model#timeunits)|[InterruptType](gameplay-model#interrupttype)|[ProbeState](gameplay-model#probestate)|[SuccesTestState](gameplay-model#succesteststate)| 
+|[InterruptType](gameplay-model#interrupttype)|[ProbeState](gameplay-model#probestate)|[SuccesTestState](gameplay-model#succesteststate)|[SemanticType](gameplay-model#semantictype)| 
 
-
-## TimeUnits
-
-
-
-name | literal | value | doc
-----|----|---|---
-sec|sec|0|
-min|min|1|
-hour|hour|2|
-day|day|3|
-week|week|4|
-month|month|5|
-year|year|6|
-
-[_back to top_](gameplay-model#concret-classes-in-the-model-gameplay)
 
 ## InterruptType
 
@@ -831,6 +951,18 @@ name | literal | value | doc
 ----|----|---|---
 succes|succes|0|
 failure|failure|1|
+
+[_back to top_](gameplay-model#concret-classes-in-the-model-gameplay)
+
+## SemanticType
+
+The type of semanitc action.
+
+name | literal | value | doc
+----|----|---|---
+talk|talk|0|
+gesture|gesture|1|
+description|description|2|
 
 [_back to top_](gameplay-model#concret-classes-in-the-model-gameplay)
 
