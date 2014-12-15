@@ -25,7 +25,7 @@ This model describes the basic elements, the building blocks, in the model and t
 ## management
 
 The management container mainly serve the purpose to reduce the number of create able child objects to the one a gamemaster need to access in most times.
-(GameMasertManagement)[wiki-images/model-images/GameMasterManagement.png]
+![GameMasertManagement](wiki-images/model-images/GameMasterManagement.png)
 
 
 
