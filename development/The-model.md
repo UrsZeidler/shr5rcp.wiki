@@ -25,7 +25,7 @@ This model describes the basic elements, the building blocks, in the model and t
 ## management
 
 The management container mainly serve the purpose to reduce the number of create able child objects to the one a gamemaster need to access in most times.
-[[wiki-images/model-images/GameMasterManagement.png]]
+(GameMasertManagement)[wiki-images/model-images/GameMasterManagement.png]
 
 
 
@@ -54,7 +54,7 @@ The Character generators start with the abstract generator, which defines the ba
 ![abstract generator](wiki-images/model-images/shr5Management-abstract-generator.png)
 A generator always need to be connected to a generator system. You could define several of generator systems and work with them parallel as each generator is linked to one system.
 
-Currently we have three generator systems implemented. The [freestyle](generators#freestyle) and the [[shr5 generator]] and a [karma based]() one.
+Currently we have three generator systems implemented. The [freestyle](generators#freestyle) and the [shr5 generator](generators#shr5-core-rule-generator) and a [karma based](generators#the-shr5-karma-based-generator) one.
 
 Another karma base generator is available but will need 
 
