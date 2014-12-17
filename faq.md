@@ -72,3 +72,8 @@ _Q : Why has each character a child node with the same editor. (Spieler Charakte
 A : In short, because it is a debug view and you are looking at the inner parts of the character. The character is defined by to main objects, the [managed character](shr5Management-model#managedcharacter) which contains the [persona](shr5-model#abstraktpersona), only together there are a valid character.
 
 
+_Q : Spieler mgmt my player (What does this node do?)_
+
+A : It is meant as container for the player objects, when a gamemaster plays with several groups he want to separate the player, with different 'player group' it is simple.
+
+
