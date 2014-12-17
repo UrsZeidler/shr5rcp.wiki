@@ -39,8 +39,6 @@ For now you can edit the cyberware directly, after adding it to you character an
 [editing the character](Using the application#editing-the-character).
 To solve this we will need the correct definition of all these stuff, and the import we did are only example, or a working ground.
 This is the corresponding issue : [update the resources](https://github.com/UrsZeidler/shr5rcp/issues/1)
- 
-
 
 
 Q : How do you select multiple levels of the same Adept Power? Or any kind of objects.
@@ -48,8 +46,29 @@ Q : How do you select multiple levels of the same Adept Power? Or any kind of ob
 A : Just open up the dialog again.
 It's a technical thing, the dialog simply want to move the selected object in your character(this is the current behavior), but the objects you select get copied to the character, that's why you can select the same object the next time again.
 
+
 Q : Some times labels don't get updates, when I close the editor of an objects are the data lost ?
 
 A : Simply no, all editing is done directly in the objects. Closing the application is an other part, the model is loaded in the memory so it would need to be saved on the hardisk. When you close the application and have changes in the resources, the application should ask you to save. 
+
+
+Q : I am able to add mgmt nodes endlessly inside of a script. Not a bug but senseless stuff should be prevented (I think stuff like this deserves its own issue and i might create one if i have gathered enough knowledge about the program and how it does work). **Does a mgmt node inside of a script makes any sense at all?**
+
+A : When you think of the mgmt nodes as folders to organize thinks, it makes quite a lot sense. The mgmt node in the script is necessary when you want to export it, there you could store all the npc of the script, and when you give some one the script export file, all stuff is contained.
+
+
+Q : What does the "Script History" node do?
+
+A : The script history stores all commands of the execution stack, also a written version, as long a script is running all command executed are stored there. When the script is done, you could export the script or move it when you want to keep it. When you start a script from the beginning, not continuing it, the history is newly created to store the new session. 
+
+
+Q : Does the 'Player mgmnt my player' node need all the generators? (I have read the wiki about it but still am unsure)
+
+A : No it don't, these generator nodes are meant as example, these are character generation processes not finished.
+
+
+Q : Why has each character a child node with the same editor. (Spieler Charakter Ki Adept Gunter von Kintzel) -> (Ki Adept Gunter von Kintzel). Would it be possible to pull the child nodes one level up in the hierarchy?
+
+A : In short, because it is a debug view ans you are looking at the inner parts of the character. The character is defined by to main objects, the [managed character](shr5Management-model#managedcharacter) which contains the [persona](shr5-model#abstraktpersona), only together there are a valid character.
 
 
