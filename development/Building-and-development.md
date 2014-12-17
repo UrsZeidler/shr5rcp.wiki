@@ -80,7 +80,7 @@ Feel invited to participate.
 
 ## providing examples
 
-To provide examples you simply need to export the resource, you can open an issue and add a link to an external resources like google drive, or send the file, we would prefer zipped, per email to sr5rcp@urszeidler.de.
+To provide examples you simply need to export the resource, you can open an issue and add a link to an external resources like google drive, or send the file, we would prefer zipped, per email to shr5rcp@urszeidler.de.
 
 ### providing model resources
 
