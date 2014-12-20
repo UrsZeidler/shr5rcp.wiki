@@ -2248,8 +2248,8 @@ A credstick can hold money and has a transactions log.
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-maxValue|EInt|1-1|true|
-currentValue|EBigDecimal|0-1|false|
+maxValue|EInt|1-1|true|The max value of money the credstick can store.
+currentValue|EBigDecimal|0-1|false|The current balance is the summ of all transactions.
 
 **references**
 
@@ -2276,7 +2276,7 @@ This interface is used to define items coming in great numbers like amunition an
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-anzahl|EInt|0-1|true|The current count of items.
+anzahl|EInt|0-1|true|The current quantity of items.
 proAnzahl|EInt|0-1|true|Defines the number of items for the cost, if the element is a GeldWert.
 
 
@@ -2304,14 +2304,14 @@ The ammunition defines the damage modifcation the ammunition does.
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
 damageType|[SchadensTyp](shr5-model#schadenstyp)|0-1|true|
-damageMod|EInt|0-1|true|
-armorMod|EInt|0-1|true|
+damageMod|EInt|0-1|true|The damage modifation of the ammo, this value is added to the damage value of the weapon when used.
+armorMod|EInt|0-1|true|The armor modifation of the ammo, this value is added to the armor piercing of the weapon when used.
 
 **references**
 
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
-type|[Reichweite](shr5-model#reichweite)|false|1-1|true|
+type|[Reichweite](shr5-model#reichweite)|false|1-1|true|The categorie of the ammo, the ammo can be used in every weapon with the same range category.
 
 
 
@@ -2348,7 +2348,7 @@ Modificator attributes are used to define additional aspects.
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-dienste|EInt|0-1|true|
+dienste|EInt|0-1|true|The numer of services the bound spirit will provide.
 
 **references**
 
@@ -3009,7 +3009,7 @@ Interface|
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-deviceRating|EInt|1-1|true|
+deviceRating|EInt|1-1|true|The device rating, it defines the basic properties of a matrix device.
 
 
 

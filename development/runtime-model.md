@@ -128,7 +128,7 @@ name | type | cardinality | changeable | doc
 ----|----|---|---|---
 physicalDamage|EInt|0-1|true|
 mentalDamage|EInt|0-1|true|
-zustand|[Zustand](runtime-model#zustand)|0-1|true|
+zustand|[Zustand](runtime-model#zustand)|0-1|true|The character state, can be ok, dying ... stunned.
 overDead|EInt|0-1|false|
 
 
@@ -162,10 +162,10 @@ usedEdge|EInt|0-1|true|Counts the edge used.
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
 character|[ManagedCharacter](shr5management-model#managedcharacter)|false|1-1|true|
-rightHand|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|false|0-1|true|
-leftHand|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|false|0-1|true|
-inUse|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|false|0-*|true|
-armor|[Kleidung](shr5-model#kleidung)|false|0-1|true|
+rightHand|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|false|0-1|true|The item in the right hand of the character.
+leftHand|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|false|0-1|true|The item in the left hand of the character.
+inUse|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|false|0-*|true|The items the character carries right know, it is a subset of the characters inventory.
+armor|[Kleidung](shr5-model#kleidung)|false|0-1|true|The cloth the character curently uses.
 
 
 **methods**
@@ -236,7 +236,7 @@ Abstract|
 
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
-gruntGroup|[GruntGroup](shr5management-model#gruntgroup)|false|1-1|true|
+gruntGroup|[GruntGroup](shr5management-model#gruntgroup)|false|1-1|true|Links to a grunt group, for each member a runtime represatation is created.
 
 
 **methods**

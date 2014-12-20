@@ -68,8 +68,8 @@ streetCred|EInt|0-1|false|
 notoriety|EInt|0-1|false|
 notorietyBasic|EInt|0-1|true|
 publicAwareness|EInt|0-1|true|
-karmaGaint|EInt|0-1|false|
-currentKarma|EInt|0-1|false|
+karmaGaint|EInt|0-1|false|The karma the characters has currenly at his disposal.
+currentKarma|EInt|0-1|false|The complete karma the character has gained over the time.
 
 **references**
 
@@ -799,7 +799,7 @@ loyality|EInt|0-1|true|
 
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
-character|[ManagedCharacter](shr5management-model#managedcharacter)|false|1-1|true|
+character|[ManagedCharacter](shr5management-model#managedcharacter)|false|1-1|true|The linked character.
 
 
 
@@ -938,14 +938,14 @@ type|[EClass](ecore-model#eclass)|false|1-1|true|
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-numberOfW|EInt|0-1|true|
-moneyFactor|EInt|0-1|true|
+numberOfW|EInt|0-1|true|The number of d6 to define the start money.
+moneyFactor|EInt|0-1|true|The factor for the start money.
 
 **references**
 
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
-lifeStyles|[Lifestyle](shr5-model#lifestyle)|false|0-*|true|
+lifeStyles|[Lifestyle](shr5-model#lifestyle)|false|0-*|true|A list of lifestyles this lifestyle to money description applies to.
 
 
 
@@ -968,7 +968,7 @@ This is a grunt group.
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-professionalRating|EInt|0-1|true|
+professionalRating|EInt|0-1|true|The professional rating of this grunt group.
 
 **references**
 
@@ -996,13 +996,13 @@ This decribes the members of a grunt group. So this defines a group of simular c
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-count|EInt|1-1|true|
+count|EInt|1-1|true|The number of npcs.
 
 **references**
 
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
-nsc|[NonPlayerCharacter](shr5management-model#nonplayercharacter)|false|1-1|true|
+nsc|[NonPlayerCharacter](shr5management-model#nonplayercharacter)|false|1-1|true|The npc of the grunt members.
 
 
 
@@ -1099,7 +1099,7 @@ The shr5 rule generator collects the main rules for all character generation.
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
 shr5Generator|[Shr5System](shr5management-model#shr5system)|false|0-1|false|The shr5Generator connects to the system.
-allowedSources|[SourceBook](shr5-model#sourcebook)|false|0-*|true|
+allowedSources|[SourceBook](shr5-model#sourcebook)|false|0-*|true|A list of sources which are allowed when building a character.
 
 
 **methods**
@@ -1173,14 +1173,14 @@ Defines a constrain for the source element by holding a list of other elements a
 
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
-constrainType|[QuellenConstrainType](shr5management-model#quellenconstraintype)|0-1|true|
+constrainType|[QuellenConstrainType](shr5management-model#quellenconstraintype)|0-1|true|The kind of constrain, like not Together ...
 
 **references**
 
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
-source|[Quelle](shr5-model#quelle)|false|1-1|true|
-targets|[Quelle](shr5-model#quelle)|false|0-*|true|
+source|[Quelle](shr5-model#quelle)|false|1-1|true|The source object for this constraint.
+targets|[Quelle](shr5-model#quelle)|false|0-*|true|A list of objects applying the constrain.
 
 
 
