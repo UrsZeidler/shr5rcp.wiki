@@ -9,6 +9,8 @@ To start a script you choose the __start script__ action and select the script y
 
 When starting a new session, you need to select your player characters. All committed characters can be selected.
 
+A quick fight is available in the script menu see [script-quick-combat](script-quick-combat)
+
 
 ## runtime view
 
