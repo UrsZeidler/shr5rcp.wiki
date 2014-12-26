@@ -17,7 +17,7 @@ after selecting the npcs the script is created and started, and as it is newly c
 
 in the combat wizard you select the enemies, the time, and the name. Note you can add the npc as often as you like, to create two gangers add them twice.
 
-when you are finished, the created script is started.
+when you are finished, the created script is started
 
 ## step two selecting players
 
