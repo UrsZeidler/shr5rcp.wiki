@@ -13,9 +13,18 @@ For now it contains :
 
 A small german instruction : [kurz übersicht](kurz-übersicht)
 
+see the upcoming and past changes : [changelog](https://github.com/UrsZeidler/shr5rcp/blob/master/build/etc/ChangeLog)
+
+### contact 
+
 Also checkout the [contributing section](Building and development#contributing).
 
-see the upcoming and past changes : [changelog](https://github.com/UrsZeidler/shr5rcp/blob/master/build/etc/ChangeLog)
+ If you are not part of the github community you could use other channels to contact:
+ 
+ * diaspora: [shr5rcp@pod.geraspora.de](https://pod.geraspora.de/people/94e9fef074180132e8774860008dbc6c), a Community-run, Distributed [Social-network](https://joindiaspora.com/)
+ * email: shr5rcp@noreply.github.com 
+ * twitter: [@shr5rcp](https://twitter.com/shr5rcp)
+
 
 editor examples :
 [[wiki-images/images/editor-examples.png]]
