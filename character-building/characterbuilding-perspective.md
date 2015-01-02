@@ -18,7 +18,13 @@ The validation view get updated when the character changes you can flip the edit
 
 # character generator wizard
 
-The character generator wizard is available in the **character menu**  it help to create a character generator in a few simple steps. At first you need to select a generator kind 
+The character generator wizard is available in the **character menu** ![generator-wizard](wiki-images/images/character-generator-wizard-menu.png) it help to create a character generator in a few simple steps. At first you need to select a generator kind 
+
+three generator kinds are supported
+
+* freestyle
+* shr5 priority (core rules)
+* shr5 karma
 
 ![wizard](wiki-images/images/character-generator-wizard1.png)
 
