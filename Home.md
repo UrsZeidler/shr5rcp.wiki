@@ -25,17 +25,15 @@ Also checkout the [contributing section](Building and development#contributing).
  * email: shr5rcp@noreply.github.com 
  * twitter: [@shr5rcp](https://twitter.com/shr5rcp)
 
-![about](wiki-images/images/installation-details-view-log.png)
-
 editor examples :
 [[wiki-images/images/editor-examples.png]]
 
 runtime example
-![o2](wiki-images/images/combat-view-in-action.png)
+[[wiki-images/images/combat-view-in-action.png]]
 
-![o1](wiki-images/images/simpleOverview.png)
-![o4](wiki-images/images/character.png)
+[[wiki-images/images/simpleOverview.png]]
+[[wiki-images/images/character.png]]
 There are several customized editors to edit the resources.
-![o5](wiki-images/images/fwgui.png)
+[[wiki-images/images/fwgui.png]]
 
-![o6](wiki-images/images/cyberdeck-1.png)
+[[wiki-images/images/cyberdeck-1.png]]
