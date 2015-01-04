@@ -25,6 +25,7 @@ Also checkout the [contributing section](Building and development#contributing).
  * email: shr5rcp@noreply.github.com 
  * twitter: [@shr5rcp](https://twitter.com/shr5rcp)
 
+![about](wiki-images/images/installation-details-view-log.png)
 
 editor examples :
 ![example](wiki-images/images/editor-examples.png)
