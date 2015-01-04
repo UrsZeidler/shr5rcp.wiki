@@ -1,11 +1,11 @@
 # Welcome to the shr5rcp wiki!
 
-Shr5rcp stand for shadowrun 5.0 rich client platform, it is client based software to created and manage shadowrun characters and all the resources describe in the sorcebooks. Shadowrun is a pen and paper rpg ([http://www.shadowruntabletop.com/](http://www.shadowruntabletop.com/))
+Shr5rcp stand for shadowrun 5.0 rich client platform, it is client based software to created and manage shadowrun characters and all the resources describe in the source books. Shadowrun is a pen and paper rpg ([http://www.shadowruntabletop.com/](http://www.shadowruntabletop.com/))
 
 For now it contains :
 * [a runtime](script-runtime) a script and combat view let you use all stuff, making tests, manages combat turns etc. the players can now collaborate by impersonating their character instances, check ou the [web-app](script-webapp).
 * [karma based](generators#the-shr5-karma-based-generator) character generator
-* [editors](editing) for the resources objects
+* [editors](editing) for the resources objects and [wizards](createItemWizard) to create new ones
 * [shadowrun 5 character generator](generators#shr5-core-rule-generator) after the core rule book 
 * a simple character sheet
 * [grunt editor](generators#grunts) and sheet
@@ -13,7 +13,7 @@ For now it contains :
 
 A small german instruction : [kurz übersicht](kurz-übersicht)
 
-see the upcoming and past changes : [changelog](https://github.com/UrsZeidler/shr5rcp/blob/master/build/etc/ChangeLog)
+see the upcoming and past changes : [changelog](release-notes)
 
 ### contact 
 

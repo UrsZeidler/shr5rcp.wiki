@@ -20,7 +20,7 @@ To build a character two things are needed, a **generator system** which describ
 
 As it would be possible to create a character "by hand" with the editors, it would be hard to keep track with all theses constrains described in the core rule book. So to create a character you use a generator object which keeps track of all the constrains and the choices you made to define it.
 
-A **generator** is a builder to create one character, and is connected to a generator system, which describes the rules and options the user can choose. The **generator system** is a set of objects describing the rules and constrains for building a character. It defines the start end exchange values and the limit constrains when building a system conform character. 
+A **generator** is a builder to create one character, and is connected to a generator system, which describes the rules and options the user can choose as we support many. The **generator system** is a set of objects describing the rules and constrains for building a character. It defines the start end exchange values and the limit constrains when building a system conform character. 
 
 You can use a wizard to build a [generator](characterbuilding-perspective#character-generator-wizard).
 

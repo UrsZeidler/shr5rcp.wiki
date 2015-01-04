@@ -9,8 +9,13 @@ You can open a script in the model viewer as it is an object like all other obje
 
 ## script
 
-The script is a describable holding the name and and image. The script object also contains the history while playing. Also the script defines the entry point, the first placement. Normally a kind of instruction. "Let the games begin."
+The script is a describable holding the name and and image. The script object also contains the history while playing. Also the script defines the entry point, the first placement. Normally a kind of instruction. "Let the games begin." The placement graph is displayed to gives you a simple overview over the different placements/scenes and how there are connected.
 ![script editor](wiki-images/images/script-editing.png)
+
+![s-g](wiki-images/images/script-graph.png)
+
+There is a simple script printer to print out the script.
+![wiki-images/images/](script-print.png)
 
 ### player group
 
@@ -36,4 +41,7 @@ You move to the story when you move thru the placmenets, each placement can be c
 ![placement editor](wiki-images/images/placement-editor.png)
 
 All possible placements are collected in the __next placement__ feature. As the placement describes the Space/time of the rpg it has a time range where you can define the start and end date for this placement.
+
+You can test a placement in a simple combat simulation, where a simple melee or a simple ranged combat take place. This simulator uses the implemented runtime to do the dice rolling.
+![p-simulation](wiki-images/images/placement-simulation.png)
 

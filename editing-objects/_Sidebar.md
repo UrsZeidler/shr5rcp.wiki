@@ -26,6 +26,8 @@ using :
 		* [freestyle](generators#freestyle)
 		* [grunts](generators#grunts)
 		* [define your own generator system](generators#define-your-own-generator-system)
+* [[createItemWizard]]
+
 * [[script-editing]]
 * [[script-runtime]]
 * [[characterbuilding-perspective]]

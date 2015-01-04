@@ -1,0 +1,245 @@
+# collected release notes
+
+## 2015-01-04 Version 0.2.4-rc 
+
+* script
+	* added zest to display the script graph
+	* added script printer
+	* added placement combat simulator
+* model to text
+	* added npc sheet
+* resources/model
+	* added wizards to create new objects
+	* added cyberware enhancement
+	* added packs as a container to speed up the generation process 
+
+### whats new
+
+* [Wizards](createItemWizard) to create new objects. ![open wizard](wiki-images/images/startCreateItemWizard.png)
+
+* A script graph 
+![s-g](wiki-images/images/script-graph.png)
+
+* A simple script printer 
+![script-printer](wiki-images/images/script-print.png)
+
+* A simulator for the combat placements
+![p-simulation](wiki-images/images/placement-simulation.png)
+
+Added packs as management element,
+
+
+
+
+## 2014-12-21 Version 0.2.3
+
+* some minor bugfixing
+* development
+	* switched to eclipse 4.4 and sirius (ecoretools2) for modeling
+* model
+	* added substance container
+	* added source constrains for character generation
+* runtime
+	* combat script wizard
+	* added management of rigger console and cyberdeck
+	* added management of ammunition and magazine for firearms
+	* uses the ammo modification in damage tests
+* webapp
+	* some style adjustments
+	* management of ammunition and magazine for firearms also rigger console and cyberdeck	
+
+
+## 2014-12-14 Version 0.2.3-rc
+
+* some minor bugfixing
+* development
+	* switched to eclipse 4.4 and sirius (ecoretools2) for modeling
+* model
+	* added substance container
+	* added source constrains for character generation
+* runtime
+	* added management of rigger console and cyberdeck
+	* added management of ammunition and magazine for firearms
+	* uses the ammo modification in damage tests
+* webapp
+	* some style adjustments
+	* management of ammunition and magazine for firearms also rigger console and cyberdeck	
+
+
+## 2014-11-09 Version 0.2.2
+
+* runtime 
+	* Add a webserver and s simple web app to impersonate players for mobile clients for example. 
+
+## 2014-10-31 Version 0.2.2-rc
+
+* runtime 
+	* Add a webserver and s simple web app to impersonate players for mobile clients for example. 
+
+## 2014-10-12 Version 0.2.1
+
+* enhance the runtime
+	* ammunition management
+	* support for the different fw modie
+	* spend edge on seize ini, push the limit, second chance,close call
+
+## 2014-10-05 Version 0.2.1-rc
+
+* enhance the runtime
+	* ammunition management
+	* support for the different fw modie
+	* spend edge on seize ini	
+
+## 2014-09-19 Version 0.2.0
+
+* resources
+	* update the xsl to resources to the new working chummer5 project https://code.google.com/p/chummer5/
+	* added complex forms
+	* added mentors
+	* added drugs and toxins
+
+## 2014-09-07 Version 0.2.0-rc
+
+* update script editing
+* update script runtime
+	* added a skip test option
+	* initiative tracking
+	* skill and success tests
+	* damage management 
+* resources
+	* update the xsl to resources to the new working chummer5 project https://code.google.com/p/chummer5/
+	* added complex forms
+	* added mentors
+	* added drugs and toxins
+
+## 2014-08-16 Version 0.1.9
+
+* fixed the product build and the updatesite
+
+## 2014-08-09 Version 0.1.19-rc
+
+* added script model
+* added runtime model
+* added command model
+* minor fixes
+
+## 2014-07-20 Version 0.1.8
+
+* added the basic update site for the releases  : http://urszeidler.github.io/shr5rcp/shr5updatesite/ 
+
+## 2014-07-13 Version 0.1.8-rc
+
+* added scripting and runtime model
+* added discriminator for the generator system
+* added autoupdate for the rcp
+	* snapshot updatesite https://urszeidler.ci.cloudbees.com/job/shr5-maven/updatesite/
+
+## 2014-06-22 Version 0.1.7
+
+* added an intro at the start of the application, there is an issue for some linux users 
+* added an open any object action
+* added maven as build system, https://urszeidler.ci.cloudbees.com/job/shr5-maven/ is the jenkis instance building the tests
+
+## 2014-06-15 Version 0.1.7-rc
+
+* added preferences to control the localization of the resources
+* added wizard for character generator creation
+* added a character building perspective with a linked validation view
+* added double click behavior in all the composite widgets
+* added commit and reset dialogs
+* resource
+	* some reordering
+	
+## 2014-05-25 Version 0.1.6
+
+* added nice character sheet in m2t
+* added focus binding 
+
+## 2014-05-18 Version 0.1.6-rc
+
+* added simple vehicle pdf
+* support for localization on the objects
+* added lifestyle options
+* added commlinks, cyberdecks and other matrix related stuff like software
+* added advancements for specialism
+* added definable constrains for the generator system
+* added spirits
+* added binding of spirits
+* Switch the reference from Xpath to xsid
+* import from chummer2 :
+	* import the spirits
+	* import the critter powers
+	* import commlinks
+	* import programs and some software
+	* import simple lifestyle options
+
+
+## 2014-04-27 Version 0.1.5
+
+* added acceleo as model to text transformation and some basic transformations
+	* character to svg sheet
+	* character to phpB sheet
+* added type ref in amunition for the usable type
+* changed the Wert(money value) interface to support calculated values also
+* added freestyle generator report
+* added karma generator report
+* make the karma based generator usable like the normal generator
+* added karma calculation section in the shr5Generator report
+* added skill group for aspect magicians
+* update to ecp 1.2
+* added ammunition as object type
+* import from chummer2 :
+	* ammunition as object
+	* create german resource set from the localization file
+
+## 2014-03-30 Version 0.1.4
+
+* added karma based generator
+* added character advancements list in the character sheet
+* allow to exchange karma for connections in the shr5 generator
+* changed the dialog for selecting spells
+* added a printer preferences
+* filter all skills not usable for the character
+* import from chummer2 :
+	* fixed the attributes in skills for the magic and resonance attribute
+	* imported the critter as species
+
+
+## 2014-03-09 Version 0.1.3
+
+* added specializations in persona
+* added simple application to add a basic menu and to gain the control
+* fixed several rounding and display errors
+* added grunts as described in the core rule book
+* import from chummer2 :
+	* reorganized the resources
+	* added container objects for game aiding
+	* discrimination of projectile and fireweapon
+	* added specs from skills
+
+
+## 2014-02-15 Version 0.1.2
+
+* straiten most of the localization issues, english and german are currently supporter
+* added a freestyle generator to clone personas or create characters with no rule boundaries
+* added https://www.eclipse.org/nebula/widgets/cdatetime/cdatetime.php as datepicker
+* added some art from http://openclipart.org 
+* implemented the character advancement system
+* import from chummer2 :
+	* reorganized the resources
+
+## 2014-02-02 Version 0.1.1
+	
+* Added automatic creation of the resources.
+* Added http://www.eclipse.org/nebula/widgets/paperclips/paperclips.php as simple print engine.
+* Added most of the creation constrains.
+* Added some examples 
+* import from chummer2 :
+	* added examples
+	* added default attribute for skill
+	* added select able skills for magic category
+	* added lifestyle to money in from chummer
+	
+## 2014-01-19 Version 0.1.0
+	
+* First release  with some basic functions.
