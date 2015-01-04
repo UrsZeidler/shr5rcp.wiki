@@ -3,7 +3,7 @@
 Shr5rcp stand for shadowrun 5.0 rich client platform, it is client based software to created and manage shadowrun characters and all the resources describe in the source books. Shadowrun is a pen and paper rpg ([http://www.shadowruntabletop.com/](http://www.shadowruntabletop.com/))
 
 For now it contains :
-* [a runtime](script-runtime) a script and combat view let you use all stuff, making tests, manages combat turns etc. the players can now collaborate by impersonating their character instances, check ou the [web-app](script-webapp).
+* [a runtime](script-runtime) a script and combat view let you use all stuff, making tests, manages combat turns etc. the players can now collaborate by impersonating their character instances, check out the [web-app](script-webapp).
 * [karma based](generators#the-shr5-karma-based-generator) character generator
 * [editors](editing) for the resources objects and [wizards](createItemWizard) to create new ones
 * [shadowrun 5 character generator](generators#shr5-core-rule-generator) after the core rule book 
@@ -27,15 +27,14 @@ Also checkout the [contributing section](Building and development#contributing).
 
 
 editor examples :
-[[wiki-images/images/editor-examples.png]]
+![example](wiki-images/images/editor-examples.png)
 
 runtime example
-[[wiki-images/images/combat-view-in-action.png]]
+![o2](wiki-images/images/combat-view-in-action.png)
 
-[[wiki-images/images/simpleOverview.png]]
-The [chummer](https://github.com/finsterdexter/chummer2) project seems to be discontinued but some of the resources are already ported the shr5 system, so I write a simple XSL transformation to store the chummer data in the format of the application.
-[[wiki-images/images/character.png]]
+![o1](wiki-images/images/simpleOverview.png)
+![o4](wiki-images/images/character.png)
 There are several customized editors to edit the resources.
-[[wiki-images/images/fwgui.png]]
+![o5](wiki-images/images/fwgui.png)
 
-[[wiki-images/images/cyberdeck-1.png]]
+![o6](wiki-images/images/cyberdeck-1.png)

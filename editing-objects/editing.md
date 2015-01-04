@@ -29,6 +29,8 @@ To edit an object you need simply **double click** it in the model explorer, and
 An editor contains several pages, this kind of editor is called _multipage editor_ and contains pages for the different aspects of the object to edit. 
 We use customized editors and the ones provided by the _emf forms_. When no customized editor is available the reflective ones from the _emf forms_ is open up, when there is a customized editor, there will be also a page with the reflective form so every attribute should be available for editing, even when we din't finished the editor.
 
+There is also a [wizard](createItemWizard) to create new objects of any kind which is preferable over the creation as child adding.
+
 
 ### adding childs
 

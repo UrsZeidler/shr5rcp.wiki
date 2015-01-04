@@ -15,7 +15,8 @@
 
 ### whats new
 
-* [Wizards](createItemWizard) to create new objects. ![open wizard](wiki-images/images/startCreateItemWizard.png)
+* [Wizards](createItemWizard) to create new objects. 
+![open wizard](wiki-images/images/startCreateItemWizard.png)
 
 * A script graph 
 ![s-g](wiki-images/images/script-graph.png)

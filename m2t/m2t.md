@@ -19,6 +19,7 @@ For a managed character
 * svg2pdf simple
 * svg2pdf
 * svg2pdf vehicle
+* svg2pdf npc
 
 The model to text export action is available at the following object pages  
 
