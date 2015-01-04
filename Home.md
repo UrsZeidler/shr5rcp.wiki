@@ -22,7 +22,7 @@ Also checkout the [contributing section](Building and development#contributing).
  If you are not part of the github community you could use other channels to contact:
  
  * diaspora: [shr5rcp@pod.geraspora.de](https://pod.geraspora.de/people/94e9fef074180132e8774860008dbc6c), a Community-run, Distributed [Social-network](https://joindiaspora.com/)
- * email: shr5rcp@noreply.github.com 
+ * email: shr5rcp@urszeidler.de
  * twitter: [@shr5rcp](https://twitter.com/shr5rcp)
 
 editor examples :

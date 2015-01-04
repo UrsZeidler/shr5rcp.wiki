@@ -15,7 +15,7 @@ The script is a describable holding the name and and image. The script object al
 ![s-g](wiki-images/images/script-graph.png)
 
 There is a simple script printer to print out the script.
-![wiki-images/images/](script-print.png)
+![printer](wiki-images/images/script-print.png)
 
 ### player group
 
