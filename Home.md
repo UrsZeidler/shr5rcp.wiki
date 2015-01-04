@@ -28,7 +28,7 @@ Also checkout the [contributing section](Building and development#contributing).
 ![about](wiki-images/images/installation-details-view-log.png)
 
 editor examples :
-![example](wiki-images/images/editor-examples.png)
+[[wiki-images/images/editor-examples.png]]
 
 runtime example
 ![o2](wiki-images/images/combat-view-in-action.png)
