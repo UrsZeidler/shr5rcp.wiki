@@ -1,5 +1,24 @@
 # collected release notes
 
+## 2015-01-11 Version 0.2.4
+
+* some minor enhancements  
+* added import/export actions to the managed character and the list objects
+
+### whats new
+
+* import/export actions for 
+	* shrList
+	* character group
+	* player management
+	* gamemaster management
+* only export action
+	* managed character
+	* script	
+
+![importexport](wiki-images/images/import-export.png)
+
+
 ## 2015-01-04 Version 0.2.4-rc 
 
 * script
