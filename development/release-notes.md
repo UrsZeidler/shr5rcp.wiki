@@ -4,6 +4,7 @@
 
 * some minor enhancements  
 * added import/export actions to the managed character and the list objects
+* packs also working with bio and cyberware
 
 ### whats new
 
