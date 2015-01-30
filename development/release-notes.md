@@ -1,12 +1,35 @@
 # collected release notes
 
+
+## 2015-02-01 Version 0.2.5-rc
+
+* added updatesite for the main plugins and the model plugins (if you want to use the api)
+* some bugfixing and localization
+* update app core to eclipse 4.4 and ecp 1.4
+* update the display of damage and edge, also make it interactive
+
+script:
+
+* added handout for placements(scenes)
+
+model:
+
+* added traditions
+* added localization of shrList
+
+
+### what's new
+
+
+
+
 ## 2015-01-11 Version 0.2.4
 
 * some minor enhancements  
 * added import/export actions to the managed character and the list objects
 * packs also working with bio and cyberware
 
-### whats new
+### what's new
 
 * import/export actions for 
 	* shrList
@@ -33,7 +56,7 @@
 	* added cyberware enhancement
 	* added packs as a container to speed up the generation process 
 
-### whats new
+### what's new
 
 * [Wizards](createItemWizard) to create new objects. 
 ![open wizard](wiki-images/images/startCreateItemWizard.png)
