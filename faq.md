@@ -1,5 +1,7 @@
 A collection of raised and valid questions :
 
+From the [issues](https://github.com/UrsZeidler/shr5rcp/issues?q=label%3Aquestion+is%3Aclosed)
+
 ## application
 
 _Q : While loading something like __Failed to load the JNI shared library "C:\Program Files\Java\jre8\bin\server\jvm.dll"__ pops up and the application won't start._
