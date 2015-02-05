@@ -109,7 +109,7 @@ This is a 4 week based cycle with one release candidate.
 * 3 weeks implementing new features
 * one week testing and fixing
 
-In github we manage these via [milestones](https://github.com/UrsZeidler/shr5rcp/issues/milestones).
+In github we manage these via [milestones](https://github.com/UrsZeidler/shr5rcp/milestones).
 
 
 

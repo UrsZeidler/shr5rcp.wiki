@@ -1,8 +1,7 @@
 ## update-site
 
 With the 0.1.8 release we introduce the updatesite mechanism build in the eclipse rich platform frame work. 
-We provide an official updatesite at  http://urszeidler.github.io/shr5rcp/shr5updatesite/ , which is build in and
-can be used to fetch the offical updates.
+We provide an official updatesite at  http://opensource.urszeidler.de/shr5updatesite/ , which is build in and can be used to fetch the offical updates.
 
 ![export](wiki-images/images/updatemenu.png)
 
@@ -24,7 +23,7 @@ For detail information see :
 
 ### development stream
 
-Now the continuous integration system can provide snapshots between the official releases :
+Now the continuous integration system can provide snapshots between the official releases:
 https://urszeidler.ci.cloudbees.com/job/shr5-maven/
 
 getting closer to continuous delivery.
