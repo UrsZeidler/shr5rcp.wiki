@@ -1,5 +1,45 @@
 # collected release notes
 
+## 2015-02-08 Version 0.2.5
+
+* added updatesite for the main plugins and the model plugins (if you want to use the api) http://opensource.urszeidler.de/shr5updatesite/
+* some bugfixing and localization
+* update app core to eclipse 4.4 and ecp 1.4
+* update the display of damage and edge, also make it interactive
+* activate the themes, you could install other themes 
+   * https://raw.github.com/guari/eclipse-ui-theme/master/com.github.eclipseuitheme.themes.updatesite
+   * http://eclipse-color-theme.github.io/update/
+
+
+#### script:
+
+* added handout for placements(scenes)
+
+#### model:
+
+* added traditions
+* added localization of shrList
+* character diary
+  * pay the monthly contracts
+  
+
+#### resources:
+
+* import traditions
+* import weapon accessories
+* import street level and prime runner system
+
+### what's new
+
+* added a compact 'overview' character page
+* added a character diary
+  * manage the interval contract payments
+  * free notes
+  * character advancements 
+* minor update on the character board sheet
+  * print diary
+  * print all credstick transactions
+* added bound spirit sheet
 
 ## 2015-02-01 Version 0.2.5-rc
 
