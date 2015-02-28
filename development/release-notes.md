@@ -1,5 +1,28 @@
 # collected release notes
 
+
+## 2015-03-01 Version 0.2.6-rc
+
+* some bug fixing on the karma generator
+* a credstick transaction types to manage shopping and to transfer amount between two sticks
+* some update on the basic fo-character sheet
+
+#### script:
+
+* added a protocol writing script
+
+#### model:
+
+* added shopping transaction and transfer amount
+* added some character properties like date of birth and height
+ 
+
+#### resources:
+
+* import run faster metatypes
+* import sum to ten generator system
+
+
 ## 2015-02-08 Version 0.2.5
 
 * added updatesite for the main plugins and the model plugins (if you want to use the api) http://opensource.urszeidler.de/shr5updatesite/
