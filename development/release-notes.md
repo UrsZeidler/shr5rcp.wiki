@@ -3,9 +3,12 @@
 
 ## 2015-03-01 Version 0.2.6-rc
 
+* added the sum to ten generator from run faster, also the buy point system and the new metatypes
 * some bug fixing on the karma generator
 * a credstick transaction types to manage shopping and to transfer amount between two sticks
 * some update on the basic fo-character sheet
+
+thanks to the people from this thread http://forums.shadowruntabletop.com/index.php?topic=19033.0
 
 #### script:
 
