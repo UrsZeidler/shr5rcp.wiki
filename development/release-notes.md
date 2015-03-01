@@ -16,6 +16,7 @@ thanks to the people from this thread http://forums.shadowruntabletop.com/index.
 
 #### model:
 
+* added 'sum to ten' generator object
 * added shopping transaction and transfer amount
 * added some character properties like date of birth and height
  
