@@ -36,6 +36,7 @@ All the proprity options for building a character.
 * [FreeStyleGenerator](shr5management-model#freestylegenerator)
 * [Shr5Generator](shr5management-model#shr5generator)
 * [Shr5KarmaGenerator](shr5management-model#shr5karmagenerator)
+* [SumToTenGenerator](shr5management-model#sumtotengenerator)
 
 
 The character generators.
@@ -44,7 +45,7 @@ The character generators.
 
 The complete list of all EClasses in this package.
 
-|[ManagedCharacter](shr5management-model#managedcharacter)|[CharacterGeneratorSystem](shr5management-model#charactergeneratorsystem)|[PrioritySystem](shr5management-model#prioritysystem)|[NonPlayerCharacter](shr5management-model#nonplayercharacter)|[Changes](shr5management-model#changes)|[KarmaGaint](shr5management-model#karmagaint)|[FreeStyle](shr5management-model#freestyle)|[PriorityCategorie](shr5management-model#prioritycategorie)|[Shr5System](shr5management-model#shr5system)|[MetaType](shr5management-model#metatype)|[Attributes](shr5management-model#attributes)|[Skill](shr5management-model#skill)|[Resourcen](shr5management-model#resourcen)|[SpecialType](shr5management-model#specialtype)|[Technomancer](shr5management-model#technomancer)|[Spellcaster](shr5management-model#spellcaster)|[Adept](shr5management-model#adept)|[CharacterGenerator](shr5management-model#charactergenerator)|[FreeStyleGenerator](shr5management-model#freestylegenerator)|[Shr5Generator](shr5management-model#shr5generator)|[AttributeChange](shr5management-model#attributechange)|[PlayerCharacter](shr5management-model#playercharacter)|[Mudan](shr5management-model#mudan)|[CharacterGroup](shr5management-model#charactergroup)|[Connection](shr5management-model#connection)|[PersonaChange](shr5management-model#personachange)|[PersonaValueChange](shr5management-model#personavaluechange)|[GeneratorStateToEStringMapEntry](shr5management-model#generatorstatetoestringmapentry)|[Advancement](shr5management-model#advancement)|[IncreaseCharacterPart](shr5management-model#increasecharacterpart)|[LifestyleToStartMoney](shr5management-model#lifestyletostartmoney)|[GruntGroup](shr5management-model#gruntgroup)|[GruntMembers](shr5management-model#gruntmembers)|[PlayerManagement](shr5management-model#playermanagement)|[GamemasterManagement](shr5management-model#gamemastermanagement)|[CharacterAdvancementSystem](shr5management-model#characteradvancementsystem)|[Shr5RuleGenerator](shr5management-model#shr5rulegenerator)|[Shr5KarmaGenerator](shr5management-model#shr5karmagenerator)|[QuellenConstrain](shr5management-model#quellenconstrain)| 
+|[ManagedCharacter](shr5management-model#managedcharacter)|[CharacterGeneratorSystem](shr5management-model#charactergeneratorsystem)|[PrioritySystem](shr5management-model#prioritysystem)|[NonPlayerCharacter](shr5management-model#nonplayercharacter)|[Changes](shr5management-model#changes)|[KarmaGaint](shr5management-model#karmagaint)|[FreeStyle](shr5management-model#freestyle)|[PriorityCategorie](shr5management-model#prioritycategorie)|[Shr5System](shr5management-model#shr5system)|[MetaType](shr5management-model#metatype)|[Attributes](shr5management-model#attributes)|[Skill](shr5management-model#skill)|[Resourcen](shr5management-model#resourcen)|[SpecialType](shr5management-model#specialtype)|[Technomancer](shr5management-model#technomancer)|[Spellcaster](shr5management-model#spellcaster)|[Adept](shr5management-model#adept)|[CharacterGenerator](shr5management-model#charactergenerator)|[FreeStyleGenerator](shr5management-model#freestylegenerator)|[Shr5Generator](shr5management-model#shr5generator)|[AttributeChange](shr5management-model#attributechange)|[PlayerCharacter](shr5management-model#playercharacter)|[Mudan](shr5management-model#mudan)|[CharacterGroup](shr5management-model#charactergroup)|[Connection](shr5management-model#connection)|[PersonaChange](shr5management-model#personachange)|[PersonaValueChange](shr5management-model#personavaluechange)|[GeneratorStateToEStringMapEntry](shr5management-model#generatorstatetoestringmapentry)|[Advancement](shr5management-model#advancement)|[IncreaseCharacterPart](shr5management-model#increasecharacterpart)|[LifestyleToStartMoney](shr5management-model#lifestyletostartmoney)|[GruntGroup](shr5management-model#gruntgroup)|[GruntMembers](shr5management-model#gruntmembers)|[PlayerManagement](shr5management-model#playermanagement)|[GamemasterManagement](shr5management-model#gamemastermanagement)|[CharacterAdvancementSystem](shr5management-model#characteradvancementsystem)|[Shr5RuleGenerator](shr5management-model#shr5rulegenerator)|[Shr5KarmaGenerator](shr5management-model#shr5karmagenerator)|[QuellenConstrain](shr5management-model#quellenconstrain)|[Pack](shr5management-model#pack)|[CharacterDiary](shr5management-model#characterdiary)|[DiaryEntry](shr5management-model#diaryentry)|[ContractPayment](shr5management-model#contractpayment)|[CharacterChange](shr5management-model#characterchange)|[SumToTenGenerator](shr5management-model#sumtotengenerator)| 
 
 
 
@@ -70,6 +71,9 @@ notorietyBasic|EInt|0-1|true|
 publicAwareness|EInt|0-1|true|
 karmaGaint|EInt|0-1|false|The karma the characters has currenly at his disposal.
 currentKarma|EInt|0-1|false|The complete karma the character has gained over the time.
+height|EInt|0-1|true|The height in cm.
+dateofbirth|[ShrDate](shr5-model#shrdate)|0-1|true|The date of the birth.
+weight|EInt|0-1|true|The weight in kg.
 
 **references**
 
@@ -729,6 +733,17 @@ attibute|[EAttribute](ecore-model#eattribute)|false|0-1|true|
 |[ManagedCharacter](shr5management-model#managedcharacter)|
 
 
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+age|EInt|0-1|false|When the diary is used, the age is calculated by the character date.
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+diary|[CharacterDiary](shr5management-model#characterdiary)|true|1-1|true|
 
 
 
@@ -1114,6 +1129,8 @@ hasNoAttributesOverSpeciesAtt|No attribute over the defined species max value. T
 hasNoConstrainVoilation|No attribute over the defined species max value. There could be an exception defined by a modificator with the species max attributes.
 hasLifestyleChoosen|No attribute over the defined species max value. There could be an exception defined by a modificator with the species max attributes.
 hasOnlyAllowedSources|No attribute over the defined species max value. There could be an exception defined by a modificator with the species max attributes.
+hasKiPowerOverLimit|Check for the kipowers, not more as magic.
+hasBasicViolations|Check for change the type or the species, wich is possible.
 
 [_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
@@ -1183,6 +1200,158 @@ source|[Quelle](shr5-model#quelle)|false|1-1|true|The source object for this con
 targets|[Quelle](shr5-model#quelle)|false|0-*|true|A list of objects applying the constrain.
 
 
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## Pack
+
+ kind  |
+---|
+![Pack](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Pack.gif) Concrete|
+
+
+A pack is used in the generation process, to speed up somes choises. It contains a set of things.
+
+**direct super types :**
+|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|
+
+**all super types :**
+|[Identifiable](shr5-model#identifiable)| 
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+items|[Quelle](shr5-model#quelle)|true|0-*|true|The list of items this pack contains.
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## CharacterDiary
+
+ kind  |
+---|
+![CharacterDiary](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/CharacterDiary.gif) Concrete|
+
+
+Holds the data of the diary and the current time.
+
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+characterDate|[ShrDate](shr5-model#shrdate)|0-1|true|The current date for the character, should be at lest the last entry of the diary. it is used for caculation of the contract payments.
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+entries|[DiaryEntry](shr5management-model#diaryentry)|true|0-*|true|
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## DiaryEntry
+
+ kind  |
+---|
+![DiaryEntry](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/DiaryEntry.gif) Concrete|
+
+
+Can hold a message and a date.
+
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+date|[ShrDate](shr5-model#shrdate)|0-1|true|
+message|EString|0-1|true|
+
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## ContractPayment
+
+ kind  |
+---|
+![ContractPayment](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/ContractPayment.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[DiaryEntry](shr5management-model#diaryentry)|
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+payed|EBoolean|0-1|true|
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+contractToPay|[Vertrag](shr5-model#vertrag)|false|1-1|true|
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## CharacterChange
+
+ kind  |
+---|
+![CharacterChange](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/CharacterChange.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[DiaryEntry](shr5management-model#diaryentry)|
+
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+change|[Changes](shr5management-model#changes)|false|1-1|true|
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## SumToTenGenerator
+
+ kind  |
+---|
+![SumToTenGenerator](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/SumToTenGenerator.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[Shr5Generator](shr5management-model#shr5generator)|
+
+**all super types :**
+|[CharacterGenerator](shr5management-model#charactergenerator)|[Shr5RuleGenerator](shr5management-model#shr5rulegenerator)| 
+
+
+
+**methods**
+
+name | doc
+----|---|---|---|---|---
+hasSumToTen|Check if the categies are correct.
 
 [_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 

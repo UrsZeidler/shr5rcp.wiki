@@ -39,6 +39,7 @@ All the things a character can learn.
 * [Cyberware](shr5-model#cyberware)
 * [BioWare](shr5-model#bioware)
 * [Kleidung](shr5-model#kleidung)
+* [FernkampfwaffeModifikator](shr5-model#fernkampfwaffemodifikator)
 * [Bodenfahrzeug](shr5-model#bodenfahrzeug)
 * [PassagierFahrzeug](shr5-model#passagierfahrzeug)
 * [Drohne](shr5-model#drohne)
@@ -70,6 +71,8 @@ All the things a character can learn.
 * [Magazin](shr5-model#magazin)
 * [DefaultWifi](shr5-model#defaultwifi)
 * [SubstanceContainer](shr5-model#substancecontainer)
+* [CyberwareEnhancement](shr5-model#cyberwareenhancement)
+* [CyberImplantWeapon](shr5-model#cyberimplantweapon)
 
 
 All you can buy.
@@ -84,6 +87,8 @@ All you can buy.
 * [Schutzgeist](shr5-model#schutzgeist)
 * [CritterKraft](shr5-model#critterkraft)
 * [Echo](shr5-model#echo)
+* [CyberwareEnhancement](shr5-model#cyberwareenhancement)
+* [CyberImplantWeapon](shr5-model#cyberimplantweapon)
 
 
 All the things that can modify the character.
@@ -124,7 +129,7 @@ All the substances.
 
 The complete list of all EClasses in this package.
 
-|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[SourceBook](shr5-model#sourcebook)|[AbstraktPersona](shr5-model#abstraktpersona)|[Gegenstand](shr5-model#gegenstand)|[GeldWert](shr5-model#geldwert)|[Reichweite](shr5-model#reichweite)|[AttributModifikatorWert](shr5-model#attributmodifikatorwert)|[Modifizierbar](shr5-model#modifizierbar)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[AbstaktFernKampfwaffe](shr5-model#abstaktfernkampfwaffe)|[AbstaktWaffe](shr5-model#abstaktwaffe)|[Nahkampfwaffe](shr5-model#nahkampfwaffe)|[Feuerwaffe](shr5-model#feuerwaffe)|[Wurfwaffe](shr5-model#wurfwaffe)|[ShrList](shr5-model#shrlist)|[Projektilwaffe](shr5-model#projektilwaffe)|[FertigkeitsGruppe](shr5-model#fertigkeitsgruppe)|[Fertigkeit](shr5-model#fertigkeit)|[PersonaFertigkeit](shr5-model#personafertigkeit)|[PersonaFertigkeitsGruppe](shr5-model#personafertigkeitsgruppe)|[Cyberware](shr5-model#cyberware)|[BioWare](shr5-model#bioware)|[Koerpermods](shr5-model#koerpermods)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)|[GeistigeAttribute](shr5-model#geistigeattribute)|[MudanPersona](shr5-model#mudanpersona)|[KoerperPersona](shr5-model#koerperpersona)|[MagischeMods](shr5-model#magischemods)|[KiKraft](shr5-model#kikraft)|[MagischePersona](shr5-model#magischepersona)|[BaseMagischePersona](shr5-model#basemagischepersona)|[FernkampfwaffenModifikatoren](shr5-model#fernkampfwaffenmodifikatoren)|[Sichtverhaeltnisse](shr5-model#sichtverhaeltnisse)|[Spezies](shr5-model#spezies)|[GegenstandStufen](shr5-model#gegenstandstufen)|[KiAdept](shr5-model#kiadept)|[Kleidung](shr5-model#kleidung)|[FernkampfwaffeModifikator](shr5-model#fernkampfwaffemodifikator)|[Anwendbar](shr5-model#anwendbar)|[PersonaEigenschaft](shr5-model#personaeigenschaft)|[ProbenModifikatoren](shr5-model#probenmodifikatoren)|[Magier](shr5-model#magier)|[Zauberer](shr5-model#zauberer)|[MysticAdept](shr5-model#mysticadept)|[PersonaZauber](shr5-model#personazauber)|[Zauber](shr5-model#zauber)|[ChrakterLimits](shr5-model#chrakterlimits)|[Panzerung](shr5-model#panzerung)|[AspektMagier](shr5-model#aspektmagier)|[AstraleProjektion](shr5-model#astraleprojektion)|[Schutzgeist](shr5-model#schutzgeist)|[Initation](shr5-model#initation)|[MetaMagie](shr5-model#metamagie)|[CritterKraft](shr5-model#critterkraft)|[Fahrzeug](shr5-model#fahrzeug)|[Bodenfahrzeug](shr5-model#bodenfahrzeug)|[PassagierFahrzeug](shr5-model#passagierfahrzeug)|[Drohne](shr5-model#drohne)|[FahrzeugModifikation](shr5-model#fahrzeugmodifikation)|[Technomancer](shr5-model#technomancer)|[ResonanzPersona](shr5-model#resonanzpersona)|[KomplexeForm](shr5-model#komplexeform)|[PersonaKomplexForm](shr5-model#personakomplexform)|[Sprite](shr5-model#sprite)|[Echo](shr5-model#echo)|[Vertrag](shr5-model#vertrag)|[Lifestyle](shr5-model#lifestyle)|[Wissensfertigkeit](shr5-model#wissensfertigkeit)|[Sprachfertigkeit](shr5-model#sprachfertigkeit)|[PersonaZustand](shr5-model#personazustand)|[Critter](shr5-model#critter)|[IntervallVertrag](shr5-model#intervallvertrag)|[Sin](shr5-model#sin)|[Lizenz](shr5-model#lizenz)|[Fakeable](shr5-model#fakeable)|[Steigerbar](shr5-model#steigerbar)|[Erlernbar](shr5-model#erlernbar)|[Credstick](shr5-model#credstick)|[Menge](shr5-model#menge)|[Munition](shr5-model#munition)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[GebundenerGeist](shr5-model#gebundenergeist)|[StufenPersona](shr5-model#stufenpersona)|[Geist](shr5-model#geist)|[Identifiable](shr5-model#identifiable)|[CredstickTransaction](shr5-model#credsticktransaction)|[Spezialisierung](shr5-model#spezialisierung)|[MatrixAttributes](shr5-model#matrixattributes)|[ActiveMatixDevice](shr5-model#activematixdevice)|[Commlink](shr5-model#commlink)|[MatixConditionMonitor](shr5-model#matixconditionmonitor)|[Cyberdeck](shr5-model#cyberdeck)|[SoftwareAgent](shr5-model#softwareagent)|[Host](shr5-model#host)|[CyberwareModifikatioren](shr5-model#cyberwaremodifikatioren)|[RiggerCommandConsole](shr5-model#riggercommandconsole)|[AutoSoft](shr5-model#autosoft)|[Software](shr5-model#software)|[MatrixProgram](shr5-model#matrixprogram)|[Tutorsoft](shr5-model#tutorsoft)|[SkillSoft](shr5-model#skillsoft)|[FahrzeugZustand](shr5-model#fahrzeugzustand)|[PersonalAreaNetwork](shr5-model#personalareanetwork)|[BasicProgram](shr5-model#basicprogram)|[Datasoft](shr5-model#datasoft)|[AbstractMatrixDevice](shr5-model#abstractmatrixdevice)|[ConsumerSoft](shr5-model#consumersoft)|[RiggerProgram](shr5-model#riggerprogram)|[MatrixDevice](shr5-model#matrixdevice)|[CommonProgram](shr5-model#commonprogram)|[WeaponMount](shr5-model#weaponmount)|[LifestyleOption](shr5-model#lifestyleoption)|[PercentLifestyleOption](shr5-model#percentlifestyleoption)|[Localization](shr5-model#localization)|[BerechneteAttribute](shr5-model#berechneteattribute)|[MagischeStufe](shr5-model#magischestufe)|[Fokus](shr5-model#fokus)|[AbstraktFokus](shr5-model#abstraktfokus)|[QiFokus](shr5-model#qifokus)|[WaffenFokus](shr5-model#waffenfokus)|[MagieFokus](shr5-model#magiefokus)|[FokusBinding](shr5-model#fokusbinding)|[Substance](shr5-model#substance)|[Toxin](shr5-model#toxin)|[Drug](shr5-model#drug)|[Magazin](shr5-model#magazin)|[DefaultWifi](shr5-model#defaultwifi)|[SubstanceContainer](shr5-model#substancecontainer)| 
+|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|[SourceBook](shr5-model#sourcebook)|[AbstraktPersona](shr5-model#abstraktpersona)|[Gegenstand](shr5-model#gegenstand)|[GeldWert](shr5-model#geldwert)|[Reichweite](shr5-model#reichweite)|[AttributModifikatorWert](shr5-model#attributmodifikatorwert)|[Modifizierbar](shr5-model#modifizierbar)|[KoerperlicheAttribute](shr5-model#koerperlicheattribute)|[SpezielleAttribute](shr5-model#spezielleattribute)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[AbstaktFernKampfwaffe](shr5-model#abstaktfernkampfwaffe)|[AbstaktWaffe](shr5-model#abstaktwaffe)|[Nahkampfwaffe](shr5-model#nahkampfwaffe)|[Feuerwaffe](shr5-model#feuerwaffe)|[Wurfwaffe](shr5-model#wurfwaffe)|[ShrList](shr5-model#shrlist)|[Projektilwaffe](shr5-model#projektilwaffe)|[FertigkeitsGruppe](shr5-model#fertigkeitsgruppe)|[Fertigkeit](shr5-model#fertigkeit)|[PersonaFertigkeit](shr5-model#personafertigkeit)|[PersonaFertigkeitsGruppe](shr5-model#personafertigkeitsgruppe)|[Cyberware](shr5-model#cyberware)|[BioWare](shr5-model#bioware)|[Koerpermods](shr5-model#koerpermods)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)|[GeistigeAttribute](shr5-model#geistigeattribute)|[MudanPersona](shr5-model#mudanpersona)|[KoerperPersona](shr5-model#koerperpersona)|[MagischeMods](shr5-model#magischemods)|[KiKraft](shr5-model#kikraft)|[MagischePersona](shr5-model#magischepersona)|[BaseMagischePersona](shr5-model#basemagischepersona)|[FernkampfwaffenModifikatoren](shr5-model#fernkampfwaffenmodifikatoren)|[Sichtverhaeltnisse](shr5-model#sichtverhaeltnisse)|[Spezies](shr5-model#spezies)|[GegenstandStufen](shr5-model#gegenstandstufen)|[KiAdept](shr5-model#kiadept)|[Kleidung](shr5-model#kleidung)|[FernkampfwaffeModifikator](shr5-model#fernkampfwaffemodifikator)|[Anwendbar](shr5-model#anwendbar)|[PersonaEigenschaft](shr5-model#personaeigenschaft)|[ProbenModifikatoren](shr5-model#probenmodifikatoren)|[Magier](shr5-model#magier)|[Zauberer](shr5-model#zauberer)|[MysticAdept](shr5-model#mysticadept)|[PersonaZauber](shr5-model#personazauber)|[Zauber](shr5-model#zauber)|[ChrakterLimits](shr5-model#chrakterlimits)|[Panzerung](shr5-model#panzerung)|[AspektMagier](shr5-model#aspektmagier)|[AstraleProjektion](shr5-model#astraleprojektion)|[Schutzgeist](shr5-model#schutzgeist)|[Initation](shr5-model#initation)|[MetaMagie](shr5-model#metamagie)|[CritterKraft](shr5-model#critterkraft)|[Fahrzeug](shr5-model#fahrzeug)|[Bodenfahrzeug](shr5-model#bodenfahrzeug)|[PassagierFahrzeug](shr5-model#passagierfahrzeug)|[Drohne](shr5-model#drohne)|[FahrzeugModifikation](shr5-model#fahrzeugmodifikation)|[Technomancer](shr5-model#technomancer)|[ResonanzPersona](shr5-model#resonanzpersona)|[KomplexeForm](shr5-model#komplexeform)|[PersonaKomplexForm](shr5-model#personakomplexform)|[Sprite](shr5-model#sprite)|[Echo](shr5-model#echo)|[Vertrag](shr5-model#vertrag)|[Lifestyle](shr5-model#lifestyle)|[Wissensfertigkeit](shr5-model#wissensfertigkeit)|[Sprachfertigkeit](shr5-model#sprachfertigkeit)|[PersonaZustand](shr5-model#personazustand)|[Critter](shr5-model#critter)|[IntervallVertrag](shr5-model#intervallvertrag)|[Sin](shr5-model#sin)|[Lizenz](shr5-model#lizenz)|[Fakeable](shr5-model#fakeable)|[Steigerbar](shr5-model#steigerbar)|[Erlernbar](shr5-model#erlernbar)|[Credstick](shr5-model#credstick)|[Menge](shr5-model#menge)|[Munition](shr5-model#munition)|[ModifikatorAttribute](shr5-model#modifikatorattribute)|[GebundenerGeist](shr5-model#gebundenergeist)|[StufenPersona](shr5-model#stufenpersona)|[Geist](shr5-model#geist)|[Identifiable](shr5-model#identifiable)|[CredstickTransaction](shr5-model#credsticktransaction)|[Spezialisierung](shr5-model#spezialisierung)|[MatrixAttributes](shr5-model#matrixattributes)|[ActiveMatixDevice](shr5-model#activematixdevice)|[Commlink](shr5-model#commlink)|[MatixConditionMonitor](shr5-model#matixconditionmonitor)|[Cyberdeck](shr5-model#cyberdeck)|[SoftwareAgent](shr5-model#softwareagent)|[Host](shr5-model#host)|[CyberwareModifikatioren](shr5-model#cyberwaremodifikatioren)|[RiggerCommandConsole](shr5-model#riggercommandconsole)|[AutoSoft](shr5-model#autosoft)|[Software](shr5-model#software)|[MatrixProgram](shr5-model#matrixprogram)|[Tutorsoft](shr5-model#tutorsoft)|[SkillSoft](shr5-model#skillsoft)|[FahrzeugZustand](shr5-model#fahrzeugzustand)|[PersonalAreaNetwork](shr5-model#personalareanetwork)|[BasicProgram](shr5-model#basicprogram)|[Datasoft](shr5-model#datasoft)|[AbstractMatrixDevice](shr5-model#abstractmatrixdevice)|[ConsumerSoft](shr5-model#consumersoft)|[RiggerProgram](shr5-model#riggerprogram)|[MatrixDevice](shr5-model#matrixdevice)|[CommonProgram](shr5-model#commonprogram)|[WeaponMount](shr5-model#weaponmount)|[LifestyleOption](shr5-model#lifestyleoption)|[PercentLifestyleOption](shr5-model#percentlifestyleoption)|[Localization](shr5-model#localization)|[BerechneteAttribute](shr5-model#berechneteattribute)|[MagischeStufe](shr5-model#magischestufe)|[Fokus](shr5-model#fokus)|[AbstraktFokus](shr5-model#abstraktfokus)|[QiFokus](shr5-model#qifokus)|[WaffenFokus](shr5-model#waffenfokus)|[MagieFokus](shr5-model#magiefokus)|[FokusBinding](shr5-model#fokusbinding)|[Substance](shr5-model#substance)|[Toxin](shr5-model#toxin)|[Drug](shr5-model#drug)|[Magazin](shr5-model#magazin)|[DefaultWifi](shr5-model#defaultwifi)|[SubstanceContainer](shr5-model#substancecontainer)|[Capacity](shr5-model#capacity)|[CyberwareEnhancement](shr5-model#cyberwareenhancement)|[CyberImplantWeapon](shr5-model#cyberimplantweapon)|[MagischeTradition](shr5-model#magischetradition)|[ShoppingTransaction](shr5-model#shoppingtransaction)|[TransferAmount](shr5-model#transferamount)| 
 
 
 
@@ -602,7 +607,7 @@ magazin|[Magazin](shr5-model#magazin)|true|0-1|true|This reference holds the cur
 
 
 **direct super types :**
-|[Beschreibbar](shr5-model#beschreibbar)|
+|[Beschreibbar](shr5-model#beschreibbar)|[Identifiable](shr5-model#identifiable)|
 
 
 **references**
@@ -754,17 +759,25 @@ gruppe|[FertigkeitsGruppe](shr5-model#fertigkeitsgruppe)|false|0-1|true|
 
 
 **direct super types :**
-|[Koerpermods](shr5-model#koerpermods)|[GeldWert](shr5-model#geldwert)|
+|[Koerpermods](shr5-model#koerpermods)|[GeldWert](shr5-model#geldwert)|[Capacity](shr5-model#capacity)|
 
 **all super types :**
 |[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)| 
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+cyberwareCapacity|EInt|0-1|true|This is the capacity feature, it is related with einbau.
+type|[CyberwareType](shr5-model#cyberwaretype)|0-1|true|
 
 **references**
 
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
 persona|[AbstraktPersona](shr5-model#abstraktpersona)|false|0-1|true|
-einbau|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|true|0-*|true|
+einbau|[CyberwareEnhancement](shr5-model#cyberwareenhancement)|true|0-*|true|Only matching cyberwaretypes a accepable.
+wifi|[DefaultWifi](shr5-model#defaultwifi)|true|0-*|true|
 
 
 
@@ -1217,7 +1230,7 @@ ruestung|EInt|0-1|true|
 
 
 **direct super types :**
-|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)|
+|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)|[GeldWert](shr5-model#geldwert)|
 
 **all super types :**
 |[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)| 
@@ -1342,7 +1355,6 @@ Interface|
 name | type | cardinality | changeable | doc
 ----|----|---|---|---
 enzug|EInt|0-1|false|
-tradition|[MagischeTradition](shr5-model#magischetradition)|0-1|true|
 
 **references**
 
@@ -1350,7 +1362,8 @@ name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
 zauber|[PersonaZauber](shr5-model#personazauber)|true|0-*|true|
 gebundeneGeister|[GebundenerGeist](shr5-model#gebundenergeist)|true|0-*|true|The bound spirits are hold here.
-ungebundenerGeist|[GebundenerGeist](shr5-model#gebundenergeist)|true|0-1|true|
+ungebundenerGeist|[GebundenerGeist](shr5-model#gebundenergeist)|true|0-1|true|A spirit can be bound.
+tradition|[MagischeTradition](shr5-model#magischetradition)|false|1-1|true|
 
 
 
@@ -2613,7 +2626,7 @@ matrixZustandMax|EInt|0-1|false|
 This defines the cyberdeck.
 
 **direct super types :**
-|[AbstractMatrixDevice](shr5-model#abstractmatrixdevice)|[MatrixDevice](shr5-model#matrixdevice)|[ActiveMatixDevice](shr5-model#activematixdevice)|
+|[AbstractMatrixDevice](shr5-model#abstractmatrixdevice)|[MatrixDevice](shr5-model#matrixdevice)|[ActiveMatixDevice](shr5-model#activematixdevice)|[Capacity](shr5-model#capacity)|
 
 **all super types :**
 |[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[MatixConditionMonitor](shr5-model#matixconditionmonitor)|[MatrixAttributes](shr5-model#matrixattributes)| 
@@ -3482,7 +3495,7 @@ addictionType|[AddictionType](shr5-model#addictiontype)|0-1|true|
 This is the bullet container (clip) for a fw.
 
 **direct super types :**
-|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|
+|[AbstraktGegenstand](shr5-model#abstraktgegenstand)|[Capacity](shr5-model#capacity)|
 
 **all super types :**
 |[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Anwendbar](shr5-model#anwendbar)| 
@@ -3543,11 +3556,187 @@ substance|[Substance](shr5-model#substance)|true|0-1|true|
 
 [_back to top_](shr5-model#concret-classes-in-the-model-shr5)
 
+## Capacity
+
+ kind  |
+---|
+Interface|
+
+
+This interfaces defines a simple capacity contract which bounds the capacty of a given refenrence to an interger feature.
+
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+capacity|EInt|0-1|false|The capacity value.
+capacityRemains|EInt|0-1|false|
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+capacityFeature|[EReference](ecore-model#ereference)|false|0-1|false|The reference which is limited by this capacity description.
+
+
+**methods**
+
+name | doc
+----|---|---|---|---|---
+canAdd|
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## CyberwareEnhancement
+
+ kind  |
+---|
+![CyberwareEnhancement](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/CyberwareEnhancement.gif) Concrete|
+
+
+Defines an enhancements for a cyberware.
+
+**direct super types :**
+|[GeldWert](shr5-model#geldwert)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)|
+
+**all super types :**
+|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)| 
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+capacityUse|EInt|0-1|true|
+type|[CyberwareType](shr5-model#cyberwaretype)|0-1|true|
+
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## CyberImplantWeapon
+
+ kind  |
+---|
+![CyberImplantWeapon](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/CyberImplantWeapon.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[CyberwareEnhancement](shr5-model#cyberwareenhancement)|
+
+**all super types :**
+|[GeldWert](shr5-model#geldwert)|[Beschreibbar](shr5-model#beschreibbar)|[Modifizierbar](shr5-model#modifizierbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[AbstraktModifikatoren](shr5-model#abstraktmodifikatoren)| 
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+weapon|[AbstaktWaffe](shr5-model#abstaktwaffe)|true|1-1|true|
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## MagischeTradition
+
+ kind  |
+---|
+![MagischeTradition](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/MagischeTradition.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|
+
+**all super types :**
+|[Identifiable](shr5-model#identifiable)| 
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+enzug|[Enzug](shr5-model#enzug)|0-1|true|
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+beschwoerbar|[Geist](shr5-model#geist)|false|0-*|true|
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## ShoppingTransaction
+
+ kind  |
+---|
+![ShoppingTransaction](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/ShoppingTransaction.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[CredstickTransaction](shr5-model#credsticktransaction)|
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+fee|EDouble|0-1|true|The addional fee is a factor which will be added to the sum.
+caculatedCosts|EBigDecimal|0-1|false|
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+items|[GeldWert](shr5-model#geldwert)|false|0-*|true|
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## TransferAmount
+
+ kind  |
+---|
+![TransferAmount](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.model.edit/icons/full/obj16/TransferAmount.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[CredstickTransaction](shr5-model#credsticktransaction)|
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+amountToTransfer|EBigDecimal|0-1|true|
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+source|[Credstick](shr5-model#credstick)|false|1-1|true|
+dest|[Credstick](shr5-model#credstick)|false|1-1|true|
+
+
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
 # all enums
 
 The complete list of all EEnums in this package.
 
-|[FeuerModus](shr5-model#feuermodus)|[SchadensTyp](shr5-model#schadenstyp)|[MagazinTyp](shr5-model#magazintyp)|[FeuwerwaffenErweiterung](shr5-model#feuwerwaffenerweiterung)|[ModifikatorType](shr5-model#modifikatortype)|[SmartgunType](shr5-model#smartguntype)|[ZauberArt](shr5-model#zauberart)|[ZauberReichweite](shr5-model#zauberreichweite)|[ZauberDauer](shr5-model#zauberdauer)|[MagischeTradition](shr5-model#magischetradition)|[CritterHandlung](shr5-model#critterhandlung)|[CritterReichweite](shr5-model#critterreichweite)|[CritterDauer](shr5-model#critterdauer)|[ResonanzZiel](shr5-model#resonanzziel)|[InterfaceModus](shr5-model#interfacemodus)|[ProgramType](shr5-model#programtype)|[MatrixProgramType](shr5-model#matrixprogramtype)|[SubstanceVector](shr5-model#substancevector)|[SubstanceEffect](shr5-model#substanceeffect)|[AddictionType](shr5-model#addictiontype)|[TimeUnits](shr5-model#timeunits)| 
+|[FeuerModus](shr5-model#feuermodus)|[SchadensTyp](shr5-model#schadenstyp)|[MagazinTyp](shr5-model#magazintyp)|[FeuwerwaffenErweiterung](shr5-model#feuwerwaffenerweiterung)|[ModifikatorType](shr5-model#modifikatortype)|[SmartgunType](shr5-model#smartguntype)|[ZauberArt](shr5-model#zauberart)|[ZauberReichweite](shr5-model#zauberreichweite)|[ZauberDauer](shr5-model#zauberdauer)|[CritterHandlung](shr5-model#critterhandlung)|[CritterReichweite](shr5-model#critterreichweite)|[CritterDauer](shr5-model#critterdauer)|[ResonanzZiel](shr5-model#resonanzziel)|[InterfaceModus](shr5-model#interfacemodus)|[ProgramType](shr5-model#programtype)|[MatrixProgramType](shr5-model#matrixprogramtype)|[SubstanceVector](shr5-model#substancevector)|[SubstanceEffect](shr5-model#substanceeffect)|[AddictionType](shr5-model#addictiontype)|[TimeUnits](shr5-model#timeunits)|[CyberwareType](shr5-model#cyberwaretype)|[Enzug](shr5-model#enzug)| 
 
 
 ## FeuerModus
@@ -3657,17 +3846,6 @@ name | literal | value | doc
 Sofort|Sofort|0|
 Aufrechterhalten|Aufrechterhalten|1|
 Permanent|Permanent|2|
-
-[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
-
-## MagischeTradition
-
-
-
-name | literal | value | doc
-----|----|---|---
-Hermetisch|Hermetisch|0|
-Schamanisch|Schamanisch|1|
 
 [_back to top_](shr5-model#concret-classes-in-the-model-shr5)
 
@@ -3809,6 +3987,32 @@ day|day|3|
 week|week|4|
 month|month|5|
 year|year|6|
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## CyberwareType
+
+
+
+name | literal | value | doc
+----|----|---|---
+headware|headware|0|
+bodyware|bodyware|0|
+cyberlimb|cyberlimb|0|
+earware|earware|0|
+eyeware|eyeware|0|
+
+[_back to top_](shr5-model#concret-classes-in-the-model-shr5)
+
+## Enzug
+
+
+
+name | literal | value | doc
+----|----|---|---
+wil_log|wil_log|0|
+wil_cha|wil_cha|0|
+wil_int|wil_int|0|
 
 [_back to top_](shr5-model#concret-classes-in-the-model-shr5)
 
