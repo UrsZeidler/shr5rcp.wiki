@@ -13,10 +13,17 @@
  
 ![sourcebook-preferences](wiki-images/images/sourceViewPreferences.png)
 
-![sourcebook-preferences](wiki-images/images/sourceBookView.png)
+![sourcebook-view](wiki-images/images/sourceBookView.png)
 
 * Thanks to the people from this thread http://forums.shadowruntabletop.com/index.php?topic=19033.0 we could add the metatypes described in run faster, also added the sumToTen generator and the buy point karma generator system.
 
+* Now we can merge the different pdf pages to one pdf dokument, thanks to pdfBox which we used to extract the text from the sourcebook pdfs.
+
+* A credstick can now also contains 'shopping' transactions and 'transfer amount' transactions.
+![create-transaction](wiki-images/images/createNewTransaction.png)
+
+* Select the items you want, pay a fee if you have to, when ending the transaction with the buy action the items will we transfered to your character the transaction closed and withdraw from your credstick.
+![shopping-transaction](wiki-images/images/shoppingTransaction-1.png)
 
 
 ## 2015-03-01 Version 0.2.6-rc
