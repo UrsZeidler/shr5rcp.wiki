@@ -1,6 +1,24 @@
 # collected release notes
 
 
+## 2015-03-08 Version 0.2.6
+
+* added a sourcebook view
+* merging the svg based pdfs to one pdf
+
+
+### what's new
+
+* With the sourcebook view you can link your pdf sourcebooks with the selection. You need to configure the view in the preferences by selecting the pdf files and define an offset -the number of page the pdf is ahead or behind-.
+ 
+![sourcebook-preferences](wiki-images/images/sourceViewPreferences.png)
+
+![sourcebook-preferences](wiki-images/images/sourceBookView.png)
+
+* Thanks to the people from this thread http://forums.shadowruntabletop.com/index.php?topic=19033.0 we could add the metatypes described in run faster, also added the sumToTen generator and the buy point karma generator system.
+
+
+
 ## 2015-03-01 Version 0.2.6-rc
 
 * added the sum to ten generator from run faster, also the buy point system and the new metatypes
