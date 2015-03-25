@@ -15,7 +15,7 @@ Adds the modules to the system, and extends the shr5 generator system.
 The generator is used like the karma generator, first you need to make your choices, select a character concept and a metatype and the modules, then create the character and spend the rest of the karma.
 When a module contains a selection a dialog will pop up and ask the skill/attribute.
 
-[image]
+![lm-generator](wiki-images/images/lm-generator.ready.png)
 
 In the software the modules don't have sub modules they are organized in flat lists so COMMUNITY COLLEGE (Business) is an option and COMMUNITY COLLEGE (Architecture) also.
 
