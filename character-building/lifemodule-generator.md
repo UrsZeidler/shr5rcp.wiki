@@ -32,6 +32,7 @@ Each module change part can define one change, or a list of choices together wit
  * Attribute Change
  * Quallity and spec change
 
+![lm-module](wiki-images/images/module-editor.png)
 
 ### best practice
 
