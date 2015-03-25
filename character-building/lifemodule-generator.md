@@ -40,5 +40,5 @@ When you add a change the first selection is the type of the change, selecting a
 ### best practice
 
 Use the duplicate action.
-
+![da](wiki-images/images/duplicate-action.png)
 Create a base module, duplicate it and make the concrete module from the base.
