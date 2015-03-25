@@ -1,0 +1,40 @@
+# lifemodule generator
+
+Runfaster page 65
+
+An extension of the karama generator, uses the life module generator system.
+
+[](wiki-images/images/lmSystem.png)
+
+Adds the modules to the system, and extends the shr5 generator system.
+
+![generator-system](wiki-images/model-export/LifeModule Generator.png)
+
+## using the generator
+
+The generator is used like the karma generator, first you need to make your choices, select a character concept and a metatype and the modules, then create the character and spend the rest of the karma.
+
+[image]
+
+In the software the modules don't have sub modules they are organized in flat lists so COMMUNITY COLLEGE (Business) is an option and COMMUNITY COLLEGE (Architecture) also.
+
+## define new modules
+
+Modules defines a set of character changes together with karma cost and a time needed.
+New model can be added in the life module generator system.  
+
+### module parts
+
+Each module change part can define one change, or a list of choices together with the value, an exception is the featureChage it is used to change the native language of the character.
+
+ * SkillChange
+ * Skill Group Change
+ * Attribute Change
+ * Quallity and spec change
+
+
+### best practice
+
+Use the duplicate action.
+
+Create a base module, duplicate it and make the concrete module from the base.
