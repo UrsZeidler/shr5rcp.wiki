@@ -13,6 +13,7 @@ Adds the modules to the system, and extends the shr5 generator system.
 ## using the generator
 
 The generator is used like the karma generator, first you need to make your choices, select a character concept and a metatype and the modules, then create the character and spend the rest of the karma.
+When a module contains a selection a dialog will pop up and ask the skill/attribute.
 
 [image]
 
@@ -33,6 +34,8 @@ Each module change part can define one change, or a list of choices together wit
  * Quallity and spec change
 
 ![lm-module](wiki-images/images/module-editor.png)
+
+When you add a change the first selection is the type of the change, selecting a change open the editor where you can define the skill/attribute and the grade, or the choices for this.
 
 ### best practice
 
