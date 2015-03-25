@@ -4,7 +4,7 @@ Runfaster page 65
 
 An extension of the karama generator, uses the life module generator system.
 
-[](wiki-images/images/lmSystem.png)
+![lm-system](wiki-images/images/lmSystem.png)
 
 Adds the modules to the system, and extends the shr5 generator system.
 
