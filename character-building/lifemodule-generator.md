@@ -17,7 +17,13 @@ When a module contains a selection a dialog will pop up and ask the skill/attrib
 
 ![lm-generator](wiki-images/images/lm-generator-ready.png)
 
-In the software the modules don't have sub modules they are organized in flat lists so COMMUNITY COLLEGE (Business) is an option and COMMUNITY COLLEGE (Architecture) also.
+In the software the modules don't have sub modules they are organized in flat lists so COMMUNITY COLLEGE (Business) is an option and COMMUNITY COLLEGE (Architecture) also. So to choose the option you don't need to choose a main module and then once again the sub module instead you select the whole module, for each combination of module and submodule a simple module exist. Even the combination of COLLEGE and STATE UNIVERSITY are defined this way, there are modules for the all these combinations 
+
+* COLLEGE AND STATE UNIVERSITY (Architecture/Computer Science)
+* COLLEGE AND STATE UNIVERSITY (Business/Architecture)
+* COLLEGE AND STATE UNIVERSITY (Business/Computer Science)
+.....
+
 
 ## define new modules
 
