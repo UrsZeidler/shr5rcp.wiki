@@ -34,6 +34,7 @@ New model can be added in the life module generator system.
 
 Each module change part can define one change, or a list of choices together with the value, an exception is the featureChage it is used to change the native language of the character.
 
+ * Feature Change
  * SkillChange
  * Skill Group Change
  * Attribute Change
@@ -43,8 +44,18 @@ Each module change part can define one change, or a list of choices together wit
 
 When you add a change the first selection is the type of the change, selecting a change open the editor where you can define the skill/attribute and the grade, or the choices for this.
 
+![da](wiki-images/images/selectChangeType.png)
+
+After selecting a change type the newly created change object is opened in the editor, here you set the necessary values. Most changes have a grade and a selected like a skill or an attribute or a list of possible skills or attributes.
+
+
 ### best practice
 
-Use the duplicate action.
-![da](wiki-images/images/duplicate-action.png)
+Use the duplicate action.![da](wiki-images/images/duplicate-action.png)
+
 Create a base module, duplicate it and make the concrete module from the base.
+There are some base modules already :
+
+ * NAN
+ * STATE UNIVERSITY/COLLEGE
+ * CORPORATE
