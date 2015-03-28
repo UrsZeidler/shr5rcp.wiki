@@ -17,7 +17,7 @@ When a module contains a selection a dialog will pop up and ask the skill/attrib
 
 ![lm-generator](wiki-images/images/lm-generator-ready.png)
 
-### selection the modules
+### selecting the modules
 
 Like the karma generator you need to choose the character concept and the metatype also the modules. 
 
