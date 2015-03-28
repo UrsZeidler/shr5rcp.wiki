@@ -1,5 +1,11 @@
 # collected release notes
 
+## 2015-03-08 Version 0.2.7-rc
+
+* added 'lifemodule generator'
+* added workspace chooser
+* added simple generator system M2T exporter
+
 
 ## 2015-03-08 Version 0.2.6
 

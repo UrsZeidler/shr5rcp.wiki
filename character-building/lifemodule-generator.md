@@ -49,10 +49,23 @@ Each module change part can define one change, or a list of choices together wit
 
 When you add a change the first selection is the type of the change, selecting a change open the editor where you can define the skill/attribute and the grade, or the choices for this.
 
+Each change are defined by a selected value and a grade.
+
 ![da](wiki-images/images/selectChangeType.png)
 
 After selecting a change type the newly created change object is opened in the editor, here you set the necessary values. Most changes have a grade and a selected like a skill or an attribute or a list of possible skills or attributes.
 
+Feature change
+![da](wiki-images/images/feature-change.png)
+Is used to set a native language.
+
+Attribute change
+![da](wiki-images/images/attribute-change.png)
+
+Skill and skillgroup change
+![da](wiki-images/images/skill-change.png)
+
+When the change provides not one object instead a list of possible values, select only these and leave the value set to nothing.
 
 ### best practice
 
@@ -70,3 +83,6 @@ After selecting a change type the newly created change object is opened in the e
 * When you add a module change, define the module change and close the editor after, the changes to the model are applied when doing it. This way you return to the module editor and add another module change this seems quite a good flow to follow.
 
 * Use the ModelToText export to have a simple text document as overview.
+
+* When defining a feature change, for native language for example, select the feature type before the value, in this way the value chooser provides only values of the selected kind, language skill for example.
+
