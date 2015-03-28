@@ -30,6 +30,11 @@ In the software the modules don't have sub modules they are organized in flat li
 Modules defines a set of character changes together with karma cost and a time needed.
 New model can be added in the life module generator system.  
 
+![generator-tree](wiki-images/images/tree-generators-ystems.png)
+
+The generator systems are in the tree under the node all/resources/Generators.
+
+
 ### module parts
 
 Each module change part can define one change, or a list of choices together with the value, an exception is the featureChage it is used to change the native language of the character.
@@ -59,3 +64,7 @@ There are some base modules already :
  * NAN
  * STATE UNIVERSITY/COLLEGE
  * CORPORATE
+ 
+ You can export modules and import them in the generator system. see [importing and exporting](importing-exporting) ![importexport](wiki-images/images/import-export.png)
+
+When you add a module change, define the module change and close the editor after, the changes to the model are applied when doing it. This way you return to the module editor and add another module change this seems quite a good flow to follow.
