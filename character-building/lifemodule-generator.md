@@ -56,17 +56,20 @@ Each change are defined by a selected value and a grade.
 After selecting a change type the newly created change object is opened in the editor, here you set the necessary values. Most changes have a grade and a selected like a skill or an attribute or a list of possible skills or attributes.
 
 Feature change
-![da](wiki-images/images/feature-change.png)
 
+![da](wiki-images/images/feature-change.png)
 Is used to set a native language.
 
 Attribute change
+
 ![da](wiki-images/images/attribute-change.png)
 
 Skill and skillgroup change
+
 ![da](wiki-images/images/skill-change.png)
 
 When the change provides not one object instead a list of possible values, select only these and leave the value set to nothing.
+
 ![da](wiki-images/images/selectOne-change.png)
 
 
