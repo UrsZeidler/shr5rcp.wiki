@@ -57,6 +57,7 @@ After selecting a change type the newly created change object is opened in the e
 
 Feature change
 ![da](wiki-images/images/feature-change.png)
+
 Is used to set a native language.
 
 Attribute change
