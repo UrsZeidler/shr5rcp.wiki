@@ -66,6 +66,8 @@ Skill and skillgroup change
 ![da](wiki-images/images/skill-change.png)
 
 When the change provides not one object instead a list of possible values, select only these and leave the value set to nothing.
+![da](wiki-images/images/selectOne-change.png)
+
 
 ### best practice
 
