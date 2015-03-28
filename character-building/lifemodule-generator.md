@@ -56,15 +56,17 @@ After selecting a change type the newly created change object is opened in the e
 
 ### best practice
 
-Use the duplicate action.![da](wiki-images/images/duplicate-action.png)
+* Use the duplicate action.![da](wiki-images/images/duplicate-action.png)
 
-Create a base module, duplicate it and make the concrete module from the base.
-There are some base modules already :
+* Create a base module, duplicate it and make the concrete module from the base.
+ There are some base modules already :
 
- * NAN
- * STATE UNIVERSITY/COLLEGE
- * CORPORATE
+  * NAN
+  * STATE UNIVERSITY/COLLEGE
+  * CORPORATE
  
- You can export modules and import them in the generator system. see [importing and exporting](importing-exporting) ![importexport](wiki-images/images/import-export.png)
+* You can export modules and import them in the generator system. see [importing and exporting] (importing-exporting) ![importexport](wiki-images/images/import-export.png)
 
-When you add a module change, define the module change and close the editor after, the changes to the model are applied when doing it. This way you return to the module editor and add another module change this seems quite a good flow to follow.
+* When you add a module change, define the module change and close the editor after, the changes to the model are applied when doing it. This way you return to the module editor and add another module change this seems quite a good flow to follow.
+
+* Use the ModelToText export to have a simple text document as overview.
