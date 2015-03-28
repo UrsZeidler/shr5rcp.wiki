@@ -17,6 +17,10 @@ When a module contains a selection a dialog will pop up and ask the skill/attrib
 
 ![lm-generator](wiki-images/images/lm-generator-ready.png)
 
+### selection the modules
+
+Like the karma generator you need to choose the character concept and the metatype also the modules. 
+
 In the software the modules don't have sub modules they are organized in flat lists so COMMUNITY COLLEGE (Business) is an option and COMMUNITY COLLEGE (Architecture) also. So to choose the option you don't need to choose a main module and then once again the sub module instead you select the whole module, for each combination of module and submodule a simple module exist. Even the combination of COLLEGE and STATE UNIVERSITY are defined this way, there are modules for the all these combinations 
 
 * COLLEGE AND STATE UNIVERSITY (Architecture/Computer Science)
@@ -24,6 +28,9 @@ In the software the modules don't have sub modules they are organized in flat li
 * COLLEGE AND STATE UNIVERSITY (Business/Computer Science)
 .....
 
+When you have selected the module of your choice you can create the character. Some modules contains choices before you can spend the rest karma you need to pick from the possible values.
+
+The rest of the karma can be spend like in the karma generator by changing the attributes and the skills. Another advancement is created and filled in. Note that you can not fall back to the value provided by the modules.
 
 ## define new modules
 
