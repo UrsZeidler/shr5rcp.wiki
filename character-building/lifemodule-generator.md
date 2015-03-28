@@ -62,16 +62,16 @@ Each change are defined by a selected value and a grade.
 
 After selecting a change type the newly created change object is opened in the editor, here you set the necessary values. Most changes have a grade and a selected like a skill or an attribute or a list of possible skills or attributes.
 
-Feature change
+#### Feature change
 
 ![da](wiki-images/images/feature-change.png)
 Is used to set a native language.
 
-Attribute change
+#### Attribute change
 
 ![da](wiki-images/images/attribute-change.png)
 
-Skill and skillgroup change
+#### Skill and skillgroup change
 
 ![da](wiki-images/images/skill-change.png)
 
@@ -92,10 +92,6 @@ nationality
  * CAS nationality Karma: 15 time: 0 (Sourcebook Run Faster page 66)
  * NAN nationality Karma: 15 time: 0 (Sourcebook Run Faster page 67)
 
-formativeYears
-
-teenYears
-
 furtherEducation
  * STATE UNIVERSITY/COLLEGE furtherEducation Karma: 65 time: 2 (Sourcebook Run Faster page 75)
  * COLLEGE AND STATE UNIVERSITY (Computer Science) furtherEducation Karma: 110 time: 4 ( page )
@@ -106,11 +102,13 @@ realLife
  * SHADOW WORK realLife Karma: 100 time: 4 (Sourcebook Run Faster page 80)
  * TOUR OF DUTY: MERCENARY realLife Karma: 100 time: 4 (Sourcebook Run Faster page 82) 
  
-* You can export modules and import them in the generator system. see [importing and exporting] (importing-exporting) ![importexport](wiki-images/images/import-export.png)
+ 
+ 
+ * You can export modules and import them in the generator system. see [importing and exporting] (importing-exporting) ![importexport](wiki-images/images/import-export.png)
 
-* When you add a module change, define the module change and close the editor after, the changes to the model are applied when doing it. This way you return to the module editor and add another module change this seems quite a good flow to follow.
+ * When you add a module change, define the module change and close the editor after, the changes to the model are applied when doing it. This way you return to the module editor and add another module change this seems quite a good flow to follow.
 
-* Use the ModelToText export to have a simple text document as overview.
+ * Use the ModelToText export to have a simple text document as overview.
 
-* When defining a feature change, for native language for example, select the feature type before the value, in this way the value chooser provides only values of the selected kind, language skill for example.
+ * When defining a feature change, for native language for example, select the feature type before the value, in this way the value chooser provides only values of the selected kind, language skill for example.
 
