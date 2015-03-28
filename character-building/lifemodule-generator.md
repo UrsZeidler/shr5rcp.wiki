@@ -80,9 +80,24 @@ When the change provides not one object instead a list of possible values, selec
 * Create a base module, duplicate it and make the concrete module from the base.
  There are some base modules already :
 
-  * NAN
-  * STATE UNIVERSITY/COLLEGE
-  * CORPORATE
+nationality
+ * UCAS nationality Karma: 15 time: 0 (Sourcebook Run Faster page 66)
+ * CAS nationality Karma: 15 time: 0 (Sourcebook Run Faster page 66)
+ * NAN nationality Karma: 15 time: 0 (Sourcebook Run Faster page 67)
+
+formativeYears
+
+teenYears
+
+furtherEducation
+ * STATE UNIVERSITY/COLLEGE furtherEducation Karma: 65 time: 2 (Sourcebook Run Faster page 75)
+ * COLLEGE AND STATE UNIVERSITY (Computer Science) furtherEducation Karma: 110 time: 4 ( page )
+
+realLife
+ * CORPORATE realLife Karma: 100 time: 4 (Sourcebook Run Faster page 77)
+ * LAW ENFORCEMENT realLife Karma: 100 time: 4 (Sourcebook Run Faster page 78)
+ * SHADOW WORK realLife Karma: 100 time: 4 (Sourcebook Run Faster page 80)
+ * TOUR OF DUTY: MERCENARY realLife Karma: 100 time: 4 (Sourcebook Run Faster page 82) 
  
 * You can export modules and import them in the generator system. see [importing and exporting] (importing-exporting) ![importexport](wiki-images/images/import-export.png)
 
