@@ -4,7 +4,7 @@ using :
 * [[Installation and starting]]
 * [[Using the application]]
 * [[editing]]
-* **[[lifemodule-generator]]**
+* [[lifemodule-generator]]
 	* [lifemodule-generator](lifemodule-generator#lifemodule-generator)
 		* [using-the-generator](lifemodule-generator#using-the-generator)
 			* [selecting-the-modules](lifemodule-generator#selecting-the-modules)
