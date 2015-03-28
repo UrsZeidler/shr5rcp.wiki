@@ -4,8 +4,8 @@ using :
 * [[Installation and starting]]
 * [[Using the application]]
 * [[editing]]
-* [[lifemodule-generator]]
-	* [validation-view](lifemodule-generator#lifemodule-generator)
+* [[__lifemodule-generator__]]
+	* [lifemodule-generator](lifemodule-generator#lifemodule-generator)
 		* [using-the-generator](lifemodule-generator#using-the-generator)
 			* [selecting-the-modules](lifemodule-generator#selecting-the-modules)
 		* [define-new-modules](lifemodule-generator#define-new-modules)
