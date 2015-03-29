@@ -1,11 +1,19 @@
 # collected release notes
 
-## 2015-03-08 Version 0.2.7-rc
+## 2015-03-29 Version 0.2.7-rc
 
 * added 'lifemodule generator'
 * added workspace chooser
 * added simple generator system M2T exporter
 
+### what's new
+
+* The workspace selector let you define the directory used as data directory where all the stuff, the resources also the preferences are stored, when these directory don't exist it will be created. You could also switch the workspace with the 'switch workspace' action. There are also preferences to manage the workspace directories.
+
+* Added the [life module generator](lifemodule-generator#lifemodule-generator) system described in "run faster" page 65. 
+![lm-generator](wiki-images/images/lm-generator-ready.png)
+
+* Added a text printer for generator systems (Shr5System/lifeModuleSystem)
 
 ## 2015-03-08 Version 0.2.6
 
