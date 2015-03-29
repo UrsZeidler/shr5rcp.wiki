@@ -6,6 +6,8 @@
 * added workspace chooser
 * added simple generator system M2T exporter
 
+We need help by defining all the modules for the life module system. See https://github.com/UrsZeidler/shr5rcp/issues/213
+
 ### what's new
 
 * The workspace selector let you define the directory used as data directory where all the stuff, the resources also the preferences are stored, when these directory don't exist it will be created. You could also switch the workspace with the 'switch workspace' action. There are also preferences to manage the workspace directories.
