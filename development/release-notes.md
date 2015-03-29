@@ -5,6 +5,8 @@
 * added 'lifemodule generator'
 * added workspace chooser
 * added simple generator system M2T exporter
+* added a simple duplicate action to create a copy of an object
+![da](wiki-images/images/duplicate-action.png)
 
 We need help by defining all the modules for the life module system. See https://github.com/UrsZeidler/shr5rcp/issues/213
 
