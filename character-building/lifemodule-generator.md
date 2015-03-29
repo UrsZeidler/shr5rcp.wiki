@@ -6,9 +6,6 @@ An extension of the karama generator, uses the life module generator system.
 
 ![lm-system](wiki-images/images/lmSystem.png)
 
-Adds the modules to the system, and extends the shr5 generator system.
-
-![generator-system](wiki-images/model-export/LifeModule Generator.png)
 
 ## using the generator
 
@@ -40,6 +37,11 @@ New model can be added in the life module generator system.
 ![generator-tree](wiki-images/images/tree-generators-ystems.png)
 
 The generator systems are in the tree under the node all/resources/Generators.
+
+The technical model:
+
+![generator-system](wiki-images/model-export/LifeModule Generator.png)
+Adds the modules to the system, and extends the shr5 generator system.
 
 
 ### module parts
