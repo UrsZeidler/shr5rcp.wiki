@@ -1,5 +1,10 @@
 # collected release notes
 
+## 2015-04-05 Version 0.2.7
+
+* added chummer character importer
+
+
 ## 2015-03-29 Version 0.2.7-rc
 
 * added 'lifemodule generator'
