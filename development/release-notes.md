@@ -3,7 +3,13 @@
 ## 2015-04-05 Version 0.2.7
 
 * added chummer character importer
+* update the fo character sheet
 
+
+### what's new
+
+* a simple chummer importer is available in the character group, it creates a character in this group
+* the fo character sheet is not very nice styled but contains most of the infosb
 
 ## 2015-03-29 Version 0.2.7-rc
 
