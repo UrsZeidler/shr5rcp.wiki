@@ -11,7 +11,10 @@ target directory where the files will generated in.
 ![export dialog](wiki-images/images/exportToTextDialog.png) 
 Here you select the export target suitable for the selected object.
 
-For a Shr5Generator :
+For a Shr5Generator:
+* phpB report
+
+For a Shr5Generator system:
 * phpB report
 
 For a managed character
@@ -20,7 +23,8 @@ For a managed character
 * svg2pdf
 * svg2pdf vehicle
 * svg2pdf npc
-* fo character sheet
+* fo character sheet [example](PC Ki Adept Gunter von Kintzel.fo.pdf)
+* fo bound spirit
 
 The model to text export action is available at the following object pages  
 
