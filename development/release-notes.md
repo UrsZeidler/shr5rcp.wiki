@@ -4,12 +4,24 @@
 
 * added chummer character importer
 * update the fo character sheet
+* added armor mods
+
+* added 'lifemodule generator'
+* added workspace chooser
+* added simple generator system M2T exporter
+* added a simple duplicate action to create a copy of an object
+![da](wiki-images/images/duplicate-action.png)
+
+We need help by defining all the modules for the life module system. See https://github.com/UrsZeidler/shr5rcp/issues/213
+
+* added a new ci [buildhive](https://buildhive.cloudbees.com/job/UrsZeidler/job/shr5rcp/) or continuous integration
+* https://buildhive.cloudbees.com/job/UrsZeidler/job/shr5rcp/ws/de.urszeidler.shr5.updatesite/target/repository/
 
 
 ### what's new
 
 * a simple chummer importer is available in the character group, it creates a character in this group
-* the fo character sheet is not very nice styled but contains most of the infosb
+* the fo character sheet is not very nice styled but contains most of the infos needed for gameplayb* you can add armor modifications to an armor
 
 ## 2015-03-29 Version 0.2.7-rc
 
