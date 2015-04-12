@@ -1,13 +1,12 @@
 # model to text transformations
 
-To produce text based output we use the [acceleo](http://www.eclipse.org/acceleo/) m2t engine which has a nice support for emf, is tight integrated in the eclipse community and supports all our usecases and requirements.
+To produce text based output we use the [acceleo](http://www.eclipse.org/acceleo/) m2t engine which has a nice support for emf, is tight integrated in the eclipse community and supports all our usecases and requirements. 
 
 ## exporting the model to text
 
 For a lot of objects a model to text report is available.
 ![export](wiki-images/images/m2tButton.png)
-this action open a dialog where you select the export target, as this always produces an output file you need to select the
-target directory where the files will generated in.
+this action open a dialog where you select the export target, as this always produces an output file you need to select the target directory where the files will generated in.
 ![export dialog](wiki-images/images/exportToTextDialog.png) 
 Here you select the export target suitable for the selected object.
 
@@ -37,7 +36,8 @@ The model to text export action is available at the following object pages
 
 ## provide new templates
 
-To provide new templates you simply need a reference file, describing the content. As acceleo is primary a model to text engine we can produce all kinds of text files, but no binary ones.
+To provide new templates you simply need a reference file, describing the content. As acceleo is primary a model to text engine we can produce all kinds of text files like html/xml(svg/fo) plain text etc but no binary ones.
+
 
 So if you have a nice character sheet design feel free to open an issue and attach the example.
 
