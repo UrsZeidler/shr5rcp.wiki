@@ -23,7 +23,7 @@ For a managed character
 * svg2pdf
 * svg2pdf vehicle
 * svg2pdf npc
-* fo character sheet [example](PC Ki Adept Gunter von Kintzel.fo.pdf)
+* fo character sheet [example](https://raw.githubusercontent.com/wiki/UrsZeidler/shr5rcp/m2t/PC Ki Adept Gunter von Kintzel.fo.pdf)
 * fo bound spirit
 
 The model to text export action is available at the following object pages  

@@ -1,5 +1,14 @@
 # collected release notes
 
+## 2015-04-26 Version 0.2.8-rc
+
+* added training time for player characters
+* added sensors and sensor functions
+
+* import from chummer2 :
+  * sensors and sensor functions
+
+
 ## 2015-04-05 Version 0.2.7
 
 * added chummer character importer
