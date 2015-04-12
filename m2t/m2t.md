@@ -15,7 +15,7 @@ For a Shr5Generator:
 * phpB report [example](https://raw.githubusercontent.com/wiki/UrsZeidler/shr5rcp/m2t/Shr5Generator-Gu.txt)
 
 For a Shr5Generator system:
-* phpB report
+* phpB report [example](https://raw.githubusercontent.com/wiki/UrsZeidler/shr5rcp/m2t/The basic character generator system..txt)
 
 For a managed character
 * phpB report [example](https://raw.githubusercontent.com/wiki/UrsZeidler/shr5rcp/m2t/Gunter von KintzelBB.txt)

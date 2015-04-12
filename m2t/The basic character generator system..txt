@@ -1,0 +1,80 @@
+The basic character generator system.  page 
+Usable with: Shr5Generator
+
+
+
+Karma Points:  25
+Max Karma To Keep:  7
+Max Karma To Resources:  10
+Max Resource To Keep:  5000
+Karma To Connection Factor:  2
+Karma To Resource Factor:  2000
+Karma To Magic Factor:  5
+
+Number Of Max Attributes:  1
+Number Of Specialism:  1
+Skill maximal value:  6
+Max Connection Rating:  6
+
+Charisma To Connection Factor:  3
+Knowledge Skill Factor:  2
+Bound Spirit Service Cost:  1
+
+Attribute
+ Attributes A (24) 
+ Attributes B (20) 
+ Attributes C (16) 
+ Attributes D (14) 
+ Attributes E (12) 
+
+Skills
+ Skill A (46/10) 
+ Skill B (36/5) 
+ Skill C (28/2) 
+ Skill D (22/0) 
+ Skill E (18/0) 
+
+Metatype
+ Meta Type A [Species Human] (9) 
+ Meta Type A [Species Elf] (8) 
+ Meta Type A [Species Dwarf] (7) 
+ Meta Type A [Species Ork] (7) 
+ Meta Type A [Species Troll] (5) 
+ Meta Type B [Species Human] (7) 
+ Meta Type B [Species Elf] (6) 
+ Meta Type B [Species Dwarf] (4) 
+ Meta Type B [Species Ork] (4) 
+ Meta Type B [Species Troll] (0) 
+ Meta Type C [Species Human] (5) 
+ Meta Type C [Species Elf] (3) 
+ Meta Type C [Species Dwarf] (1) 
+ Meta Type C [Species Ork] (0) 
+ Meta Type D [Species Human] (3) 
+ Meta Type D [Species Elf] (0) 
+ Meta Type E [Species Human] (1) 
+
+Concept
+ Spellcaster A [Magier] (2/5/10) magic :6 
+ Spellcaster A [MysticAdept] (2/5/10) magic :6 
+ Technomancer A (2/5/5) Resonanz :6 
+ Spellcaster B [Magier] (2/4/7) magic :4 
+ Spellcaster B [MysticAdept] (2/4/7) magic :4 
+ Technomancer B (2/4/2) Resonanz :4 
+ Adept B (1/4/6) magic :6 
+ Spellcaster B [AspektMagier] (0/0/10) magic :5 
+ Spellcaster C [Magier] (0/0/5) magic :3 
+ Spellcaster C [MysticAdept] (0/0/5) magic :3 
+ Technomancer C (0/0/1) Resonanz :3 
+ Adept C (1/2/4) magic :4 
+ Spellcaster C [AspektMagier] (0/0/6) magic :3 
+ Adept D (0/0/2) magic :2 
+ Spellcaster D [AspektMagier] (0/0/4) magic :2 
+ Mudan E 
+
+Resouces
+ Resources A (450000) 
+ Resources B (275000) 
+ Resources C (140000) 
+ Resources D (50000) 
+ Resources E (6000) 
+
