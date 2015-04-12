@@ -1,0 +1,257 @@
+[b]Basic Data[/b]
+Name: [i]Gunter von Kintzel[/i]  Sex : [i]male[/i]
+Species: [i]Human[/i] Type: [i]Ki Adept[/i]
+
+[quote]Gunter ist der letzte des alten Geschlechts der Kinzel, die Kinzels sind eine altes Offiziers Familie.
+Der Vater Otto von Kinzel starb in den Eurokriegen, sein Mutter entschied sich sehr spät zu einer künstlichen
+Befruchtung. Sie starb bei der Geburt am 26.8.2057. Gunter wuchs in einem Waisenhaus auf das durch die Stiftung
+der Familie Finanziert wurde. Durch den Crash von 2064 wurde das Stifftungvermögen vernichtet und alle Datensätze
+der Kinzel Stiftung. Gunter wurde wie die anderen Kinder vertrieben.
+Er zog mittellos durch Niedersachsen, um in Berlin zu stranden. [/quote]
+
+Native Language: Language skill German
+Date of birth: 8/26/57  Age: 18
+Karma Gained: 61  Current Karma: 15
+Street Credit: 6  Notoriety: 0
+Height: 180 cm  Weight: 83 kg
+
+[b]Attributes[/b]
+Body........................... 5
+Agility........................ 6(7)
+Reaction....................... 5(8)
+Strength....................... 4
+Willpower...................... 3
+Logic.......................... 2
+Intuition...................... 4
+Charisma....................... 3
+Edge........................... 6
+Magic.......................... 6
+
+Essence........................ 6.0
+Initiative..................... 12+4d6
+Condition...................... 11/10
+Armor.......................... 1
+Composure...................... 6
+Judge Intentions............... 7
+Memory......................... 5
+Lifting/Carrying............... 60/40
+Movement....................... 14/28/2
+
+Limits
+Physical limit 7 / Mental limit 4 / Social limit 5
+
+[b]Skill groups[/b]
+Skill group Influence.......... 2
+
+
+[b]Skills[/b]
+Skill Longarms................. 4
+Skill Pistols.................. 6
+Skill Blades................... 6
+Skill Unarmed Combat........... 3
+Skill Gymnastics............... 4
+Skill Sneaking................. 6
+Skill Perception............... 4
+Skill Locksmith................ 3
+Skill Pilot Ground Craft....... 2
+Skill Running.................. 2
+
+
+[b]Knowledge Skills[/b]
+Language skill English......... 3
+Language skill Russian......... 1
+Knowledge skill Streetgangs Berlin 3
+Knowledge skill Security Design 2
+Knowledge skill Sprawl Life.... 3
+
+
+[b]Ki Powers[/b]
+Ki Power Improved Physical Attribute Agillity
+Ki Power Improved Reflexes 3
+Ki Power Mystic Armor 1
+Ki Power Combat Sense 1
+Ki Power Enhanced Accuracy (Pistol)
+Ki Power Improved Sense (Thermovision)
+
+
+[b]Qualities[/b]
+Qualities Allergy (Silver Moderate)-10
+Qualities Toughness............9
+Qualities Ambidextrous.........4
+Qualities Quick Healer.........3
+
+sum :..........................6
+
+
+[b]Inventory[/b]
+Melee weapon Katana............ 1,000 ¥
+Firearm Ares Predator V........ 725 ¥
+Firearm Remington 950.......... 2,100 ¥
+Magazine Ares Predator V (15/15)  ¥
+Clip Remington 950 (0/5).......  ¥
+Ammo: Regular Ammo (Range Heavy Pistols) 99 200 ¥
+Ammo: Regular Ammo (Range Sporting Rifles) 100 200 ¥
+Credstick Silver -1............ 20 ¥
+Credstick Gold -1.............. 20 ¥
+Item Stim Patch................ 25 ¥
+Item Tranq Patch............... 20 ¥
+Item Miniwelder................ 250 ¥
+Item Miniwelder Fuel Canister.. 80 ¥
+Gel Rounds (Range Heavy Pistols) 40 100 ¥
+Item Endoscope................. 250 ¥
+Commlink Meta Link............. 100 ¥
+
+Firearm Ruger Super Warhawk.... 400 ¥
+Firearm Ruger Super Warhawk.... 400 ¥
+Firearm Defiance T-250......... 450 ¥
+Ammo: Gel Rounds (Range Heavy Pistols) 10 25 ¥
+Credstick Gold -2.............. 100 ¥
+Credstick Silver- 2............ 20 ¥
+Clothes Armor Jacket........... 1,000 ¥
+Melee weapon Combat Knife...... 300 ¥
+Item Goggles...................  ¥
+Item Helmet.................... 100 ¥
+Item Quick-Draw Holster........ 175 ¥
+Item Crowbar................... 20 ¥
+Item Respirator................ 100 ¥
+Item Restraint, Plastic........ 5 ¥
+
+sum :.......................... 8,185
+
+[b]Contracts[/b]
+Lifestyle Low.................. 2,000 ¥
+
+sum :.......................... 2,000
+
+[b]Connections[/b]
+Connection NPC Mudan Persona Ralf [2/3]  2/3
+Connection NPC Mudan Persona Simone [4/2]  4/2
+Connection NPC Mudan Persona Glok Norgoz [2/1]  2/1
+Connection NPC Mudan Persona Joe [3/1]  3/1
+
+
+[b]Vehicles[/b]
+Ground vehicle Yamaha Growler (Off-Road Bike) 5000
+
+Ground vehicle Hyundai Shin-Hyung (Sport Sedan) 28500
+
+
+sum :.......................... 33,500
+
+[b]Diary[/b]
+Current Date: Sun Jun 02 00:00:00 CEST 2075
+4/1/75: [i]Pay for Lifestyle Low[/i]
+4/14/75: [i]Persona veränderungen Fertigkeit Schlosser 2 -> 3[/i]
+5/1/75: [i]Pay for Lifestyle Low[/i]
+6/1/75: [i]Pay for Lifestyle Low[/i]
+6/2/75: [i]Serien nummer FS75-05-23ukr III
+
+
+Das Freudenstrand. In Kreutzberg..
+3.6.2075
+
+Montag geschlossen.
+[/i]
+6/3/57: [i]Wir treffen uns wieder.
+bequatschen den Plan.
+
+Um 18:00 sind wir vor dem Supermarkt. Und warten.
+23:10 kommt der erste, 23:15 der zweite Wagen, wir starten.  
+[/i]
+6/3/75: [i]Karma Gained : 7[/i]
+6/12/75: [i]Wir fahren ins light and dark, nach dem sich Savatichi bei mir gemeldet hat.
+Wir trefen Jane Bond, sie einen Job:
+
+
+Extraktion aus einen Schloss,  eine Wellness Oase von Atztec. Jagschloss Sonnenhof.
+Die Zielperson ist vom 14/15. am Ort. Svetlana Barthava.
+Critter als abschreckung für die Wildschweine. An dem doppelzaun sind Drohnenschienen
+
+Wir kundschaften Astral aus.[/i]
+6/12/75: [i]Wir fahren zum Jagschloss Sonnenhof und kundschaften Astral aus.
+Da sind Critter im Doppelzaun, vieleicht Höllenhunde (36), Geister bewohnen die  Umgebung.
+
+
+[/i]
+6/15/75: [i]Karma Gained : 7[/i]
+
+
+[b]Changes[/b]
+unset Persona Change Skill Locksmith 0 -> 1    -2
+unset Persona Change Skill Locksmith 1 -> 2    -4
+unset Persona Change Skill Unarmed Combat 2 -> 3 -6
+unset Persona Change Skill Pilot Ground Craft 0 -> 1 -2
+3/16/75 Karma Gained : 6                       6
+3/20/75 Karma Gained : 6                       6
+3/29/75 Karma Gained : 8                       8
+4/1/75 Karma Gained : 6                        6
+4/5/75 Karma Gained : 7                        7
+4/7/75 Persona Change Skill Running 0 -> 1     -2
+4/8/75 Persona Change Skill Running 1 -> 2     -4
+4/11/75 Karma Gained : 7                       7
+4/11/75 Attribute Change Edge base 5->6        -30
+4/14/75 Karma Gained : 7                       7
+4/14/75 Persona Change Skill Pilot Ground Craft 1 -> 2 -4
+4/14/75 Persona Change Skill Locksmith 2 -> 3 -6
+6/3/75 Karma Gained : 7                        7
+6/15/75 Karma Gained : 7                       7
+
+
+[b]Credsticks[/b]
+Credstick: Credstick Silver -1
+3/15/75 [i]Übertrag[/i] 470 ¥
+3/16/75 [i]Einnahmen[/i] 10,000 ¥
+3/20/75 [i]Auslagen[/i] -20 ¥
+3/23/75 [i]Einkauf[/i] -2,670 ¥
+3/23/75 [i]Miete auto[/i] -1,500 ¥
+3/23/75 [i]Beschwörungsmaterialien[/i] -500 ¥
+3/30/75 [i]Party gezahlt[/i] -470 ¥
+4/1/75 [i]Pay for Lifestyle Low[/i] -2,000 ¥
+4/1/75 [i]Klammoten für Sawatschi[/i] -500 ¥
+4/3/75 [i]Anzahlung[/i] 5,000 ¥
+4/5/75 [i]Yahmaha Growler[/i] -5,000 ¥
+4/5/75 [i]Teilauszahlung[/i] 2,500 ¥
+4/10/75 [i]Gel Rounds, Endoscope 8[/i] -350 ¥
+11/4/75 [i]Ralf[/i] -500 ¥
+4/14/75 [i]Chronist und Savatchi[/i] -115 ¥
+6/1/75 [i]Pay for Lifestyle Low[/i] -2,000 ¥
+6/2/15 [i]entritt Freudenstrand[/i] -200 ¥
+6/2/75 [i]Bier und Snacks[/i] -14 ¥
+Shopping list:
+Credstick Gold -2 Sourcebook Shadowrun 5th Edition 100 ¥
+Credstick Silver- 2 Sourcebook Shadowrun 5th Edition 20 ¥
+calculated costs: 120 ¥ (incuding 0.0 fee)
+6/3/75 [i]some cash[/i] 5,000 ¥
+Shopping list:
+Item Crowbar Sourcebook Shadowrun 5th Edition 20 ¥
+Item Respirator Sourcebook Shadowrun 5th Edition 100 ¥
+Item Restraint, Plastic Sourcebook Shadowrun 5th Edition 5 ¥
+calculated costs: 125 ¥ (incuding 0.0 fee)
+6/3/75 [i]trinken mit nowak[/i] -100 ¥
+Saldo :........................ 6,786 ¥
+
+Credstick: Credstick Gold -1...
+3/20/99 [i]Einnahmen[/i] 12,400 ¥
+3/23/75 [i]Vorschuss[/i] 5,000 ¥
+3/29/75 [i]Auszahlung[/i] 20,000 ¥
+4/10/75 [i]Auszahlung[/i] 5,000 ¥
+4/11/75 [i]Auszahlung Job[/i] 7,000 ¥
+4/14/75 [i]Befreiung von Grisu[/i] 10,000 ¥
+5/1/75 [i]Pay for Lifestyle Low[/i] -2,000 ¥
+6/3/75 [i]auszahlung job[/i] 10,000 ¥
+Shopping list:
+Ground vehicle Hyundai Shin-Hyung (Sport Sedan) Sourcebook Shadowrun 5th Edition 28,500 ¥
+calculated costs: 28,500 ¥ (incuding 0.0 fee)
+6/3/75 [i]some cash[/i] -5,000 ¥
+Saldo :........................ 33,900 ¥
+
+Credstick: Credstick Gold -2...
+6/15/75 [i]Bezahlung Job[/i] 20,000 ¥
+6/15/75 [i]No harm Bonus[/i] 10,000 ¥
+Saldo :........................ 30,000 ¥
+
+Credstick: Credstick Silver- 2
+Saldo :........................ 0 ¥
+
+
+

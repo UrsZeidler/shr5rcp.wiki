@@ -18,7 +18,8 @@ For a Shr5Generator system:
 * phpB report
 
 For a managed character
-* phpB report
+* phpB report [example](https://raw.githubusercontent.com/wiki/UrsZeidler/shr5rcp/m2t/Gunter von KintzelBB.txt)
+* phpB table based report
 * svg2pdf simple
 * svg2pdf [example](https://raw.githubusercontent.com/wiki/UrsZeidler/shr5rcp/m2t/CharacterSheet_PC_Ki_Adept_Gunter_von_Kintzel.pdf)
 * svg2pdf vehicle
