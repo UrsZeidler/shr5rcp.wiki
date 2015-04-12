@@ -20,11 +20,11 @@ For a Shr5Generator system:
 For a managed character
 * phpB report
 * svg2pdf simple
-* svg2pdf
+* svg2pdf [example](https://raw.githubusercontent.com/wiki/UrsZeidler/shr5rcp/m2t/CharacterSheet_PC_Ki_Adept_Gunter_von_Kintzel.pdf)
 * svg2pdf vehicle
 * svg2pdf npc
 * fo character sheet [example](https://raw.githubusercontent.com/wiki/UrsZeidler/shr5rcp/m2t/PC Ki Adept Gunter von Kintzel.fo.pdf)
-* fo bound spirit
+* fo bound spirit [example](https://raw.githubusercontent.com/wiki/UrsZeidler/shr5rcp/m2t/Mystic Adept Kyra.fo.pdf)
 
 The model to text export action is available at the following object pages  
 
