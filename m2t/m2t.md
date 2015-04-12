@@ -12,7 +12,7 @@ target directory where the files will generated in.
 Here you select the export target suitable for the selected object.
 
 For a Shr5Generator:
-* phpB report
+* phpB report [example](https://raw.githubusercontent.com/wiki/UrsZeidler/shr5rcp/m2t/Shr5Generator-Gu.txt)
 
 For a Shr5Generator system:
 * phpB report
@@ -23,7 +23,7 @@ For a managed character
 * svg2pdf simple
 * svg2pdf [example](https://raw.githubusercontent.com/wiki/UrsZeidler/shr5rcp/m2t/CharacterSheet_PC_Ki_Adept_Gunter_von_Kintzel.pdf)
 * svg2pdf vehicle
-* svg2pdf npc
+* svg2pdf npc [example](https://raw.githubusercontent.com/wiki/UrsZeidler/shr5rcp/m2t/NpcSheet_PC_Ki_Adept_Gunter_von_Kintzel.pdf)
 * fo character sheet [example](https://raw.githubusercontent.com/wiki/UrsZeidler/shr5rcp/m2t/PC Ki Adept Gunter von Kintzel.fo.pdf)
 * fo bound spirit [example](https://raw.githubusercontent.com/wiki/UrsZeidler/shr5rcp/m2t/Mystic Adept Kyra.fo.pdf)
 
