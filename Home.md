@@ -17,7 +17,8 @@ see the upcoming and past changes : [changelog](release-notes)
 
 |using application | player | game master | runtime |
 | --- | --- | ---| ---|
-|[Using the application](Using the application)... [update-site](update-site)... [editors](editing)...	| [character generators](generators)  | [web-app](script-webapp)... |  [runtime](script-runtime)...  |
+|<ul><li>[Using the application](Using the application)</li><li>[editors](editing)</li><li>[update-site](update-site) </li></ul>	| <ul><li>[character generators](generators)</li><li> </li></ul>	  | <ul><li> </li><li> </li></ul> | <ul><li>[runtime](script-runtime)</li><li>[web-app](script-webapp)</li></ul>  |
+
 
 ### contact 
 
