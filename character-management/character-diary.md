@@ -25,6 +25,9 @@ A player character has a diary page, this page contains the date which is used t
 
 Training times are related to persona changes and keep track of the days spend to raise a skill or attribute. When the training is completed you can select this advancement in the 'advancement page' and commit when you got the karma.
 
-![page](wiki-images/images/training-times.png)
-
+Train an attribute:
 ![page1](wiki-images/images/training-times-1.png)
+
+
+Learn a new martial art style:
+![page](wiki-images/images/training-times.png)
