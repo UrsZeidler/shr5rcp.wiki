@@ -15,6 +15,7 @@ A small german instruction : [kurz übersicht](kurz-übersicht)
 
 see the upcoming and past changes : [changelog](release-notes)
 
+| | |
 | --- | --- |
 | application | [Using the application](Using the application) [update-site](update-site)	|
 | player |[character generators](generators)  |
