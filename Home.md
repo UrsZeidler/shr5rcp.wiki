@@ -15,12 +15,9 @@ A small german instruction : [kurz übersicht](kurz-übersicht)
 
 see the upcoming and past changes : [changelog](release-notes)
 
-| | |
-| --- | --- |
-| application | [Using the application](Using the application)... [update-site](update-site)... [editors](editing)...	|
-| player |[character generators](generators)  |
-| gamemaster | [web-app](script-webapp)... |
-| runtime| [runtime](script-runtime)...  |
+|using application | player | game master | runtime |
+| --- | --- | ---| ---|
+|[Using the application](Using the application)... [update-site](update-site)... [editors](editing)...	| [character generators](generators)  | [web-app](script-webapp)... |  [runtime](script-runtime)...  |
 
 ### contact 
 
