@@ -17,10 +17,10 @@ see the upcoming and past changes : [changelog](release-notes)
 
 | | |
 | --- | --- |
-| application | [Using the application](Using the application) [update-site](update-site)	|
+| application | [Using the application](Using the application)... [update-site](update-site)... [editors](editing)...	|
 | player |[character generators](generators)  |
-| gamemaster | |
-| runtime| [a runtime](script-runtime) |
+| gamemaster | [web-app](script-webapp)... |
+| runtime| [runtime](script-runtime)...  |
 
 ### contact 
 
