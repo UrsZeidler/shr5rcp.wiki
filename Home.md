@@ -3,16 +3,16 @@
 Shr5rcp stand for shadowrun 5.0 rich client platform, it is client based software to created and manage shadowrun characters and all the resources describe in the source books. Shadowrun is a pen and paper rpg ([http://www.shadowruntabletop.com/](http://www.shadowruntabletop.com/))
 
 For now it contains :
-* [a runtime](script-runtime) a script and combat view let you use all stuff, making tests, manages combat turns etc. the players can now collaborate by impersonating their character instances, check out the [web-app](script-webapp).
 * several character generators
   * [karma based- aka buy points](generators#the-shr5-karma-based-generator) character generator
   * [shadowrun 5 character generator aka priority system](generators#shr5-core-rule-generator) after the core rule book
   * [sum to ten]()
   * [life module system](lifemodule-generator) 
+* [a runtime](script-runtime) a script and combat view let you use all stuff, making tests, manages combat turns etc. the players can now collaborate by impersonating their character instances, check out the [web-app](script-webapp).
 * [editors](editing) for the resources objects and [wizards](createItemWizard) to create new ones
 * a simple character sheet
 * [grunt editor](generators#grunts) and sheet
-* various [text exports](m2t) like svg or phpB
+* various [sheets](m2t) for player and game master
 
 A small german instruction : [kurz übersicht](kurz-übersicht)
 
@@ -20,7 +20,7 @@ see the upcoming and past changes : [changelog](release-notes)
 
 |using application | player |  runtime and game master|
 | --- | --- | ---|
-|<ul><li>[starting](Installation-and-starting)</li><li>[Using the application](Using the application)</li><li>[editors](editing)</li><li>[update-site](update-site) </li></ul>	| <ul><li>[character generators](generators)</li><li> [character diary](character-diary)</li><li> [web app player](script-webapp-player)</li></ul>	  | <ul><li>[runtime](script-runtime)</li><li>[web app](script-webapp)</li><li>[quick combat](script-quick-combat)</li></ul>  |
+|<ul><li>[starting](Installation-and-starting)</li><li>[Using the application](Using the application)</li><li>[editors](editing)</li><li>[importing exporting.](importing-exporting) </li><li>[source book view](sourceBookView) </li><li>[update-site](update-site) </li></ul>	  |    <ul><li>[character generators](generators)</li><li>[character building](characterbuilding-perspective)</li><li> [character diary](character-diary)</li><li> [manage money](CredstickTransactions)</li><li> [web app player](script-webapp-player)</li></ul>	  |     <ul><li>[runtime](script-runtime)</li><li>[web app](script-webapp)</li><li>[quick combat](script-quick-combat)</li></ul>  |
 
 
 ### contact 
