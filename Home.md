@@ -20,7 +20,7 @@ see the upcoming and past changes : [changelog](release-notes)
 
 |using application | player |  runtime and game master|
 | --- | --- | ---|
-|<ul><li>[starting](Installation-and-starting)</li><li>[Using the application](Using the application)</li><li>[editors](editing)</li><li>[importing exporting.](importing-exporting) </li><li>[source book view](sourceBookView) </li><li>[update-site](update-site) </li></ul>	  |    <ul><li>[character generators](generators)</li><li>[character building](characterbuilding-perspective)</li><li> [character diary](character-diary)</li><li> [manage money](CredstickTransactions)</li><li> [web app player](script-webapp-player)</li></ul>	  |     <ul><li>[runtime](script-runtime)</li><li>[web app](script-webapp)</li><li>[quick combat](script-quick-combat)</li></ul>  |
+|<ul><li>[starting](Installation-and-starting)</li><li>[Using the application](Using the application)</li><li>[editors](editing)</li><li>[importing exporting.](importing-exporting) </li><li>[source book view](sourceBookView) </li><li>[update-site](update-site) </li></ul>	  |    <ul><li>[character generators](generators)</li><li>[character building](characterbuilding-perspective)</li><li> [character diary](character-diary)</li><li> [manage money](CredstickTransactions)</li><li> [web app player](script-webapp-player)</li></ul>	  |     <ul><li>[script editing](script-editing)</li><li>[runtime](script-runtime)</li><li>[web app](script-webapp)</li><li>[quick combat](script-quick-combat)</li></ul>  |
 
 
 ### contact 
