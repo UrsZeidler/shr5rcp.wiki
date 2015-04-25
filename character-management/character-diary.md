@@ -12,16 +12,19 @@ A player character has a diary page, this page contains the date which is used t
 
 
 
-### diary actions
+## diary actions
 
 * __sync date__ will set the diary date to the latest date
 * __pay the contracts__ collect all the interval contracts and pay the fee
 * __create entries__ create notes or training times for managing the off time 
 
 
-* added a character diary
-  * manage the interval contract payments
-  * free notes
-  * character advancements 
 
-  training for advancement
+
+### training times
+
+Training times are related to persona changes and keep track of the days spend to raise a skill or attribute. When the training is completed you can select this advancement in the 'advancement page' and commit when you got the karma.
+
+![page](wiki-images/images/training-times.png)
+
+![page1](wiki-images/images/training-times-1.png)
