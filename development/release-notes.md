@@ -4,9 +4,18 @@
 
 * added training time for player characters
 * added sensors and sensor functions
+* added martialart
 
 * import from chummer2 :
   * sensors and sensor functions
+  * martial arts and techniques
+
+
+### what's new
+
+The advancement for player characters manages the training time now. The training time is part of the character diary. The training can have several training ranges.
+
+The missing martial art stuff is included, you can select a martial art as specialism of a skill, and add the techniques. When the character is committed you can learn new styles or techniques via training time.
 
 
 ## 2015-04-05 Version 0.2.7
