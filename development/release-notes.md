@@ -23,7 +23,6 @@ The missing martial art stuff is included, you can select a martial art as speci
 * added chummer character importer
 * update the fo character sheet
 * added armor mods
-
 * added 'lifemodule generator'
 * added workspace chooser
 * added simple generator system M2T exporter
