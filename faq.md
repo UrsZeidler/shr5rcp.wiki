@@ -30,7 +30,9 @@ If you want to download the ziped update site it is available in the releases , 
 
 Or you can add new update sites with the "install new software" action. See [update-site](update-site) ..
 
+_Q : Is is possible to run this as a portable installation from a USB drive?_
 
+A : It perfectly is, simply extract the zip on the usb stick and run the program, it still depends on an installed java. To get rid of this dependency you could also add a java jre to the program directory with the name __jre__ a detailed instruction can be found here: http://wiki.eclipse.org/FAQ_How_do_I_run_Eclipse. With the workspace selector you can choose the workspace. So you could have several platform installations on the usb stick (like mac and windows) and use one workspace.
 
 ## using the application
 
@@ -71,7 +73,7 @@ A : No it don't, these generator nodes are meant as example, these are character
 
 _Q : Why has each character a child node with the same editor. (Spieler Charakter Ki Adept Gunter von Kintzel) -> (Ki Adept Gunter von Kintzel). Would it be possible to pull the child nodes one level up in the hierarchy?_
 
-A : In short, because it is a debug view and you are looking at the inner parts of the character. The character is defined by to main objects, the [managed character](shr5Management-model#managedcharacter) which contains the [persona](shr5-model#abstraktpersona), only together there are a valid character.
+A : In short, because it is a debug view and you are looking at the inner parts of the character. The character is defined by to main objects, the [managed character](shr5Management-model#managedcharacter) which contains the [persona](shr5-model#abstraktpersona), only together there are a valid character. We have now reduced the complexity, to see this deep in the character you need to disable the reducing in the preferences.
 
 
 _Q : Spieler mgmt my player (What does this node do?)_
