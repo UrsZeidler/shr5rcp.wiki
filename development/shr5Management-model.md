@@ -4,6 +4,7 @@
 
 * [FreeStyle](shr5management-model#freestyle)
 * [Shr5System](shr5management-model#shr5system)
+* [LifeModulesSystem](shr5management-model#lifemodulessystem)
 
 
 The Systems used to create characters.
@@ -13,6 +14,7 @@ The Systems used to create characters.
 * [KarmaGaint](shr5management-model#karmagaint)
 * [AttributeChange](shr5management-model#attributechange)
 * [PersonaChange](shr5management-model#personachange)
+* [PersonaMartialArtChange](shr5management-model#personamartialartchange)
 
 
 The change system.
@@ -35,8 +37,9 @@ All the proprity options for building a character.
 
 * [FreeStyleGenerator](shr5management-model#freestylegenerator)
 * [Shr5Generator](shr5management-model#shr5generator)
-* [Shr5KarmaGenerator](shr5management-model#shr5karmagenerator)
 * [SumToTenGenerator](shr5management-model#sumtotengenerator)
+* [LifeModulesGenerator](shr5management-model#lifemodulesgenerator)
+* [Shr5KarmaGenerator](shr5management-model#shr5karmagenerator)
 
 
 The character generators.
@@ -45,7 +48,7 @@ The character generators.
 
 The complete list of all EClasses in this package.
 
-|[ManagedCharacter](shr5management-model#managedcharacter)|[CharacterGeneratorSystem](shr5management-model#charactergeneratorsystem)|[PrioritySystem](shr5management-model#prioritysystem)|[NonPlayerCharacter](shr5management-model#nonplayercharacter)|[Changes](shr5management-model#changes)|[KarmaGaint](shr5management-model#karmagaint)|[FreeStyle](shr5management-model#freestyle)|[PriorityCategorie](shr5management-model#prioritycategorie)|[Shr5System](shr5management-model#shr5system)|[MetaType](shr5management-model#metatype)|[Attributes](shr5management-model#attributes)|[Skill](shr5management-model#skill)|[Resourcen](shr5management-model#resourcen)|[SpecialType](shr5management-model#specialtype)|[Technomancer](shr5management-model#technomancer)|[Spellcaster](shr5management-model#spellcaster)|[Adept](shr5management-model#adept)|[CharacterGenerator](shr5management-model#charactergenerator)|[FreeStyleGenerator](shr5management-model#freestylegenerator)|[Shr5Generator](shr5management-model#shr5generator)|[AttributeChange](shr5management-model#attributechange)|[PlayerCharacter](shr5management-model#playercharacter)|[Mudan](shr5management-model#mudan)|[CharacterGroup](shr5management-model#charactergroup)|[Connection](shr5management-model#connection)|[PersonaChange](shr5management-model#personachange)|[PersonaValueChange](shr5management-model#personavaluechange)|[GeneratorStateToEStringMapEntry](shr5management-model#generatorstatetoestringmapentry)|[Advancement](shr5management-model#advancement)|[IncreaseCharacterPart](shr5management-model#increasecharacterpart)|[LifestyleToStartMoney](shr5management-model#lifestyletostartmoney)|[GruntGroup](shr5management-model#gruntgroup)|[GruntMembers](shr5management-model#gruntmembers)|[PlayerManagement](shr5management-model#playermanagement)|[GamemasterManagement](shr5management-model#gamemastermanagement)|[CharacterAdvancementSystem](shr5management-model#characteradvancementsystem)|[Shr5RuleGenerator](shr5management-model#shr5rulegenerator)|[Shr5KarmaGenerator](shr5management-model#shr5karmagenerator)|[QuellenConstrain](shr5management-model#quellenconstrain)|[Pack](shr5management-model#pack)|[CharacterDiary](shr5management-model#characterdiary)|[DiaryEntry](shr5management-model#diaryentry)|[ContractPayment](shr5management-model#contractpayment)|[CharacterChange](shr5management-model#characterchange)|[SumToTenGenerator](shr5management-model#sumtotengenerator)| 
+|[ManagedCharacter](shr5management-model#managedcharacter)|[CharacterGeneratorSystem](shr5management-model#charactergeneratorsystem)|[PrioritySystem](shr5management-model#prioritysystem)|[NonPlayerCharacter](shr5management-model#nonplayercharacter)|[Changes](shr5management-model#changes)|[KarmaGaint](shr5management-model#karmagaint)|[FreeStyle](shr5management-model#freestyle)|[PriorityCategorie](shr5management-model#prioritycategorie)|[Shr5System](shr5management-model#shr5system)|[MetaType](shr5management-model#metatype)|[Attributes](shr5management-model#attributes)|[Skill](shr5management-model#skill)|[Resourcen](shr5management-model#resourcen)|[SpecialType](shr5management-model#specialtype)|[Technomancer](shr5management-model#technomancer)|[Spellcaster](shr5management-model#spellcaster)|[Adept](shr5management-model#adept)|[CharacterGenerator](shr5management-model#charactergenerator)|[FreeStyleGenerator](shr5management-model#freestylegenerator)|[Shr5Generator](shr5management-model#shr5generator)|[AttributeChange](shr5management-model#attributechange)|[PlayerCharacter](shr5management-model#playercharacter)|[Mudan](shr5management-model#mudan)|[CharacterGroup](shr5management-model#charactergroup)|[Connection](shr5management-model#connection)|[PersonaChange](shr5management-model#personachange)|[PersonaValueChange](shr5management-model#personavaluechange)|[GeneratorStateToEStringMapEntry](shr5management-model#generatorstatetoestringmapentry)|[Advancement](shr5management-model#advancement)|[IncreaseCharacterPart](shr5management-model#increasecharacterpart)|[LifestyleToStartMoney](shr5management-model#lifestyletostartmoney)|[GruntGroup](shr5management-model#gruntgroup)|[GruntMembers](shr5management-model#gruntmembers)|[PlayerManagement](shr5management-model#playermanagement)|[GamemasterManagement](shr5management-model#gamemastermanagement)|[CharacterAdvancementSystem](shr5management-model#characteradvancementsystem)|[Shr5RuleGenerator](shr5management-model#shr5rulegenerator)|[KarmaGenerator](shr5management-model#karmagenerator)|[QuellenConstrain](shr5management-model#quellenconstrain)|[Pack](shr5management-model#pack)|[CharacterDiary](shr5management-model#characterdiary)|[DiaryEntry](shr5management-model#diaryentry)|[ContractPayment](shr5management-model#contractpayment)|[CharacterChange](shr5management-model#characterchange)|[SumToTenGenerator](shr5management-model#sumtotengenerator)|[LifeModulesGenerator](shr5management-model#lifemodulesgenerator)|[LifeModulesSystem](shr5management-model#lifemodulessystem)|[LifeModule](shr5management-model#lifemodule)|[ModuleChange](shr5management-model#modulechange)|[ModuleSkillChange](shr5management-model#moduleskillchange)|[ModuleTeachableChange](shr5management-model#moduleteachablechange)|[ModuleAttributeChange](shr5management-model#moduleattributechange)|[ModuleFeatureChange](shr5management-model#modulefeaturechange)|[ModuleSkillGroupChange](shr5management-model#moduleskillgroupchange)|[ModuleTypeChange](shr5management-model#moduletypechange)|[Shr5KarmaGenerator](shr5management-model#shr5karmagenerator)|[TrainingRate](shr5management-model#trainingrate)|[RangeTableEntry](shr5management-model#rangetableentry)|[RangeTable](shr5management-model#rangetable)|[TrainingsTime](shr5management-model#trainingstime)|[PersonaMartialArtChange](shr5management-model#personamartialartchange)|[TrainingRange](shr5management-model#trainingrange)| 
 
 
 
@@ -306,6 +309,9 @@ skillMax|EInt|0-1|true|The max value a skill can have. Is used by the rule hasNo
 numberOfSpecalism|EInt|0-1|true|The number of specalicies a character can have. Is used by the hasNotMoreSpecalism rule.
 karmaToConnectionFactor|EInt|0-1|true|The factor of Karma for a connection point. Used by the Shr5KarmaGenerator.
 boundSprititServiceCost|EInt|0-1|true|THis is the cost for a service of a bound spirit at chracter creation.
+maxConnectionRating|EInt|0-1|true|
+freeMartialArtTechniques|EInt|0-1|true|The number of techniques the character gets without karma costs.
+maxMartialArtStyles|EInt|0-1|true|The max style a character can choose at creatation.
 
 **references**
 
@@ -925,7 +931,7 @@ karmaFactor|EInt|1-1|true|
 The type is defined by the eclass of the persona part and need to be a Erlernbar or an attribute.
 
 **direct super types :**
-|[Advancement](shr5management-model#advancement)|
+|[Advancement](shr5management-model#advancement)|[RangeTable](shr5management-model#rangetable)|
 
 
 **references**
@@ -1113,7 +1119,6 @@ The shr5 rule generator collects the main rules for all character generation.
 
 name | type | containment | cardinality | changeable | doc
 ----|---|---|---|---|---
-shr5Generator|[Shr5System](shr5management-model#shr5system)|false|0-1|false|The shr5Generator connects to the system.
 allowedSources|[SourceBook](shr5-model#sourcebook)|false|0-*|true|A list of sources which are allowed when building a character.
 
 
@@ -1134,11 +1139,11 @@ hasBasicViolations|Check for change the type or the species, wich is possible.
 
 [_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
-## Shr5KarmaGenerator
+## KarmaGenerator
 
  kind  |
 ---|
-![Shr5KarmaGenerator](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Shr5KarmaGenerator.gif) Concrete|
+Abstract|	
 
 
 The karma generator supports only two choises, one for the meta type and another for the persona type. All other changes are direcly handled throu karama.
@@ -1158,6 +1163,7 @@ karmaSpend|EInt|0-1|false|
 resourceSpend|EInt|0-1|false|
 startKarma|EInt|0-1|true|
 startResources|EInt|0-1|true|
+choiseKarmaCost|EInt|0-1|false|
 
 **references**
 
@@ -1172,6 +1178,7 @@ characterConcept|[SpecialType](shr5management-model#specialtype)|false|1-1|true|
 name | doc
 ----|---|---|---|---|---
 hasSpendAllKarmaPoints|Checks if all karma points are spended.
+hasSpendAllResources|
 
 [_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
@@ -1355,11 +1362,465 @@ hasSumToTen|Check if the categies are correct.
 
 [_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
+## LifeModulesGenerator
+
+ kind  |
+---|
+![LifeModulesGenerator](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/LifeModulesGenerator.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[KarmaGenerator](shr5management-model#karmagenerator)|
+
+**all super types :**
+|[CharacterGenerator](shr5management-model#charactergenerator)|[Shr5RuleGenerator](shr5management-model#shr5rulegenerator)| 
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+moduleKarmaCost|EInt|0-1|false|
+startingAge|EInt|0-1|false|The calculated age the character is starting with.
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+nationality|[LifeModule](shr5management-model#lifemodule)|false|1-1|true|The selected nationality module, it is requiered.
+formativeYears|[LifeModule](shr5management-model#lifemodule)|false|1-1|true|The selected formative years module, it is requiered.
+teenYears|[LifeModule](shr5management-model#lifemodule)|false|1-1|true|The selected teen years module, it is requiered.
+furtherEducation|[LifeModule](shr5management-model#lifemodule)|false|0-1|true|
+realLife|[LifeModule](shr5management-model#lifemodule)|false|1-*|true|
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## LifeModulesSystem
+
+ kind  |
+---|
+![LifeModulesSystem](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/LifeModulesSystem.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[Shr5System](shr5management-model#shr5system)|
+
+**all super types :**
+|[Beschreibbar](shr5-model#beschreibbar)|[Identifiable](shr5-model#identifiable)|[Quelle](shr5-model#quelle)|[CharacterGeneratorSystem](shr5management-model#charactergeneratorsystem)|[PrioritySystem](shr5management-model#prioritysystem)| 
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+knowlegeSkillMax|EInt|0-1|true|
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+modules|[LifeModule](shr5management-model#lifemodule)|true|0-*|true|
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## LifeModule
+
+ kind  |
+---|
+![LifeModule](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/LifeModule.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[Beschreibbar](shr5-model#beschreibbar)|[Quelle](shr5-model#quelle)|
+
+**all super types :**
+|[Identifiable](shr5-model#identifiable)| 
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+karmaCost|EInt|1-1|true|
+moduleType|[LifeModuleType](shr5management-model#lifemoduletype)|0-1|true|
+time|EInt|0-1|true|The time in years, can be zero.
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+characterChanges|[ModuleChange](shr5management-model#modulechange)|true|0-*|true|
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## ModuleChange
+
+ kind  |
+---|
+Abstract|	
+
+
+
+
+
+
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## ModuleSkillChange
+
+ kind  |
+---|
+![ModuleSkillChange](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/ModuleSkillChange.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[ModuleTypeChange](shr5management-model#moduletypechange)|
+
+**all super types :**
+|[ModuleChange](shr5management-model#modulechange)| 
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+skill|[Fertigkeit](shr5-model#fertigkeit)|false|0-1|true|
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## ModuleTeachableChange
+
+ kind  |
+---|
+![ModuleTeachableChange](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/ModuleTeachableChange.gif) Concrete|
+
+
+Will be used for the quallities, specalism ...
+
+**direct super types :**
+|[ModuleTypeChange](shr5management-model#moduletypechange)|
+
+**all super types :**
+|[ModuleChange](shr5management-model#modulechange)| 
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+teachable|[Erlernbar](shr5-model#erlernbar)|false|0-1|true|
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## ModuleAttributeChange
+
+ kind  |
+---|
+![ModuleAttributeChange](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/ModuleAttributeChange.gif) Concrete|
+
+
+Define an attribute change.
+
+**direct super types :**
+|[ModuleTypeChange](shr5management-model#moduletypechange)|
+
+**all super types :**
+|[ModuleChange](shr5management-model#modulechange)| 
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+attribute|[EAttribute](ecore-model#eattribute)|false|1-1|true|
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## ModuleFeatureChange
+
+ kind  |
+---|
+![ModuleFeatureChange](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/ModuleFeatureChange.gif) Concrete|
+
+
+Set a feature like native language to the given value.
+
+**direct super types :**
+|[ModuleChange](shr5management-model#modulechange)|
+
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+feature|[EReference](ecore-model#ereference)|false|0-1|true|
+value|[EObject](ecore-model#eobject)|false|0-1|true|
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## ModuleSkillGroupChange
+
+ kind  |
+---|
+![ModuleSkillGroupChange](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/ModuleSkillGroupChange.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[ModuleTypeChange](shr5management-model#moduletypechange)|
+
+**all super types :**
+|[ModuleChange](shr5management-model#modulechange)| 
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+skillGroup|[FertigkeitsGruppe](shr5-model#fertigkeitsgruppe)|false|0-1|true|
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## ModuleTypeChange
+
+ kind  |
+---|
+Abstract|	
+
+
+
+
+**direct super types :**
+|[ModuleChange](shr5management-model#modulechange)|
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+grade|EInt|0-1|true|
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+selected|[EObject](ecore-model#eobject)|false|0-1|true|
+selectOne|[EObject](ecore-model#eobject)|false|0-*|true|
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## Shr5KarmaGenerator
+
+ kind  |
+---|
+![Shr5KarmaGenerator](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/Shr5KarmaGenerator.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[KarmaGenerator](shr5management-model#karmagenerator)|
+
+**all super types :**
+|[CharacterGenerator](shr5management-model#charactergenerator)|[Shr5RuleGenerator](shr5management-model#shr5rulegenerator)| 
+
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## TrainingRate
+
+ kind  |
+---|
+![TrainingRate](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/TrainingRate.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[RangeTableEntry](shr5management-model#rangetableentry)|
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+factor|EInt|0-1|true|
+timeUnit|[TimeUnits](shr5-model#timeunits)|0-1|true|
+
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## RangeTableEntry
+
+ kind  |
+---|
+Interface|
+
+
+Represents an entrie in a ranged table. A ranged is based on an value
+
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+from|EInt|0-1|true|
+to|EInt|0-1|true|
+
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## RangeTable
+
+ kind  |
+---|
+Interface|
+
+
+Repesents a table from ranged entries, the entries must extend the RangeTabelEntry contract.
+One entrie may be effective for a defined value.
+
+
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+rangeTableEntries|[RangeTableEntry](shr5management-model#rangetableentry)|true|0-*|true|
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## TrainingsTime
+
+ kind  |
+---|
+![TrainingsTime](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/TrainingsTime.gif) Concrete|
+
+
+
+
+**direct super types :**
+|[CharacterChange](shr5management-model#characterchange)|
+
+**all super types :**
+|[DiaryEntry](shr5management-model#diaryentry)| 
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+daysTrained|EInt|0-1|false|
+daysRemains|EInt|0-1|false|
+trainingComplete|EBoolean|0-1|true|
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+training|[TrainingRange](shr5management-model#trainingrange)|true|0-*|true|
+
+
+**methods**
+
+name | doc
+----|---|---|---|---|---
+hasValidRange|The basic rule indicating not all is satified.
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## PersonaMartialArtChange
+
+ kind  |
+---|
+![PersonaMartialArtChange](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/PersonaMartialArtChange.gif) Concrete|
+
+
+A persona martialart change manage the gain of a style or a technique.
+For a style select the skill as changeabel and the style, for a technique the technique and the stlye.
+
+**direct super types :**
+|[PersonaChange](shr5management-model#personachange)|
+
+**all super types :**
+|[Changes](shr5management-model#changes)|[PersonaValueChange](shr5management-model#personavaluechange)| 
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+style|[MartialartStyle](shr5-model#martialartstyle)|false|0-1|true|When the changeable skill is not null the style is learned as spec for the selected skill.
+technique|[MartialartTechnique](shr5-model#martialarttechnique)|false|0-1|true|When the skill is not set the technique will be added to the selected style, when not it repesents the first technique learned.
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## TrainingRange
+
+ kind  |
+---|
+![TrainingRange](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.management.model.edit/icons/full/obj16/TrainingRange.gif) Concrete|
+
+
+
+
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+start|[ShrDate](shr5-model#shrdate)|0-1|true|
+end|[ShrDate](shr5-model#shrdate)|0-1|true|
+daysTrained|EInt|0-1|false|
+
+**references**
+
+name | type | containment | cardinality | changeable | doc
+----|---|---|---|---|---
+trainingTime|[TrainingsTime](shr5management-model#trainingstime)|false|0-1|true|
+
+
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
 # all enums
 
 The complete list of all EEnums in this package.
 
-|[GeneratorState](shr5management-model#generatorstate)|[Sex](shr5management-model#sex)|[QuellenConstrainType](shr5management-model#quellenconstraintype)| 
+|[GeneratorState](shr5management-model#generatorstate)|[Sex](shr5management-model#sex)|[QuellenConstrainType](shr5management-model#quellenconstraintype)|[LifeModuleType](shr5management-model#lifemoduletype)| 
 
 
 ## GeneratorState
@@ -1396,6 +1857,20 @@ name | literal | value | doc
 ----|----|---|---
 notTogether|notTogether|0|No element refers in targets are allow to be in the character togther with the source.
 needOneOf|needOneOf|1|One or ore element refers in targets need  to be in the character togther with the source.
+
+[_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
+
+## LifeModuleType
+
+
+
+name | literal | value | doc
+----|----|---|---
+nationality|nationality|0|
+formativeYears|formativeYears|0|
+teenYears|teenYears|0|
+furtherEducation|furtherEducation|0|
+realLife|realLife|0|
 
 [_back to top_](shr5management-model#concret-classes-in-the-model-shr5management)
 
