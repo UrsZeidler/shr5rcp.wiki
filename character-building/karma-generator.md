@@ -1,5 +1,7 @@
 # the shr5 karma based generator
 
+_use the [wizard](characterbuilding-perspective#character-generator-wizard)_
+
 The karma generator is quite simple as it changes the character thru the advancements system. For now there is no offical reference for this kind generator.
 You need too choose a meta type and a character concept. These choose able options are defined by the **chosen generator system**. 
 ![karma generator1](wiki-images/images/karma-generator-1.png)

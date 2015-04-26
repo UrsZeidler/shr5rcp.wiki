@@ -1,5 +1,7 @@
 # lifemodule generator
 
+_use the [wizard](characterbuilding-perspective#character-generator-wizard)_
+
 Runfaster page 65
 
 An extension of the karama generator, uses the life module generator system.
