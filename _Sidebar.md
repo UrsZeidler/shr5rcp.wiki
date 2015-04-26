@@ -15,7 +15,7 @@ __runtime:__
 * [[script-runtime]]
 * [[script-webapp]]
 * [[script-webapp-player]]
-* [[script-webapp-combat]]
+* [[script-quick-combat]]
 
 __player:__
 * [[generators]]
@@ -36,4 +36,4 @@ __development:__
 	* [[gameplay-model]]	
 	* [[runtime-model]]	
 	* [[scripting-model]]	
-	
+		
