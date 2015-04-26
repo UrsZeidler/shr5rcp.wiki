@@ -2,14 +2,11 @@
 
 * table of content
 	* [create characters by using the generators](generators#create-characters-by-using-the-generators)
-		* [shr5 core rule](generators#shr5-core-rule)
-			* [the page persona](generators#the-page-persona)
-			* [the page character](generators#the-page-character)
-			* [advancements](generators#advancements)
-			* [character sheet](generators#character-sheet)
-				* [editing the character](generators#editing-the-character)
-		* [shr5 karma based](generators#the-shr5-karma-based-generator)
-		* [freestyle](generators#freestyle)
+		* [the page persona](generators#the-page-persona)
+		* [the page character](generators#the-page-character)
+		* [advancements](generators#advancements)
+		* [character sheet](generators#character-sheet)
+			* [editing the character](generators#editing-the-character)
 		* [grunts](generators#grunts)
 		* [define your own generator system](generators#define-your-own-generator-system)
 
@@ -113,45 +110,6 @@ The generator page contains all information to check the spended resources point
 ![karma generator1](wiki-images/images/CharacterTree-1.png)
 Characters are stored in the group you choose in the generator page. As the imported resources are not cover every aspect, and also you might want to have other stuff or change properties of it you can simply open the editor and change it the way it need. You can take a look at the example characters Rob and Kyra or Gu. This is mostly true for the edges and flaw and the bio/cyberware which lacking most modificators. You can use the context menu to create the appropriated.  
 ![karma generator1](wiki-images/images/CharacterTree-2.png)
-
-
-## shr5 core rule generator
-
-The shr5 core rule system is described in the [shadowrun fifth edition core rulebook](http://www.shadowruntabletop.com/) and is a kind of priority system. Thanks to the chummer2 project the data can be imported. To create a character with the shr5 core rule system, you need a **shr5 generator** object
-![karma generator1](wiki-images/images/create-shr5-generator.png)
- linked with the rule system you like. Just double click it and the editor of the generator will open, this is a kind of wizard besides it doesn’t block and you could save the state of the generator whenever you want. In the validation section all violated rules are listed to give you hint what is missing before your character is ready to commit. 
-![karma generator1](wiki-images/images/validation.png)
-When you commit the character the generator object will be moved in the character as we want to keep the information of how the character was created. I have included the example characters from the core rule book as samples, the generator for Rob is ready to commit, as the character of Kyra is missing the option to spend the last karma on binding spirits for now, for James we miss the complex forms resources which we could not find in the chummer2 data.
-
-### the page shr5 generator
-
-When you double click a new shr5 generator it's editor open and look  like this. This is the page for the generator object, it here you choose the the **shr5 generator system** you like to use and after select the different priority options provided by the **shr5 generator system**. 
-![karma generator1](wiki-images/images/shr5-generator-new.png)
-A character need a group to be associated with, as the group is the primary container for a managed character.
-
-![karma generator1](wiki-images/images/shr5-generator-ready.png)
-
-When you create your character the _2. create_ section will be opened and the editor get some new pages to edit the created character.
-![karma generator1](wiki-images/images/shr5-generator-created.png)
-Here you can exchange karma for resources and check which points you need to spend.
-**With the reset command, you will destroy the managed character.** So be careful with that axe eugen.
-
-## the shr5 karma based generator
-
-The karma generator is quite simple as it changes the character thru the advancements system. For now there is no offical reference for this kind generator.
-You need too choose a meta type and a character concept. These choose able options are defined by the **chosen generator system**. 
-![karma generator1](wiki-images/images/karma-generator-1.png)
-After creating you need to spend the karma.
-![karma generator1](wiki-images/images/karma-generator-2.png)
-When you edit the character every change will be transformed in a character advancement.
-![karma generator1](wiki-images/images/karma-generator-3.png)
-
-
-## freestyle
-
-The freestyle generator has no rules. You need to choose between an already created persona or define the metype and the persona type to create. After that you could change the properties of the character and commit all time.
-![karma generator1](wiki-images/images/freestyle-generator-1.png)
-![karma generator1](wiki-images/images/freestyle-generator-2.png)
 
 
 ## grunts
