@@ -23,7 +23,7 @@ For windows take the offline version, round about 30mb.
 
 ## create target dir
 
-On the USB stick create a shr_home/ directory. In this directory we extract the shr5rcp versions, create the workspace and the source books.
+On the USB stick create a *shr_home/* directory. In this directory we extract the shr5rcp versions, create the workspace and the source books folder.
 
 ### extract shr5rcp
 
@@ -31,13 +31,14 @@ Extract each zip file in the target directory.
 
 ### extract java
 
-Extract the java archives in the shr5rcp directory and rename it to _'jre'_, on windows the downloaded archive is an executable, you don't need to execute the file, it is an archive with a unzip program like 7-zip you can open the archive and extract the contained core.zip file.
+Extract the java archives in the shr5rcp directory and rename it to _'jre'_, on windows the archive to download is an executable, you don't need to execute the file, it is an archive with a unzip program like 7-zip you can open the archive and extract the contained core.zip file.
 
 You file system should look like this for win:
 ![](wiki-images/images/win-portable-1.png) 
 
 And this for linux:
 ![](wiki-images/images/linux-portable-1.png)
+
 rename the java directory to _'jre'_
 
 
@@ -45,8 +46,6 @@ rename the java directory to _'jre'_
 
 After preparing all the platforms the described way start the platform you are currently working on. Select a workspace in the shr_home directory, when not existing it will be created.
 
-
-### create workspace on stick
 
 ### configure source books
 
