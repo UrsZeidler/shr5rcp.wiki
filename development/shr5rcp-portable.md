@@ -33,8 +33,9 @@ Extract each zip file in the target directory.
 
 Extract the java archives in the shr5rcp directory and rename it to 'jre', on windows the downloaded archive is an executable, you don't need to execute the file, it is an archive with a unzip program like 7-zip you can open the archive and extract the contained core.zip file.
 
+| | |
 |---|---|
-![](win-portable-1.png) | ![](linux-portable-1.png)
+|![](win-portable-1.png) | ![](linux-portable-1.png)|
 
 ## start and configure
 
