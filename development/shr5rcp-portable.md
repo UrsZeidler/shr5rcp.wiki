@@ -35,7 +35,7 @@ Extract the java archives in the shr5rcp directory and rename it to 'jre', on wi
 
 | | |
 |---|---|
-|![](win-portable-1.png) | ![](linux-portable-1.png)|
+|![](wiki-images/images/win-portable-1.png) | ![](wiki-images/images/linux-portable-1.png)|
 
 ## start and configure
 
