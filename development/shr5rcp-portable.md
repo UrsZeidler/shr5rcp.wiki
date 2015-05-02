@@ -18,7 +18,7 @@ For all target platforms you want to support with the USB stick you need to down
 
 ## download java
 
-For each downloaded shr5rcp platforms you need to download the corresponding jre. The eclipse platform works with the version 1.6, which is not the newest one, so it is ok to take a [1.7](https://java.com/de/download/manual_java7.jsp). The new 1.8 should work the same.
+For each shr5rcp platform you download you need to download the corresponding jre. The eclipse platform works with the version 1.6, which is not the newest one, so it is ok to take a [1.7](https://java.com/de/download/manual_java7.jsp). The new 1.8 should work the same.
 For windows take the offline version, round about 30mb.
 
 ## create target dir
@@ -39,7 +39,7 @@ You file system should look like this for win:
 And this for linux:
 ![](wiki-images/images/linux-portable-1.png)
 
-rename the java directory to _'jre'_
+Rename the java directory to _'jre'_.
 
 
 ## start and configure
