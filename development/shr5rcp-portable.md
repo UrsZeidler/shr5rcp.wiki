@@ -50,7 +50,7 @@ After preparing all the platforms the described way start the platform you are c
 
 ### configure source books
 
-To link the [source book view](sourceBookView) create a directory _'source'_ in the shr_home directory and copy you source pdf to it. Change the file path to a relative one: _../source/Shadowrun_Run_Faster_(6809552).pdf_ this configuration is stored in the workspace so it is valid for all program version you might use.
+To link the [source book view](sourceBookView) create a directory _'source'_ in the shr_home directory and copy you source pdf to it. Change the file path to a relative one: *../source/Shadowrun_Run_Faster_(6809552).pdf* this configuration is stored in the workspace so it is valid for all program version you might use.
 
 ### keep the software up to date
 
