@@ -11,6 +11,7 @@
 * [roadmap](Building and development#roadmap)
 	* [short objectives](Building and development#short-objectives)
 	* [long objectives](Building and development#long-objectives)
+* [api provider](Building and development#api-provider)
 * [localisation](Building and development#localisation)
 
 
@@ -140,6 +141,22 @@ There are a lot of interesting technologies available around the eclipse platfor
 
 * http://www.eclipse.org/ecf/
 * http://eclipse.org/rap/
+
+
+# api provider
+
+The shr5rcp is based on plugins with a fine granularity, the different functionality are separated in several jars the structure is quite simple: 
+
+Each model has two plugins aka jars, a model jar and a itemprovider jar, see [emf](https://wiki.eclipse.org/EMF/FAQ) how to integrate the technology stack.
+You could add the model jars to a target platform they are provided by the [update-site](update-site) as separate feature.
+
+For a model description see:
+
+* [[shr5-model]]
+* [[shr5Management-model]]	
+* [[gameplay-model]]	
+* [[runtime-model]]	
+* [[scripting-model]]	
 
 
 # localisation 

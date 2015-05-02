@@ -8,6 +8,7 @@ __using:__
 * [[createItemWizard]]
 * [[importing-exporting]]
 * [[update-site]]
+* [[shr5rcp-portable]]
 * [[faq]]
 
 __runtime:__
