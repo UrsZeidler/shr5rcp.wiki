@@ -1,5 +1,27 @@
 # collected release notes
 
+## 2015-05-03 Version 0.2.8
+
+* added a _reduce complexity_ preferences, per default no inner objects of a character are displayed in the model explorer
+* changed sum to ten to sum to N (change the number in the generator system)
+* comlinks can store sins
+* vehicle modification
+* added training time for player characters
+* added sensors and sensor functions
+* added martialart
+
+* import from chummer2 :
+  * sensors and sensor functions
+  * martial arts and techniques
+
+
+### what's new
+
+The advancement for player characters manages the training time now. The training time is part of the character diary. The training can have several training ranges.
+
+The missing martial art stuff is included, you can select a martial art as specialism of a skill, and add the techniques. When the character is committed you can learn new styles or techniques via training time.
+
+
 ## 2015-04-26 Version 0.2.8-rc
 
 * added training time for player characters
