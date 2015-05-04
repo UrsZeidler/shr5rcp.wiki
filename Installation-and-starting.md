@@ -24,10 +24,16 @@ From here you can refer the [[Using the application]] document.
 If you want to change language of the application (currently supported are English and German) to be different from your system setting, you could change the setting by adding the -nl <local>(de|en) start parameter to your program starter or the __run_shr.ini__ 
 as 
 
-    
-    -nl 
-    en
+     -startup
+     plugins/org.eclipse.equinox.launcher_1.3.0.v20140415-2008.jar
+     --launcher.library
+     plugins/org.eclipse.equinox.launcher.gtk.linux.x86_64_1.1.200.v20140603-1326    
+     -nl 
+     en
+     -vmargs
+     -XX:MaxPermSize=256m
+     -Xms240m ....
 
 
-the line break is important, check it out.
+the line break is important, check it out.Also it need to be placed before the -vmargs switch.
 
