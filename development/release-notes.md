@@ -60,7 +60,8 @@ We need help by defining all the modules for the life module system. See https:/
 ### what's new
 
 * a simple chummer importer is available in the character group, it creates a character in this group
-* the fo character sheet is not very nice styled but contains most of the infos needed for gameplayb* you can add armor modifications to an armor
+* the fo character sheet is not very nice styled but contains most of the infos needed for gameplay
+* you can add armor modifications to an armor
 
 ## 2015-03-29 Version 0.2.7-rc
 
@@ -97,7 +98,7 @@ We need help by defining all the modules for the life module system. See https:/
 
 * Thanks to the people from this thread http://forums.shadowruntabletop.com/index.php?topic=19033.0 we could add the metatypes described in run faster, also added the sumToTen generator and the buy point karma generator system.
 
-* Now we can merge the different pdf pages to one pdf dokument, thanks to pdfBox which we used to extract the text from the sourcebook pdfs.
+* Now we can merge the different pdf pages to one pdf document, thanks to pdfBox which we used to extract the text from the sourcebook pdfs.
 
 * A credstick can now also contains 'shopping' transactions and 'transfer amount' transactions.
 ![create-transaction](wiki-images/images/createNewTransaction.png)

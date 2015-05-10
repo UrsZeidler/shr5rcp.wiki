@@ -32,7 +32,7 @@ The menu
 * **Windows** 
 	* _show welcome page_ simply open the welcome page again
 	* _New Window_ open a new window, you could open as many windows as you like
-	* _Show View_ open a view like the [source book view]()
+	* _Show View_ open a view like the [source book view](sourceBookView)
 	* _Preferences_ changed preferences 
 	* _Show Perspective_ change the perspective of the current window
 
