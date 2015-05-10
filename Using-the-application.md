@@ -20,8 +20,8 @@ The menu
 
 * **Character**
 	* [character generator wizard](character-generator-wizard)
-	* open generator object
-	* open managed character
+	* open generator object, choose from the unfinished aka uncommitted generators to proceed the character generation.
+	* open managed character, choose the character to open in the editor.
 
 * **Extra**
 	* [create new item](createItemWizard)
@@ -31,6 +31,11 @@ The menu
 * [Script](script-runtime)
 
 Editor actions:
+
+* ![importexport](wiki-images/images/import-export.png) [importing/exporting]() the objects
+* ![export](wiki-images/images/m2tButton.png)Generate [characters sheets](m2t)
+* ![da](wiki-images/images/duplicate-action.png) Duplicate the object on store it in the same container.
+* 
 
 
 
