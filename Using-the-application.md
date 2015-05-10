@@ -71,14 +71,15 @@ target directory where the files will generated in.
 ![export dialog](wiki-images/images/exportToTextDialog.png) 
 Here you select the export target suitable for the selected object.
 
-You will find further infos on the [m2t](mt2) page.
+You will find further infos on the [m2t](m2t) page.
 
 ### using your own images
 
-As the **Beschreibbar** contract contains an image which is used in the for example in the tree, you might want to change/set the image of a **Beschreibbar** in its editor with the **change** button. In the dialog you can select images in your workspace, simply type the name or a wildcard and the dialog will show up the corresponding files in your workspace. 
+As the **Beschreibbar** contract contains an image which is used in the for example in the tree, you might want to change/set the image of a **Beschreibbar** in its editor with the **change** button. In the dialog you can select images in your workspace or the file system, simply type the name or a wildcard and the dialog will show up the corresponding files in your workspace. 
 
 #### importing images
 
+It is no longer necessary to import the images in the workspace.
 To provide the workspace with your own files you need to import them with the **import** action in the menu **project**. 
 
 Here you select _File System_ and choose _next_ 
