@@ -6,7 +6,7 @@ For now it contains :
 * several character generators
   * [shadowrun 5 character generator aka priority system](shr5-core-rule-generator) after the core rule book
   * [karma based- aka buy points](karma-generator) character generator
-  * [sum to ten]()
+  * [sum to ten](sum-to-ten)
   * [life module system](lifemodule-generator) 
   * [freestyle](freestyle)
 * [a runtime](script-runtime) a script and combat view let you use all stuff, making tests, manages combat turns etc. the players can now collaborate by impersonating their character instances, check out the [web-app](script-webapp).
@@ -21,7 +21,7 @@ see the upcoming and past changes : [changelog](release-notes)
 
 |using the application | player |  runtime and game master|
 | --- | --- | ---|
-|<ul><li>[starting](Installation-and-starting)</li><li>[Using the application](Using the application)</li><li>[editors](editing)</li><li>[generator wizard](characterbuilding-perspective#character-generator-wizard)</li><li>[importing exporting.](importing-exporting) </li><li>[source book view](sourceBookView) </li><li>[update-site](update-site) </li></ul>	  |    <ul><li>[character generators](generators)</li><li>[character building](characterbuilding-perspective)</li><li> [character diary](character-diary)</li><li> [manage money](CredstickTransactions)</li><li> [web app player](script-webapp-player)</li></ul>	  |     <ul><li>[script editing](script-editing)</li><li>[runtime](script-runtime)</li><li>[web app](script-webapp)</li><li>[quick combat](script-quick-combat)</li></ul>  |
+|<ul><li>[starting](Installation-and-starting)</li><li>[Using the application](Using the application)</li><li>[editors](editing)</li><li>[generator wizard](character-generator-wizard)</li><li>[importing exporting.](importing-exporting) </li><li>[source book view](sourceBookView) </li><li>[update-site](update-site) </li></ul>	  |    <ul><li>[character generators](generators)</li><li>[character building](characterbuilding-perspective)</li><li> [character diary](character-diary)</li><li> [manage money](CredstickTransactions)</li><li> [web app player](script-webapp-player)</li></ul>	  |     <ul><li>[script editing](script-editing)</li><li>[runtime](script-runtime)</li><li>[web app](script-webapp)</li><li>[quick combat](script-quick-combat)</li></ul>  |
 or the [FAQ](faq)
 
 ### contact 

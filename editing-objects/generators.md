@@ -19,12 +19,13 @@ As it would be possible to create a character "by hand" with the editors, it wou
 
 A **generator** is a builder to create one character, and is connected to a generator system, which describes the rules and options the user can choose as we support many. The **generator system** is a set of objects describing the rules and constrains for building a character. It defines the start end exchange values and the limit constrains when building a system conform character. 
 
-You can use a wizard to build a [generator](characterbuilding-perspective#character-generator-wizard).
+
+It is recommended to use the [character generator wizard](character-generator-wizard) as it simplifies the process. When you select the group where the character should be stored in the model tree the wizard pick up you choice and preselect this group, and also the container. 
 
 A generator has set of simple states, describing the generation phase it is in. 
 
 * **new** this is the first state 
-* **ready for creation** when all necessary choices are made the generator will change to this state and you are able to apply your choices
+* **ready for creation** when all necessary choices are made the generator wicharacter-generator-wizardhoices
 * **persona Created** when you have applied your generation choices the character is created and you will need to match the creation constrains defined by the rule system
 * **committed** when all constrains are satisfied your character is able to be committed, a committed character is ready for gameplay and the generator will moved in the character.
 

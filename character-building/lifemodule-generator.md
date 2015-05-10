@@ -1,6 +1,6 @@
 # lifemodule generator
 
-_use the [wizard](characterbuilding-perspective#character-generator-wizard)_
+### _use the [wizard](character-generator-wizard)_
 
 Runfaster page 65
 

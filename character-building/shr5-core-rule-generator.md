@@ -1,6 +1,6 @@
 # shr5 core rule generator (Priority System)
 
-_use the [wizard](characterbuilding-perspective#character-generator-wizard)_
+### _use the [wizard](character-generator-wizard)_
 
 The shr5 core rule system is described in the [shadowrun fifth edition core rulebook](http://www.shadowruntabletop.com/) and is a kind of priority system. Thanks to the chummer2 project the data can be imported. To create a character with the shr5 core rule system, you need a **shr5 generator** object
 ![karma generator1](wiki-images/images/create-shr5-generator.png)
