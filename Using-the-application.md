@@ -14,19 +14,19 @@
 After [[Installation and starting]] you can browse the resource set(the model tree) and view/edit objects by double click them. The resource set are used to be the whole world of your shadowrun universe, the characters you generate, the resource like gears or new skills you create for your group, the creation rules used to create the characters and so on. 
 [[wiki-images/images/BasicResourceSet-1.png|float]] The resources set is a kind of context, database or your file system, where all objects live in. The simples analogies would be the filesystem, and the model explorer is your file system Explorer with an integrated editor. You use it to browse thru your object tree, select elements and via context menu you can **add child objects**, **delete** or **import childs** or **export** the objects. For a brief overview over the gui elements you can refer to the [emf client platform docu](http://eclipsesource.com/blogs/tutorials/getting-started-with-the-emf-client-platform/#components).
 
-For the basic needed actions there are some menu or editor short cuts.
+For the basic actions there are some menu or editor short cuts.
 
 The menu
 
 * **Character**
-	* [character generator wizard](character-generator-wizard)
-	* open generator object, choose from the unfinished aka uncommitted generators to proceed the character generation.
-	* open managed character, choose the character to open in the editor.
+	* _[character generator wizard](character-generator-wizard)_
+	* _open generator object_, choose from the unfinished aka uncommitted generators to proceed the character generation.
+	* _open managed character_, choose the character to open in the editor.
 
 * **Extra**
-	* [create new item](createItemWizard)
-	* open any object, displays all objects in the resource set to choose from, open the chosen object in the editor.
-	* open item , same only for items.
+	* _[create new item](createItemWizard)_
+	* _open any object_, displays all objects in the resource set to choose from, open the chosen object in the editor.
+	* _open item_ , same only for items.
 
 * [Script](script-runtime)
 
@@ -71,7 +71,7 @@ target directory where the files will generated in.
 ![export dialog](wiki-images/images/exportToTextDialog.png) 
 Here you select the export target suitable for the selected object.
 
-You will find further infos on the [[m2t]] page.
+You will find further infos on the [m2t](mt2) page.
 
 ### using your own images
 
