@@ -32,6 +32,13 @@ The menu
 
 Editor actions:
 
+| | |
+|---|---|
+|![importexport](wiki-images/images/import-export.png)| [importing/exporting]() the objects|
+|![export](wiki-images/images/m2tButton.png)|Generate [characters sheets](m2t)|
+|![da](wiki-images/images/duplicate-action.png)|Duplicate the object on store it in the same container.|
+
+
 * ![importexport](wiki-images/images/import-export.png) [importing/exporting]() the objects
 * ![export](wiki-images/images/m2tButton.png)Generate [characters sheets](m2t)
 * ![da](wiki-images/images/duplicate-action.png) Duplicate the object on store it in the same container.
