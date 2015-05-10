@@ -21,7 +21,7 @@ After selecting the container, the group and the rule system you are ready to fi
 
 ![wizard](wiki-images/images/character-generator-wizard3.png)
  
-The new generator will be opened, if you not already in the character building perspective you will be ask for it unless set otherwise.
+The new generator will be opened, if you not already in the [character building perspective](characterbuilding-perspective) you will be ask for it unless set otherwise.
 
 ![wizard-finished](wiki-images/images/wizardGeneratorFinished.png)
 
