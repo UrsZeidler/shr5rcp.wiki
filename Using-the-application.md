@@ -30,9 +30,8 @@ The menu
 
 * [Script](script-runtime)
 
-Editor actions:
 
-| |![tb](wiki-images/images/editor-toolbar.png) |
+| Editor actions: |![tb](wiki-images/images/editor-toolbar.png) |
 |---|---|
 |![importexport](wiki-images/images/import-export.png)| [exporting/importing](importing-exporting) the object|
 |![export](wiki-images/images/m2tButton.png)|Generate [characters sheets](m2t)|
