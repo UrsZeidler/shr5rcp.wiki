@@ -28,8 +28,13 @@ The menu
 	* _open any object_, displays all objects in the resource set to choose from, open the chosen object in the editor.
 	* _open item_ , same only for items.
 
-* [Script](script-runtime)
-
+* **[Script](script-runtime)** contains the script menu, see there.
+* **Windows** 
+	* _show welcome page_ simply open the welcome page again
+	* _New Window_ open a new window, you could open as many windows as you like
+	* _Show View_ open a view like the [source book view]()
+	* _Preferences_ changed preferences 
+	* _Show Perspective_ change the perspective of the current window
 
 | Editor actions: |![tb](wiki-images/images/editor-toolbar.png) |
 |---|---|
