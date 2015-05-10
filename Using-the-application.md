@@ -34,9 +34,11 @@ Editor actions:
 
 | | |
 |---|---|
-|![importexport](wiki-images/images/import-export.png)| [importing/exporting]() the objects|
+|![importexport](wiki-images/images/import-export.png)| [exporting/importing](importing-exporting) the objects|
 |![export](wiki-images/images/m2tButton.png)|Generate [characters sheets](m2t)|
 |![da](wiki-images/images/duplicate-action.png)|Duplicate the object on store it in the same container.|
+|![da](wiki-images/images/import-chummer-character.png)   | import a chummer character |
+|![da](wiki-images/images/validate-action.png)   | validate result, push to validate again |
 
 
 * ![importexport](wiki-images/images/import-export.png) [importing/exporting]() the objects
