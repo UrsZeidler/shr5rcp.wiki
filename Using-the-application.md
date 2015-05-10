@@ -32,20 +32,13 @@ The menu
 
 Editor actions:
 
-| | |
+| |![tb](wiki-images/images/editor-toolbar.png) |
 |---|---|
-|![importexport](wiki-images/images/import-export.png)| [exporting/importing](importing-exporting) the objects|
+|![importexport](wiki-images/images/import-export.png)| [exporting/importing](importing-exporting) the object|
 |![export](wiki-images/images/m2tButton.png)|Generate [characters sheets](m2t)|
-|![da](wiki-images/images/duplicate-action.png)|Duplicate the object on store it in the same container.|
+|![da](wiki-images/images/duplicate-action.png)|Duplicate the object and store it in the same container.|
 |![da](wiki-images/images/import-chummer-character.png)   | import a chummer character |
 |![da](wiki-images/images/validate-action.png)   | validate result, push to validate again |
-
-
-* ![importexport](wiki-images/images/import-export.png) [importing/exporting]() the objects
-* ![export](wiki-images/images/m2tButton.png)Generate [characters sheets](m2t)
-* ![da](wiki-images/images/duplicate-action.png) Duplicate the object on store it in the same container.
-* 
-
 
 
 When you create a new items they are available for selection in their specific context, for example creating a new firearm some where in the resource set makes it available in all selections where can select a firearm, like buying gear. The objects are mostly stored in a container called **shrList**, which is a **Beschreibbar** and can have a name and an image, also a description for clarification. This list is used to group the objects together, in the explorer view you can show the child of the element by expanding it.
