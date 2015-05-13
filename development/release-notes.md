@@ -1,5 +1,19 @@
 # collected release notes
 
+## 2015-05-24 Version 0.2.9-rc
+
+
+* added grenates and mini grenates
+* added source link object for fast access of the rules in the sourcebook view
+* added some cyberdeck runtime
+* added some filters to the feature dialog
+
+import from the chummer resources
+
+* grenates and mini grenates
+* foci
+
+
 ## 2015-05-03 Version 0.2.8
 
 * added a _reduce complexity_ preferences, per default no inner objects of a character are displayed in the model explorer
