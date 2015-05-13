@@ -3,14 +3,14 @@
 ## 2015-05-24 Version 0.2.9-rc
 
 
-* added grenates and mini grenates
+* added grenades and mini grenades
 * added source link object for fast access of the rules in the sourcebook view
 * added some cyberdeck runtime
 * added some filters to the feature dialog
 
 import from the chummer resources
 
-* grenates and mini grenates
+* grenades and mini grenades
 * foci
 
 
