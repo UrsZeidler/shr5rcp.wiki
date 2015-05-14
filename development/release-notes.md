@@ -13,6 +13,11 @@ import from the chummer resources
 * grenades and mini grenades
 * foci
 
+### what's new
+
+Create a complete sourceLink based TOC from a pdf configured as [sourcebook](sourceBookView).
+First create a sourceLink and set the sourcebook property, leave the page property blank. Now use the _Create source links from sourebook_ action to process the pdf. When the pdf contains an outline a sourceLink object is created and set to the page. This way you get a SourceLink tree equivalent to a TOC, and as the SourceLink object is a source, the [sourcebook](sourceBookView] will be linked with the selection of a SourceLink.
+
 
 ## 2015-05-03 Version 0.2.8
 
