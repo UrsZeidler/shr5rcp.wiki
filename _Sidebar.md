@@ -4,6 +4,7 @@ __using:__
 * [[Installation and starting]]
 * [[Using the application]]
 * [[sourceBookView]]
+	* [[sourceLink]]
 * [[editing]]
 * [[createItemWizard]]
 * [[importing-exporting]]
