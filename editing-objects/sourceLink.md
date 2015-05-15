@@ -5,11 +5,11 @@ Source links are simple model elements defining a section the sourcebook by refe
 ## create source links from existing pdfs
 
 Create a complete sourceLink based TOC from a pdf configured as [sourcebook](sourceBookView).
-First create a sourceLink and set the sourcebook property, leave the page property blank. Now use the _Create source links from sourebook_ action to process the pdf. 
+First create a sourceLink and set the sourcebook property, leave the page property blank. 
 
-![sourcebook-view](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/collection.png)
+* ![sourcebook-view](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/collection.png) Now use the __Create source links from sourebook__ action to process the pdf. 
 
-When the pdf contains an outline a sourceLink object is created and set to the page. This way you get a SourceLink tree equivalent to a TOC, and as the SourceLink object is a source, the [sourcebook](sourceBookView] will be linked with the selection of a SourceLink.
+When the pdf contains an outline a sourceLink object is created and set to the page. This way you get a SourceLink tree equivalent to a TOC, and as the SourceLink object is a source, the [sourcebook](sourceBookView) will be linked with the selection of a SourceLink.
 
 ![sourcebook-view](wiki-images/images/SourceBookPerspective-2.png)
 
