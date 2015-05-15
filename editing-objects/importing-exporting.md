@@ -2,7 +2,7 @@
 
 Importing and exporting are now provided in two ways.
 
- 1. The editor actions for import and export 
+ 1. The editor actions for import ![import](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/import.gif) and export ![export](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/export.gif)
  2. The model explorer actions
 
 
