@@ -4,8 +4,8 @@ Shr5rcp stand for shadowrun 5.0 rich client platform, it is client based softwar
 
 For now it contains :
 * several character generators
-  * [shadowrun 5 character generator aka priority system](shr5-core-rule-generator) after the core rule book
-  * [karma based- aka buy points](karma-generator) character generator
+  * ![core](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/CoreGenerator32.png)[shadowrun 5 character generator aka priority system](shr5-core-rule-generator) after the core rule book
+  * ![karma](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/KarmaGenerator32.png)[karma based- aka buy points](karma-generator) character generator
   * [sum to ten](sum-to-ten)
   * [life module system](lifemodule-generator) 
   * [freestyle](freestyle)
