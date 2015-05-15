@@ -38,7 +38,7 @@ All generators have a set of different pages allowing to edit the different aspe
 * [character sheet](generators#character-sheet)
 * [generator sheet](generators#generator-sheet)
 
-currently we support three different kind of character generators :
+currently we support these different kind of character generators :
 
 
   * ![core](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/CoreGenerator16.gif)[shadowrun 5 character generator aka priority system](shr5-core-rule-generator) after the core rule book
