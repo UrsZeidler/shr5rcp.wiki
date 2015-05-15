@@ -12,5 +12,7 @@ When the pdf contains an outline a sourceLink object is created and set to the p
 
 ![sourcebook-view](wiki-images/images/SourceBookPerspective-2.png)
 
+Filter the entries to display only the entries your are interested in, select the entry to update the sourcebook view](sourceBookView). The filter is a pattern filter where __*__ is a wildcard for many chars and __?__ for one character.
+ 
 
 
