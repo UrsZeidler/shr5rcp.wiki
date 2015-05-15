@@ -6,9 +6,9 @@ For now it contains :
 * several character generators
   * ![core](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/CoreGenerator16.gif)[shadowrun 5 character generator aka priority system](shr5-core-rule-generator) after the core rule book
   * ![karma](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/KarmaGenerator16.gif)[karma based- aka buy points](karma-generator) character generator
-  * [sum to ten](sum-to-ten)
-  * [life module system](lifemodule-generator) 
-  * [freestyle](freestyle)
+  * ![sumtoten](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/SumToTenGenerator16.png)[sum to ten](sum-to-ten)
+  * ![lms](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/LifeModuleGenerator-16.png)[life module system](lifemodule-generator) 
+  * ![freestyle](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/FreestyleGenerator16.gif)[freestyle](freestyle) A simple generator to create unconstrained character, like critter contact npc, grunts or so on.
 * [a runtime](script-runtime) a script and combat view let you use all stuff, making tests, manages combat turns etc. the players can now collaborate by impersonating their character instances, check out the [web-app](script-webapp).
 * [editors](editing) for the resources objects and [wizards](createItemWizard) to create new ones
 * a simple character sheet

@@ -40,9 +40,13 @@ All generators have a set of different pages allowing to edit the different aspe
 
 currently we support three different kind of character generators :
 
-* [shr5 core rule generator](generators#shr5-core-rule-generator) This generator is the priority system defines by the core rule book.
-* [shr5 karma generator](generators#the-shr5-karma-based-generator) This is a karma based generator, no official refers exist for now.
-* [freestyle](generators#freestyle) A simple generator to create unconstrained character, like critter contact npc, grunts or so on.
+
+  * ![core](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/CoreGenerator16.gif)[shadowrun 5 character generator aka priority system](shr5-core-rule-generator) after the core rule book
+  * ![karma](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/KarmaGenerator16.gif)[karma based- aka buy points](karma-generator) character generator
+  * ![sumtoten](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/SumToTenGenerator16.png)[sum to ten](sum-to-ten)
+  * ![lms](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/LifeModuleGenerator-16.png)[life module system](lifemodule-generator) 
+  * ![freestyle](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/FreestyleGenerator16.gif)[freestyle](freestyle) A simple generator to create unconstrained character, like critter contact npc, grunts or so on.
+
 
 
 
