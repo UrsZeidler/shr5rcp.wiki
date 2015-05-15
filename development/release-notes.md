@@ -5,7 +5,8 @@
 
 * added grenades and mini grenades
 * added source link object for fast access of the rules in the sourcebook view
-* added some cyberdeck runtime
+* added fast filter for the sourceLink editor and the shrList editor
+* added some cyberdeck runtime properties and software modifications
 * added some filters to the feature dialog
 
 import from the chummer resources
@@ -18,6 +19,7 @@ import from the chummer resources
 Create a complete sourceLink based TOC from a pdf configured as [sourcebook](sourceBookView).
 First create a sourceLink and set the sourcebook property, leave the page property blank. Now use the _Create source links from sourebook_ action to process the pdf. When the pdf contains an outline a sourceLink object is created and set to the page. This way you get a SourceLink tree equivalent to a TOC, and as the SourceLink object is a source, the [sourcebook](sourceBookView] will be linked with the selection of a SourceLink.
 
+The filter option is also available in the shrList editor, this way you can filter the resource tree and display the sourcebook text for the selected object. 
 
 ## 2015-05-03 Version 0.2.8
 
