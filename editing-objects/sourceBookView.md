@@ -26,7 +26,7 @@ There is an sourcebook perspective which displays the soucebook view on the whol
 Search for a particular item in the resource set, display the rule text by selecting the item you are interested in.
 
 ![sourcebook-view](wiki-images/images/SourceBookPerspective-2.png)
-Search for a part in the source book by filter and select a sourceLink entry.
+Search for a part in the source book by filter and select a [sourceLink](sourceLink) entry.
 
 
 
