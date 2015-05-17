@@ -11,6 +11,17 @@
 
 # using the application
 
+### windows: perspective views and editor
+
+You could open several windows if you like, each window has a currently selected perspective a perspective is a window layout, a set of views and an editor area.
+
+* ![res](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.product/icons/shrImage_6_16.png) The shr resources perspective contains the model explorer and the sourcebook view.
+* ![cd](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.product/icons/GeneratorPerspective16.png) The character building perspective, shows the validation view which displays the current state in character building.
+* ![sb](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.product/icons/toc_link_obj.gif) The sourcebook perspective gives the sourcebook view more room.
+* ![]() 
+
+### resources 
+
 After [[Installation and starting]] you can browse the resource set(the model tree) and view/edit objects by double click them. The resource set are used to be the whole world of your shadowrun universe, the characters you generate, the resource like gears or new skills you create for your group, the creation rules used to create the characters and so on. 
 [[wiki-images/images/BasicResourceSet-1.png|float]] The resources set is a kind of context, database or your file system, where all objects live in. The simples analogies would be the filesystem, and the model explorer is your file system Explorer with an integrated editor. You use it to browse thru your object tree, select elements and via context menu you can **add child objects**, **delete** or **import childs** or **export** the objects. For a brief overview over the gui elements you can refer to the [emf client platform docu](http://eclipsesource.com/blogs/tutorials/getting-started-with-the-emf-client-platform/#components).
 

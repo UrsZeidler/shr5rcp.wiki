@@ -17,7 +17,8 @@ import from the chummer resources
 ### what's new
 
 Create a complete sourceLink based TOC from a pdf configured as [sourcebook](sourceBookView).
-First create a sourceLink and set the sourcebook property, leave the page property blank. Now use the _Create source links from sourebook_ action to process the pdf. When the pdf contains an outline a sourceLink object is created and set to the page. This way you get a SourceLink tree equivalent to a TOC, and as the SourceLink object is a source, the [sourcebook](sourceBookView] will be linked with the selection of a SourceLink.
+First create a sourceLink and set the sourcebook property, leave the page property blank. 
+Now use the __Create source links from sourebook__ ![sourcebook-view](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/collection.png) action to process the pdf. When using the action on a source link with no source and no page, for all in the preferences configured sourcebook a TOC is created.
 
 The filter option is also available in the shrList editor, this way you can filter the resource tree and display the sourcebook text for the selected object. 
 
