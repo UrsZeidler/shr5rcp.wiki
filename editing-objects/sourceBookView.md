@@ -20,7 +20,7 @@ You could browse a bit in the source book with the
 
 actions.
 
-There is an sourcebook perspective which displays the soucebook view on the whole bottom when you open the editor for the 'Resources' and the sourceLinks of your source books, you have quite a reference system for quick answering the question: **What is written**.
+There is an sourcebook perspective which displays the soucebook view on the whole bottom when you open the editor for the 'Resources' and the [source links](sourceLink) of your source books, you have quite a reference system for quick answering the question: **What is written**.
 
 ![sourcebook-view](wiki-images/images/SourceBookPerspective-1.png)
 Search for a particular item in the resource set, display the rule text by selecting the item you are interested in.

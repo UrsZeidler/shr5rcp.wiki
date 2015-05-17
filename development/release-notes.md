@@ -4,7 +4,7 @@
 
 
 * added grenades and mini grenades
-* added source link object for fast access of the rules in the sourcebook view
+* added [source link](sourceLink) object for fast access of the rules in the sourcebook view
 * added fast filter for the sourceLink editor and the shrList editor
 * added some cyberdeck runtime properties and software modifications
 * added some filters to the feature dialog
