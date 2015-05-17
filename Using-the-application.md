@@ -17,12 +17,12 @@ You could open several windows if you like, each window has a currently selected
 
 * Perspectives
 	* ![res](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.product/icons/shrImage_6_16.png) The shr resources perspective contains the model explorer and the sourcebook view.
-	* ![cd](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.product/icons/GeneratorPerspective16.png) The character building perspective, shows the validation view which displays the current state in character building.
-	* ![sb](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.product/icons/toc_link_obj.gif) The sourcebook perspective gives the sourcebook view more room.
+	* ![cd](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.product/icons/GeneratorPerspective16.png) The **[character building perspective](characterbuilding-perspective)**, shows the validation view which displays the current state in character building.
+	* ![sb](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.product/icons/toc_link_obj.gif) The **sourcebook perspective** gives the [sourcebook](sourceBookView) view more room.
 * views
 	* Model Explorer The mighty tool to browse and edit the resources, this is an expert tool when used for editing. A simpler way to edit the object are the editors it self, which provides widgets for the relevant properties. 
 	* ![sb](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/container_obj.gif) [SourcebookView](sourceBookView)
-	* ![vv](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/valadapter_obj.gif) Character validation view, provides the rule when creating a character.
+	* ![vv](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.ecp/images/valadapter_obj.gif) Character validation view, provides the rules and the math when creating a character.
 
 
 ### resources 
