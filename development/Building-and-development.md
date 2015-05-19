@@ -79,6 +79,14 @@ As a software product is a complex artifact of human culture it has very differe
 A collaboration platform github is, so some of the contributing requires a github account.
 Feel invited to participate.   
 
+another way to support is via bitcoin:
+ 
+ * 12Fgh416ogMiJsYnXyeYqaEGyEQHcVFSsJ for main support like webspace and service
+ * 1B9nJ2eXZJz1UKaVQTeMHriD1LBQsd4CvS for arts and graphics
+ * 18BbgDaurToEu6sou5dmBzNUNWAhTH25Tg for localization and spell checking
+ 
+as we could use the bitcoin to pay some people to make the tedious spell checking jobs, pay webspace or services or pay for some artwork. 
+
 ## providing examples
 
 To provide examples you simply need to export the resource, you can open an issue and add a link to an external resources like google drive, or send the file, we would prefer zipped, per email to shr5rcp@urszeidler.de.
