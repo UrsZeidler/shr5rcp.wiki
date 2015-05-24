@@ -13,6 +13,12 @@ When the pdf contains an outline a sourceLink object is created and set to the p
 ![sourcebook-view](wiki-images/images/SourceBookPerspective-2.png)
 
 Filter the entries to display only the entries your are interested in, select the entry to update the sourcebook view](sourceBookView). The filter is a pattern filter where __*__ is a wildcard for many chars and __?__ for one character.
+
+## create link on your own
+
+You can create source inks by duplicate an existing one, which is the fastest way to do so, as the sourcebook and the page are set. Change the name of the link to the section you want to link.
+
+In the model explorer you can organize the link structure via drag and drop.
  
 
 

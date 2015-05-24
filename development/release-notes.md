@@ -14,6 +14,10 @@ import from the chummer resources
 * grenades and mini grenades
 * foci
 
+target platform
+
+* update to ecp 1.5.1
+
 ### what's new
 
 Create a complete sourceLink based TOC from a pdf configured as [sourcebook](sourceBookView).
