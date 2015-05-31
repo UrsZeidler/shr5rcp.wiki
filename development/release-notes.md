@@ -1,5 +1,25 @@
 # collected release notes
 
+## 2015-05-31 Version 0.2.9
+
+* added [extension point](https://github.com/UrsZeidler/shr5rcp/issues/207#issuecomment-107149209) for acceleo transformations
+* added grenades and mini grenades
+* added [source link](sourceLink) object for fast access of the rules in the sourcebook view
+* added fast filter for the sourceLink editor and the shrList editor
+* added some cyberdeck runtime properties and software modifications
+* added some filters to the feature dialog
+
+import from the chummer resources
+
+* grenades and mini grenades
+* foci
+
+target platform
+
+* update to ecp 1.5.1
+* an [extension point](https://github.com/UrsZeidler/shr5rcp/issues/207#issuecomment-107149209) for acceleo transformations
+
+
 ## 2015-05-24 Version 0.2.9-rc
 
 

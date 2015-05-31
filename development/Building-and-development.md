@@ -6,13 +6,14 @@
 	* [providing examples](Building and development#providing-examples)
 		* [providing model resources](Building and development#providing-model-resources)
 	* [contributing code](Building and development#contributing-code)
+		* [contributing plugins](Building and development#contributing-plugins)
 	* [write documentation](Building and development#write-documentation)
 * [release cycle](Building and development#release-cycle)
 * [roadmap](Building and development#roadmap)
 	* [short objectives](Building and development#short-objectives)
 	* [long objectives](Building and development#long-objectives)
 * [api provider](Building and development#api-provider)
-* [localisation](Building and development#localisation)
+* [localization](Building and development#localisation)
 
 
 
