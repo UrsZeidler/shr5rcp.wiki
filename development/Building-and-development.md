@@ -97,7 +97,7 @@ To provide examples you simply need to export the resource, you can open an issu
 The model resources can be handled in quite the same way, just export and send it to us.
 ![export-simple](wiki-images/images/simple-export.png) 
 
-See the [export](editing#importing-exporting-resources) section for details.
+See the [export](importing-exporting) section for details.
 
 ## contributing code
 
