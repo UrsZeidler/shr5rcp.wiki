@@ -106,6 +106,11 @@ You don't even need to code, as we use EMF you could also simply extend the ecor
 
 When we integrate the update manager you could simply add your code in an other plugin. 
 
+### contributing plugins
+
+With the update manager in place you cloud provide an extension via plugin on your own.
+For acceleo transformations an [extension point](https://github.com/UrsZeidler/shr5rcp/issues/207) exist to register the transformation in the default dialog. 
+
 ## write documentation
 
 Working with a tool can only be as good as the knowledge to use it, that makes the documentation to a vital part of a software product.  

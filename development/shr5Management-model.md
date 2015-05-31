@@ -312,6 +312,7 @@ boundSprititServiceCost|EInt|0-1|true|THis is the cost for a service of a bound 
 maxConnectionRating|EInt|0-1|true|
 freeMartialArtTechniques|EInt|0-1|true|The number of techniques the character gets without karma costs.
 maxMartialArtStyles|EInt|0-1|true|The max style a character can choose at creatation.
+sumToTenValue|EInt|0-1|true|
 
 **references**
 

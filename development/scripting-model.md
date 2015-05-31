@@ -6,7 +6,7 @@
 
 The complete list of all EClasses in this package.
 
-|[Script](scripting-model#script)|[Placement](scripting-model#placement)|[TimeFrame](scripting-model#timeframe)|[ScriptHistory](scripting-model#scripthistory)|[Scripts](scripting-model#scripts)|[Handout](scripting-model#handout)| 
+|[Script](scripting-model#script)|[Placement](scripting-model#placement)|[TimeFrame](scripting-model#timeframe)|[ScriptHistory](scripting-model#scripthistory)|[Scripts](scripting-model#scripts)|[Handout](scripting-model#handout)|[Section](scripting-model#section)| 
 
 
 
@@ -71,6 +71,7 @@ teams|[Team](runtime-model#team)|false|0-*|true|The teams in the placement. Refe
 script|[Script](scripting-model#script)|false|0-1|true|
 enviorment|[Enviorment](runtime-model#enviorment)|true|1-1|true|The enviorment defines the outer modifications, like light, background count etc
 handouts|[Handout](scripting-model#handout)|true|0-*|true|A list of handouts in this scene.
+sections|[Section](scripting-model#section)|true|0-*|true|
 
 
 
@@ -175,6 +176,29 @@ name | type | cardinality | changeable | doc
 ----|----|---|---|---
 type|[HandoutType](scripting-model#handouttype)|0-1|true|
 url|EString|0-1|true|
+
+
+
+
+[_back to top_](scripting-model#concret-classes-in-the-model-scripting)
+
+## Section
+
+ kind  |
+---|
+![Section](https://raw.githubusercontent.com/UrsZeidler/shr5rcp/master/de.urszeidler.shr5.scripting.edit/icons/full/obj16/Section.gif) Concrete|
+
+
+
+
+
+
+**attributes**
+
+name | type | cardinality | changeable | doc
+----|----|---|---|---
+titel|EString|0-1|true|
+text|EString|0-1|true|
 
 
 
