@@ -32,8 +32,8 @@ Extract each zip file in the target directory.
 ### extract java
 
 Extract the java archives in the shr5rcp directory and rename it to _'jre'_, on windows the archive to download is an executable, you don't need to execute the file, it is an archive with a unzip program like 7-zip you can open the archive and extract the contained **core.zip** file.
-This is also a zip file, the content of this zip file need to be extracted in a folder called **jre** in the shr5rcp directory.
 
+This is also a zip file, the content of this zip file need to be extracted in a folder called **jre** in the shr5rcp directory.
 
 You file system should look like this for win:
 ![](wiki-images/images/win-portable-1.png) 
