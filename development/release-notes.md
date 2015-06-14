@@ -1,6 +1,15 @@
 # collected release notes
 
-## 2015-05-31 Version 0.2.9
+
+## 2015-06-21 Version 0.3.0-rc
+
+* some character sheets :
+	* added some style to the fo character sheet
+	* added pdf inventory card 
+	* added second fo character sheet
+
+
+## 2015-05-31 Version [0.2.9](https://github.com/UrsZeidler/shr5rcp/issues?q=milestone:0.2.9)
 
 * added [extension point](https://github.com/UrsZeidler/shr5rcp/issues/207#issuecomment-107149209) for acceleo transformations
 * added grenades and mini grenades
