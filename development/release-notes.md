@@ -29,7 +29,7 @@ target platform
 * an [extension point](https://github.com/UrsZeidler/shr5rcp/issues/207#issuecomment-107149209) for acceleo transformations
 
 
-## 2015-05-24 Version 0.2.9-rc
+## 2015-05-24 Version [0.2.9-rc](https://github.com/UrsZeidler/shr5rcp/issues?q=milestone:0.2.9-rc)
 
 
 * added grenades and mini grenades
@@ -55,7 +55,7 @@ Now use the __Create source links from sourebook__ ![sourcebook-view](https://ra
 
 The filter option is also available in the shrList editor, this way you can filter the resource tree and display the sourcebook text for the selected object. 
 
-## 2015-05-03 Version 0.2.8
+## 2015-05-03 Version [0.2.8](https://github.com/UrsZeidler/shr5rcp/issues?q=milestone:0.2.8)
 
 * added a _reduce complexity_ preferences, per default no inner objects of a character are displayed in the model explorer
 * changed sum to ten to sum to N (change the number in the generator system)
@@ -77,7 +77,7 @@ The advancement for player characters manages the training time now. The trainin
 The missing martial art stuff is included, you can select a martial art as specialism of a skill, and add the techniques. When the character is committed you can learn new styles or techniques via training time.
 
 
-## 2015-04-26 Version 0.2.8-rc
+## 2015-04-26 Version [0.2.8-rc](https://github.com/UrsZeidler/shr5rcp/issues?q=milestone:0.2.8-rc)
 
 * added training time for player characters
 * added sensors and sensor functions
@@ -95,7 +95,7 @@ The advancement for player characters manages the training time now. The trainin
 The missing martial art stuff is included, you can select a martial art as specialism of a skill, and add the techniques. When the character is committed you can learn new styles or techniques via training time.
 
 
-## 2015-04-05 Version 0.2.7
+## 2015-04-05 Version [0.2.7](https://github.com/UrsZeidler/shr5rcp/issues?q=milestone:0.2.7)
 
 * added chummer character importer
 * update the fo character sheet
