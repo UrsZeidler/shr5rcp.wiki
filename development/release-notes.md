@@ -1,7 +1,7 @@
 # collected release notes
 
 
-## 2015-06-21 Version 0.3.0-rc
+## 2015-06-21 Version [0.3.0-rc](https://github.com/UrsZeidler/shr5rcp/issues?q=milestone:0.3.0-rc)
 
 * added content of the sourcebooks in the sourcebook editor
 * some character sheets :
