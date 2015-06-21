@@ -14,7 +14,7 @@ varios pdf character sheets:
 
 | fo character sheet|svg2pdf |
 |----|----|
-|![export dialog](wiki-images/images/fo-character-sheet.png)| ![export dialog](wiki-images/images/fo-character-sheet.png)| 
+|![export dialog](wiki-images/images/fo-character-sheet.png)| ![export dialog](wiki-images/images/character-sheet-1.png)| 
 |[example](https://raw.githubusercontent.com/wiki/UrsZeidler/shr5rcp/m2t/PC Ki Adept Gunter von Kintzel.fo.pdf)|[example](https://raw.githubusercontent.com/wiki/UrsZeidler/shr5rcp/m2t/CharacterSheet_PC_Ki_Adept_Gunter_von_Kintzel.pdf)|
 For a Shr5Generator:
 * phpB report [example](https://raw.githubusercontent.com/wiki/UrsZeidler/shr5rcp/m2t/Shr5Generator-Gu.txt)
