@@ -10,6 +10,12 @@ this action open a dialog where you select the export target, as this always pro
 ![export dialog](wiki-images/images/exportToTextDialog.png) 
 Here you select the export target suitable for the selected object.
 
+varios pdf character sheets
+
+| fo character sheet|
+|----|
+|![export dialog](wiki-images/images/fo-character-sheet.png)| 
+
 For a Shr5Generator:
 * phpB report [example](https://raw.githubusercontent.com/wiki/UrsZeidler/shr5rcp/m2t/Shr5Generator-Gu.txt)
 
