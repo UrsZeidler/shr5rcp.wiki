@@ -3,10 +3,11 @@
 
 ## 2015-06-21 Version 0.3.0-rc
 
+* added content of the sourcebooks in the sourcebook editor
 * some character sheets :
 	* added some style to the fo character sheet
 	* added pdf inventory card 
-	* added second fo character sheet
+	* added second fo character sheet (in progress)
 
 
 ## 2015-05-31 Version [0.2.9](https://github.com/UrsZeidler/shr5rcp/issues?q=milestone:0.2.9)
