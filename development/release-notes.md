@@ -1,6 +1,22 @@
 # collected release notes
 
 
+## 2015-07-05 Version [0.3.0](https://github.com/UrsZeidler/shr5rcp/issues?q=milestone:0.3.0)
+
+
+* change the attribute widget to a spinner, also show the race min/max
+* added content of the sourcebooks in the sourcebook editor
+* some character sheets:
+	* added some style to the fo character sheet
+	* added pdf inventory card 
+	* added second fo character sheet (in progress)
+	
+* import chummer resouces:
+	* data trails
+	* chrome and flesh
+	
+Thanks to the chummer guys.
+
 ## 2015-06-21 Version [0.3.0-rc](https://github.com/UrsZeidler/shr5rcp/issues?q=milestone:0.3.0-rc)
 
 * added content of the sourcebooks in the sourcebook editor
